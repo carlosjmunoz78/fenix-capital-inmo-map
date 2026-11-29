@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-11-29T12:40:58.980Z",
+  "updated_at": "2026-11-29T13:40:09.934Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -3564,39 +3564,6 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 46219772409,
       "checkpointed_at": "2026-11-29T03:19:24.217Z",
-      "human_required": null,
-      "external_skill_code_execution": false,
-      "customer_data_used": false,
-      "prod_write": false,
-      "trading_access": false,
-      "paid_fallback": false,
-      "additional_cost_eur": 0
-    },
-    "github-wide-skills:2fd616f0a867cda4d9a4": {
-      "candidate_id": "github-wide-skills:2fd616f0a867cda4d9a4",
-      "name": "sql-query-reviewer",
-      "human_alias": "Sql Query Reviewer",
-      "wrapper_id": "skillwrap:310625eb77abc15dc8c0",
-      "domain": "data-database-supabase",
-      "engine_bindings": [
-        "DATA-001",
-        "DBOFF-001",
-        "STOROFF-001",
-        "API-001",
-        "CRM-001"
-      ],
-      "value_score": 89.83,
-      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
-      "evidence_refs": {
-        "upstream_full_name": "Leeli0324/skillbridge",
-        "upstream_head_commit": "78685f1d18750e0461c5aedaee51e109b239ce71",
-        "manifest_sha256": "be6d050d0951f8f8dc22b1335420cedb5a22014c6cf34ca537a7c4c2a713f91e",
-        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
-      },
-      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
-      "status": "WAITING_SAFE_HANDLER",
-      "source_discovery_run_id": 46263508188,
-      "checkpointed_at": "2026-11-29T12:40:58.980Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -31634,6 +31601,54 @@
       "action_type": "REJECT_CAPABILITY",
       "action_status": "APPLIED_METADATA_ONLY",
       "next_gate": "CONTINUE_DISCOVERY"
+    },
+    "github-wide-skills:2fd616f0a867cda4d9a4": {
+      "candidate_id": "github-wide-skills:2fd616f0a867cda4d9a4",
+      "name": "sql-query-reviewer",
+      "human_alias": "Sql Query Reviewer",
+      "wrapper_id": "skillwrap:310625eb77abc15dc8c0",
+      "domain": "data-database-supabase",
+      "engine_bindings": [
+        "DATA-001",
+        "DBOFF-001",
+        "STOROFF-001",
+        "API-001",
+        "CRM-001"
+      ],
+      "value_score": 89.83,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "Leeli0324/skillbridge",
+        "upstream_head_commit": "78685f1d18750e0461c5aedaee51e109b239ce71",
+        "manifest_sha256": "be6d050d0951f8f8dc22b1335420cedb5a22014c6cf34ca537a7c4c2a713f91e",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "SKILL_AUTONOMY_DECISION_RECORDED",
+      "status": "COMPLETED",
+      "source_discovery_run_id": 46263508188,
+      "checkpointed_at": "2026-11-29T12:40:58.980Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0,
+      "disposition": "ENVOLVER",
+      "evidence": {
+        "reason": "EXTEND_EXISTING_ENGINE_FIRST",
+        "decision_id": "skill-autonomy:467628b58aafe71cf187b3ec",
+        "decision": "ENVOLVER",
+        "human_required": null,
+        "source": "CEREBRO Skill AutoLoop Safe Handler V0"
+      },
+      "updated_at": "2026-11-29T13:40:09.934Z",
+      "prod_authorized": false,
+      "autonomous_promotion_authorized": false,
+      "action_id": "skill-action:0703fddd6fe2c976286aee41",
+      "action_type": "BUILD_INTERNAL_WRAPPER_PLAN",
+      "action_status": "WAITING_SAFE_ACTION_WORKER",
+      "next_gate": "INTERNAL_WRAPPER_BUILD_AND_REEVALUATE"
     }
   },
   "terminal_hold": {
@@ -35292,7 +35307,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
+  "last_action": "QUEUE_BUILD_INTERNAL_WRAPPER_PLAN_CONTINUE_OTHER_SAFE_WORK",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -53080,9 +53095,86 @@
       "external_skill_code_execution_authorized": false,
       "additional_cost_eur": 0,
       "recorded_at": "2026-11-28T02:52:06.434Z"
+    },
+    "github-wide-skills:2fd616f0a867cda4d9a4": {
+      "schema_version": "1.0.0",
+      "state_type": "CEREBRO_SKILL_AUTONOMY_ACTION_RECEIPT",
+      "action_id": "skill-action:0703fddd6fe2c976286aee41",
+      "decision_id": "skill-autonomy:467628b58aafe71cf187b3ec",
+      "company_id": "GLOBAL",
+      "engine_id": "SKILL-AUTONOMY-ACTION",
+      "environment": "PREPROD",
+      "version": "1.0.0",
+      "skill_id": "github-wide-skills:2fd616f0a867cda4d9a4",
+      "skill_version": "skillwrap:310625eb77abc15dc8c0",
+      "decision": "ENVOLVER",
+      "action_type": "BUILD_INTERNAL_WRAPPER_PLAN",
+      "status": "QUEUED_SAFE_WORK",
+      "next_gate": "INTERNAL_WRAPPER_BUILD_AND_REEVALUATE",
+      "target_engine_ids": [
+        "API-001",
+        "CRM-001",
+        "DATA-001",
+        "DBOFF-001",
+        "STOROFF-001"
+      ],
+      "observed_at": null,
+      "human_required": null,
+      "queueable_safe_work": true,
+      "terminal_metadata_only": false,
+      "mutation_authorized": false,
+      "internal_wrapper_shadow_authorized": false,
+      "fact001_gap_candidate_authorized": false,
+      "fact001_create_authorized": false,
+      "paid_activation_authorized": false,
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "external_skill_code_execution_authorized": false,
+      "additional_cost_eur": 0,
+      "recorded_at": "2026-11-29T13:40:09.934Z"
     }
   },
-  "autonomy_action_queue": {},
+  "autonomy_action_queue": {
+    "github-wide-skills:2fd616f0a867cda4d9a4": {
+      "schema_version": "1.0.0",
+      "state_type": "CEREBRO_SKILL_AUTONOMY_ACTION_RECEIPT",
+      "action_id": "skill-action:0703fddd6fe2c976286aee41",
+      "decision_id": "skill-autonomy:467628b58aafe71cf187b3ec",
+      "company_id": "GLOBAL",
+      "engine_id": "SKILL-AUTONOMY-ACTION",
+      "environment": "PREPROD",
+      "version": "1.0.0",
+      "skill_id": "github-wide-skills:2fd616f0a867cda4d9a4",
+      "skill_version": "skillwrap:310625eb77abc15dc8c0",
+      "decision": "ENVOLVER",
+      "action_type": "BUILD_INTERNAL_WRAPPER_PLAN",
+      "status": "WAITING_SAFE_ACTION_WORKER",
+      "next_gate": "INTERNAL_WRAPPER_BUILD_AND_REEVALUATE",
+      "target_engine_ids": [
+        "API-001",
+        "CRM-001",
+        "DATA-001",
+        "DBOFF-001",
+        "STOROFF-001"
+      ],
+      "observed_at": null,
+      "human_required": null,
+      "queueable_safe_work": true,
+      "terminal_metadata_only": false,
+      "mutation_authorized": false,
+      "internal_wrapper_shadow_authorized": false,
+      "fact001_gap_candidate_authorized": false,
+      "fact001_create_authorized": false,
+      "paid_activation_authorized": false,
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "external_skill_code_execution_authorized": false,
+      "additional_cost_eur": 0,
+      "recorded_at": "2026-11-29T13:40:09.934Z"
+    }
+  },
   "autonomy_action_handoffs": {
     "repo:96e72438df437e5b8cc2d6c5afff": {
       "schema_version": "1.0.0",
