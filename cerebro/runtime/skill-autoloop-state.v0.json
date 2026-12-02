@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-02T22:02:51.362Z",
+  "updated_at": "2026-12-02T22:06:30.178Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -611,7 +611,8 @@
     "github-wide-skills:e427d5cd72b505828cb2",
     "github-wide-skills:3df2124a0c9154e7d070",
     "github-wide-skills:9b9a57392e56e48a457c",
-    "github-wide-skills:dcc54edea186839468cd"
+    "github-wide-skills:dcc54edea186839468cd",
+    "github-wide-skills:6827b828ab523e5951d9"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -3814,6 +3815,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 46630971790,
       "checkpointed_at": "2026-12-01T10:53:23.603Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:6827b828ab523e5951d9": {
+      "candidate_id": "github-wide-skills:6827b828ab523e5951d9",
+      "name": "plan-audit",
+      "human_alias": "Plan Audit",
+      "wrapper_id": "skillwrap:cf7154c319fc32337c8e",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 89.41,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "tger92/AgentSkills",
+        "upstream_head_commit": "5e593e82288a54ce10975e9b91ebf6ef44f89b48",
+        "manifest_sha256": "8181c9c6b4fa929eee53e101b63d15ec6312547d5fdf2537cd61a6f99ae47dfe",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 46981369189,
+      "checkpointed_at": "2026-12-02T22:06:30.178Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -35607,7 +35644,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -35620,7 +35657,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 46846390305,
+  "last_discovery_run_id": 46981369189,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
