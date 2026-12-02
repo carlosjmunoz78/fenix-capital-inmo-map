@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-02T08:59:29.523Z",
+  "updated_at": "2026-12-02T14:04:27.110Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -3814,40 +3814,6 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 46630971790,
       "checkpointed_at": "2026-12-01T10:53:23.603Z",
-      "human_required": null,
-      "external_skill_code_execution": false,
-      "customer_data_used": false,
-      "prod_write": false,
-      "trading_access": false,
-      "paid_fallback": false,
-      "additional_cost_eur": 0
-    },
-    "github-wide-skills:dcc54edea186839468cd": {
-      "candidate_id": "github-wide-skills:dcc54edea186839468cd",
-      "name": "intuition-pumps",
-      "human_alias": "Intuition Pumps",
-      "wrapper_id": "skillwrap:f84296174e9d7e6c71f0",
-      "domain": "agent-ai-orchestration",
-      "engine_bindings": [
-        "ORCH-001",
-        "ROUTE-001",
-        "FACT-001",
-        "RAG-001",
-        "LRN-001",
-        "ACTGW-001"
-      ],
-      "value_score": 89.46,
-      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
-      "evidence_refs": {
-        "upstream_full_name": "AlphaMao1/AlphaMao_Skills",
-        "upstream_head_commit": "16f84ce7913ed51095c8e6fe002075247dada674",
-        "manifest_sha256": "e3567e59e4525a3ce6d0f9e7abb75cff133f37705cbd6ab7ef671efe2f2799b5",
-        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
-      },
-      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
-      "status": "WAITING_SAFE_HANDLER",
-      "source_discovery_run_id": 46846390305,
-      "checkpointed_at": "2026-12-02T08:59:29.523Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -31934,6 +31900,55 @@
       "action_status": "ROUTED_TO_EXISTING_GOVERNED_PIPELINE",
       "next_gate": "SKILL_CAPABILITY_EVOLUTION_EXISTING_ENGINE",
       "handoff_id": "skill-engine-extension:42a3971a1c69daf385b5471c"
+    },
+    "github-wide-skills:dcc54edea186839468cd": {
+      "candidate_id": "github-wide-skills:dcc54edea186839468cd",
+      "name": "intuition-pumps",
+      "human_alias": "Intuition Pumps",
+      "wrapper_id": "skillwrap:f84296174e9d7e6c71f0",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 89.46,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "AlphaMao1/AlphaMao_Skills",
+        "upstream_head_commit": "16f84ce7913ed51095c8e6fe002075247dada674",
+        "manifest_sha256": "e3567e59e4525a3ce6d0f9e7abb75cff133f37705cbd6ab7ef671efe2f2799b5",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "SKILL_AUTONOMY_DECISION_RECORDED",
+      "status": "COMPLETED",
+      "source_discovery_run_id": 46846390305,
+      "checkpointed_at": "2026-12-02T08:59:29.523Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0,
+      "disposition": "DESCARTAR",
+      "evidence": {
+        "reason": "LICENSE_INCOMPATIBLE_OR_DISALLOWED",
+        "decision_id": "skill-autonomy:b69fa99bc1e5a519930caea4",
+        "decision": "DESCARTAR",
+        "human_required": null,
+        "source": "CEREBRO Skill AutoLoop Safe Handler V0"
+      },
+      "updated_at": "2026-12-02T14:04:27.110Z",
+      "prod_authorized": false,
+      "autonomous_promotion_authorized": false,
+      "action_id": "skill-action:bd156210ac0de5de9b967a83",
+      "action_type": "REJECT_CAPABILITY",
+      "action_status": "APPLIED_METADATA_ONLY",
+      "next_gate": "CONTINUE_DISCOVERY"
     }
   },
   "terminal_hold": {
@@ -35592,7 +35607,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
+  "last_action": "APPLY_REJECT_CAPABILITY_CONTINUE_DISCOVERY",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -53418,6 +53433,45 @@
       "external_skill_code_execution_authorized": false,
       "additional_cost_eur": 0,
       "recorded_at": "2026-11-29T13:40:09.934Z"
+    },
+    "github-wide-skills:dcc54edea186839468cd": {
+      "schema_version": "1.0.0",
+      "state_type": "CEREBRO_SKILL_AUTONOMY_ACTION_RECEIPT",
+      "action_id": "skill-action:bd156210ac0de5de9b967a83",
+      "decision_id": "skill-autonomy:b69fa99bc1e5a519930caea4",
+      "company_id": "GLOBAL",
+      "engine_id": "SKILL-AUTONOMY-ACTION",
+      "environment": "PREPROD",
+      "version": "1.0.0",
+      "skill_id": "github-wide-skills:dcc54edea186839468cd",
+      "skill_version": "skillwrap:f84296174e9d7e6c71f0",
+      "decision": "DESCARTAR",
+      "action_type": "REJECT_CAPABILITY",
+      "status": "APPLIED_METADATA_ONLY",
+      "next_gate": "CONTINUE_DISCOVERY",
+      "target_engine_ids": [
+        "ACTGW-001",
+        "FACT-001",
+        "LRN-001",
+        "ORCH-001",
+        "RAG-001",
+        "ROUTE-001"
+      ],
+      "observed_at": null,
+      "human_required": null,
+      "queueable_safe_work": false,
+      "terminal_metadata_only": true,
+      "mutation_authorized": false,
+      "internal_wrapper_shadow_authorized": false,
+      "fact001_gap_candidate_authorized": false,
+      "fact001_create_authorized": false,
+      "paid_activation_authorized": false,
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "external_skill_code_execution_authorized": false,
+      "additional_cost_eur": 0,
+      "recorded_at": "2026-12-02T14:04:27.110Z"
     }
   },
   "autonomy_action_queue": {},
