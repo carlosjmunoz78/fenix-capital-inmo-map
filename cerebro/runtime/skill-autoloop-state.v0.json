@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-04T19:54:08.968Z",
+  "updated_at": "2026-12-04T19:55:51.863Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -614,7 +614,8 @@
     "github-wide-skills:dcc54edea186839468cd",
     "github-wide-skills:6827b828ab523e5951d9",
     "github-wide-skills:e4c8e5efc95eff1042b2",
-    "github-wide-skills:0b97f0de8d1e2670049e"
+    "github-wide-skills:0b97f0de8d1e2670049e",
+    "github-wide-skills:deda6404f7c91915fa01"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -3851,6 +3852,39 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47211086181,
       "checkpointed_at": "2026-12-03T21:51:39.953Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:deda6404f7c91915fa01": {
+      "candidate_id": "github-wide-skills:deda6404f7c91915fa01",
+      "name": "db-sql-patterns",
+      "human_alias": "Db Sql Patterns",
+      "wrapper_id": "skillwrap:8e70735e119dc2bd4e27",
+      "domain": "data-database-supabase",
+      "engine_bindings": [
+        "DATA-001",
+        "DBOFF-001",
+        "STOROFF-001",
+        "API-001",
+        "CRM-001"
+      ],
+      "value_score": 88.32,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "kevinap29/antigravity-custom-agents",
+        "upstream_head_commit": "1ca977ce0e4692aa70462dc86221fb622b4b9668",
+        "manifest_sha256": "619f759c6ed0e07ba294fcb2fa066b64808bbd59e92cc3f6538abd79187e3b03",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47413281279,
+      "checkpointed_at": "2026-12-04T19:55:51.863Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -35746,7 +35780,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -35759,7 +35793,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47410868141,
+  "last_discovery_run_id": 47413281279,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
