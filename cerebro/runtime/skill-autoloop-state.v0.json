@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-03T21:51:39.953Z",
+  "updated_at": "2026-12-04T07:54:00.054Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -613,7 +613,8 @@
     "github-wide-skills:9b9a57392e56e48a457c",
     "github-wide-skills:dcc54edea186839468cd",
     "github-wide-skills:6827b828ab523e5951d9",
-    "github-wide-skills:e4c8e5efc95eff1042b2"
+    "github-wide-skills:e4c8e5efc95eff1042b2",
+    "github-wide-skills:0b97f0de8d1e2670049e"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -3850,6 +3851,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47211086181,
       "checkpointed_at": "2026-12-03T21:51:39.953Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:0b97f0de8d1e2670049e": {
+      "candidate_id": "github-wide-skills:0b97f0de8d1e2670049e",
+      "name": "github-issue-claim-check",
+      "human_alias": "Github Issue Claim Check",
+      "wrapper_id": "skillwrap:dce8bb161be0b82edc9d",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 90.59,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "sx4im/prsmith",
+        "upstream_head_commit": "ce1f12f2fee8ff9c2c8214515d83079fab11bf01",
+        "manifest_sha256": "11597f2b794798eaa2241dbf4a00f1a10917ebd0be14eb26467fd3b724c53eb2",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47292871821,
+      "checkpointed_at": "2026-12-04T07:54:00.054Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -35707,7 +35744,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47211086181,
+  "last_discovery_run_id": 47292871821,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
