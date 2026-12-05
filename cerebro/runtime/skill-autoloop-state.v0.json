@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-05T23:10:20.275Z",
+  "updated_at": "2026-12-05T23:14:53.245Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -620,7 +620,8 @@
     "github-wide-skills:1e16bd34c871070dc9db",
     "github-wide-skills:a89400e7726f4133696a",
     "github-wide-skills:7c88352f62867e10c8d2",
-    "github-wide-skills:5a893b5b575ef9c67e0f"
+    "github-wide-skills:5a893b5b575ef9c67e0f",
+    "github-wide-skills:d7bf2d0f17852ede3cbd"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4032,6 +4033,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47560085351,
       "checkpointed_at": "2026-12-05T19:32:06.305Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:d7bf2d0f17852ede3cbd": {
+      "candidate_id": "github-wide-skills:d7bf2d0f17852ede3cbd",
+      "name": "cro",
+      "human_alias": "Cro",
+      "wrapper_id": "skillwrap:12be60935bbf2cdca2a4",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 88.52,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "Prathyum/skill-scanner",
+        "upstream_head_commit": "1b8d4be75c2e85bd99e6717670caf1d4b4600b15",
+        "manifest_sha256": "0f8588aba125de102498ca3bbaa0151c8ebffa0a7ad85c14d992ef16db02fb2d",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47581332282,
+      "checkpointed_at": "2026-12-05T23:14:53.245Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -35970,7 +36007,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -35983,7 +36020,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47580894442,
+  "last_discovery_run_id": 47581332282,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
