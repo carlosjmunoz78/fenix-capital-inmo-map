@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-05T02:40:16.097Z",
+  "updated_at": "2026-12-05T02:41:33.029Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -616,7 +616,8 @@
     "github-wide-skills:e4c8e5efc95eff1042b2",
     "github-wide-skills:0b97f0de8d1e2670049e",
     "github-wide-skills:deda6404f7c91915fa01",
-    "github-wide-skills:09a57a8db8d5ad10d4ac"
+    "github-wide-skills:09a57a8db8d5ad10d4ac",
+    "github-wide-skills:1e16bd34c871070dc9db"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -3922,6 +3923,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47450385037,
       "checkpointed_at": "2026-12-04T23:54:50.235Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:1e16bd34c871070dc9db": {
+      "candidate_id": "github-wide-skills:1e16bd34c871070dc9db",
+      "name": "mix-constitution",
+      "human_alias": "Mix Constitution",
+      "wrapper_id": "skillwrap:3760825c4072cbdca92b",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 87.62,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "Donnici/mix-dev-skills",
+        "upstream_head_commit": "0195859f6531bfd7d2959ff1d4d45bbd7b397839",
+        "manifest_sha256": "12c39960746c0dbfdecc4942ab043c878d537816cd69c0d6dde822be2056ae76",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47468983086,
+      "checkpointed_at": "2026-12-05T02:41:33.029Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -35817,7 +35854,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -35830,7 +35867,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47450385037,
+  "last_discovery_run_id": 47468983086,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
