@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-05T11:11:13.559Z",
+  "updated_at": "2026-12-05T11:13:31.242Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -617,7 +617,8 @@
     "github-wide-skills:0b97f0de8d1e2670049e",
     "github-wide-skills:deda6404f7c91915fa01",
     "github-wide-skills:09a57a8db8d5ad10d4ac",
-    "github-wide-skills:1e16bd34c871070dc9db"
+    "github-wide-skills:1e16bd34c871070dc9db",
+    "github-wide-skills:a89400e7726f4133696a"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -3959,6 +3960,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47468983086,
       "checkpointed_at": "2026-12-05T02:41:33.029Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:a89400e7726f4133696a": {
+      "candidate_id": "github-wide-skills:a89400e7726f4133696a",
+      "name": "aspnet-core-api-development",
+      "human_alias": "Aspnet Core Api Development",
+      "wrapper_id": "skillwrap:3aea3ceb0b8cf8d26181",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 87.24,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "dprakash2101/dotnet-production-agent-skills",
+        "upstream_head_commit": "52d6127ad09c7397fb0ae5db221b0c6b0f6120fd",
+        "manifest_sha256": "617ef9aa563b028d14329b3993f3d635a7b1ac5806bcd0b0f5239bf5425e39a8",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47513320942,
+      "checkpointed_at": "2026-12-05T11:13:31.242Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -35854,7 +35891,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -35867,7 +35904,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47495270904,
+  "last_discovery_run_id": 47513320942,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
