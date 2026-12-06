@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "state_type": "CEREBRO_LRN_HORIZON_RESULT",
+  "company_id": "fenix",
+  "engine_id": "LRN-001",
+  "environment": "PREPROD",
+  "version": "0.6.0",
+  "lock_key": "79364aaf3eae257c56162f9ec512f2e6d7f912f8c16dde46475fa4124d4b3754",
+  "horizon_bucket": "2026-11-30",
+  "cadence": "WEEKLY",
+  "task": "METALEARN_BOTTLENECK_AND_SUPERVISOR_SCAN",
+  "status": "GREEN",
+  "completed_at": "2026-12-06T13:37:56.896Z",
+  "evidence": {
+    "reports_considered": 7,
+    "learning_records_latest": 4119,
+    "held_total": 0,
+    "human_required": [],
+    "meta_metrics_ready": true,
+    "meta_review_status": "META_CANDIDATE_CREATED_HELD"
+  },
+  "meta_candidate_generated": true,
+  "meta_review": {
+    "schema_version": "1.0.0",
+    "company_id": "fenix",
+    "engine_id": "METALEARN-001",
+    "environment": "PREPROD",
+    "version": "0.6.0",
+    "reviewed_at": "2026-12-06T13:37:56.896Z",
+    "status": "META_CANDIDATE_CREATED_HELD",
+    "minimum_samples": 3,
+    "samples_total": 168,
+    "bottleneck": {
+      "stage": "learn",
+      "cost_or_latency": 967.9116566250007
+    },
+    "candidate": {
+      "meta_learning_id": "6225088da1157510395bcf7801fb9301985d946f7697599bd562af2ebf0e248e",
+      "company_id": "fenix",
+      "engine_id": "METALEARN-001",
+      "environment": "PREPROD",
+      "version": "0.6.0",
+      "target_stage": "learn",
+      "prior_strategy_version": "lrn-orchestration-0.6.0",
+      "candidate_strategy_version": "lrn-orchestration-0.6.0-opt-learn",
+      "dataset_scope": "LOCAL_PREPROD_STAGE_TIMINGS_LAST_168",
+      "metric_definition": {
+        "name": "mean_stage_duration_ms",
+        "direction": "MINIMIZE",
+        "current_value_ms": 967.9116566250007,
+        "p95_ms": 2028.7428919999998
+      },
+      "leakage_checks": {
+        "raw_customer_data": false,
+        "tenant_scope": "fenix",
+        "holdout_required_before_claim": true
+      },
+      "anti_gaming_checks": {
+        "quality_gates_must_not_degrade": true,
+        "cost_budget_eur": 0,
+        "authority_must_not_expand": true
+      },
+      "proposed_change": {
+        "type": "PROFILE_AND_OPTIMIZE_STAGE",
+        "target_stage": "learn",
+        "claim_status": "HYPOTHESIS_ONLY",
+        "requires_old_vs_new": true
+      },
+      "decision": null,
+      "state": "META_CANDIDATE",
+      "reduces_requirements": false,
+      "may_edit_judge": false,
+      "may_elevate_permissions": false,
+      "may_elevate_budget": false,
+      "prod_authorized": false,
+      "additional_cost_budget_eur": 0
+    },
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "independent_evaluation_required",
+        "independent_judge_required",
+        "rollback_required",
+        "rebuild_required"
+      ],
+      "next_gate": "HOLD",
+      "prod_authorized": false,
+      "prod_write_authorized": false
+    },
+    "automatic_promotion": false,
+    "additional_cost_eur": 0,
+    "prod_authorized": false,
+    "prod_write_authorized": false,
+    "trading_access": false
+  },
+  "factory_candidate_generated": false,
+  "supervisor_reason": "NO_CROSS_ENGINE_REPEATED_FAILURE_EVIDENCE",
+  "additional_cost_eur": 0,
+  "prod_authorized": false,
+  "prod_write_authorized": false,
+  "trading_access": false
+}
