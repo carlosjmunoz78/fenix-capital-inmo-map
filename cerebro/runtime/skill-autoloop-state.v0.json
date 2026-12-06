@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-06T01:16:47.096Z",
+  "updated_at": "2026-12-06T03:57:55.690Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -622,7 +622,8 @@
     "github-wide-skills:7c88352f62867e10c8d2",
     "github-wide-skills:5a893b5b575ef9c67e0f",
     "github-wide-skills:d7bf2d0f17852ede3cbd",
-    "github-wide-skills:0b02437421ec711f8c2d"
+    "github-wide-skills:0b02437421ec711f8c2d",
+    "github-wide-skills:d6a1fc631e82c76ef1bc"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4104,6 +4105,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47592206934,
       "checkpointed_at": "2026-12-06T01:16:47.096Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:d6a1fc631e82c76ef1bc": {
+      "candidate_id": "github-wide-skills:d6a1fc631e82c76ef1bc",
+      "name": "qa-army-test-writing",
+      "human_alias": "Qa Army Test Writing",
+      "wrapper_id": "skillwrap:7278ed9f9b0b32b38e23",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 86.36,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "QA-army/skills",
+        "upstream_head_commit": "582908a143ded136f846740908d6e0775151a32b",
+        "manifest_sha256": "396c245a1694c7c8ef0e911737bdab42a58992bd7c70c2afa52ba3397a70e0b1",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47605798718,
+      "checkpointed_at": "2026-12-06T03:57:55.690Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36055,7 +36090,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47592206934,
+  "last_discovery_run_id": 47605798718,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
