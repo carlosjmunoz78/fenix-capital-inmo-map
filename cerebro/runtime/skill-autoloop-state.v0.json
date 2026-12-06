@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-06T20:53:12.364Z",
+  "updated_at": "2026-12-06T21:51:55.927Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -626,7 +626,8 @@
     "github-wide-skills:d6a1fc631e82c76ef1bc",
     "github-wide-skills:587ade1369975d9916bd",
     "github-wide-skills:d64a8e882a0366fd5593",
-    "github-wide-skills:7a49ecbb165646d369fc"
+    "github-wide-skills:7a49ecbb165646d369fc",
+    "github-wide-skills:70ad82d165c005a30959"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4210,6 +4211,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47684371578,
       "checkpointed_at": "2026-12-06T18:18:22.641Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:70ad82d165c005a30959": {
+      "candidate_id": "github-wide-skills:70ad82d165c005a30959",
+      "name": "bug-bounty",
+      "human_alias": "Bug Bounty",
+      "wrapper_id": "skillwrap:6abd8147ba2bb85e007b",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 86.59,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "nolimits-sh/skills",
+        "upstream_head_commit": "5bf8a5c91b00a38c0b481faf55820a6f83a80348",
+        "manifest_sha256": "2209181d45964d1aa9315c60a4bf85d55bc17405a7e38e2711a656a5319c6569",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47706432795,
+      "checkpointed_at": "2026-12-06T21:51:55.927Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36193,7 +36230,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -36206,7 +36243,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47655973159,
+  "last_discovery_run_id": 47706432795,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
