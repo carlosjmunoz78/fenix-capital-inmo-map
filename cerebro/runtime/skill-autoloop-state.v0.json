@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-07T08:57:05.902Z",
+  "updated_at": "2026-12-07T09:00:03.816Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -629,7 +629,8 @@
     "github-wide-skills:7a49ecbb165646d369fc",
     "github-wide-skills:70ad82d165c005a30959",
     "github-wide-skills:6c2675f0852e0fd14a18",
-    "github-wide-skills:170c91b20c0c4d98aafa"
+    "github-wide-skills:170c91b20c0c4d98aafa",
+    "github-wide-skills:6a5a77137c367a6ef08d"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4283,6 +4284,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47742610082,
       "checkpointed_at": "2026-12-07T03:28:57.092Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:6a5a77137c367a6ef08d": {
+      "candidate_id": "github-wide-skills:6a5a77137c367a6ef08d",
+      "name": "engineering-review",
+      "human_alias": "Engineering Review",
+      "wrapper_id": "skillwrap:38a86bcf87c0b1dc9a05",
+      "domain": "security-identity-privacy",
+      "engine_bindings": [
+        "SEC-001",
+        "SEC-002",
+        "IAM-001",
+        "DPO-001",
+        "CMP-002",
+        "RED-001"
+      ],
+      "value_score": 89.03,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "brenbuilds1/skills",
+        "upstream_head_commit": "eabbc570fbdafa18192918a9c02b9cc580a696ef",
+        "manifest_sha256": "f04fc55fffa15afb4137e7edaffef1e42627ffece4b362560dbdd4ca133bfeb0",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47785483735,
+      "checkpointed_at": "2026-12-07T09:00:03.816Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36317,7 +36352,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -36330,7 +36365,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47742605917,
+  "last_discovery_run_id": 47785483735,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
