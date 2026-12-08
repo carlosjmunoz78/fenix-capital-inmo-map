@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-08T08:37:57.283Z",
+  "updated_at": "2026-12-08T16:41:04.985Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -634,7 +634,8 @@
     "github-wide-skills:cd66864038d1842d19f5",
     "github-wide-skills:ad40dfa5bfe5cc25392e",
     "github-wide-skills:0fdedd5fadcce7448ecd",
-    "github-wide-skills:0bb3143cee191ae9f2da"
+    "github-wide-skills:0bb3143cee191ae9f2da",
+    "github-wide-skills:0e5c4c81cf3da36e29f0"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4356,6 +4357,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 48021363991,
       "checkpointed_at": "2026-12-08T08:37:57.283Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:0e5c4c81cf3da36e29f0": {
+      "candidate_id": "github-wide-skills:0e5c4c81cf3da36e29f0",
+      "name": "compact-safe-handoff",
+      "human_alias": "Compact Safe Handoff",
+      "wrapper_id": "skillwrap:d1d051bcd057cf62863b",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 85.32,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "pabloiocom/skills",
+        "upstream_head_commit": "db34f53e02a371792c0ea4d9bee06b85a35dc8fe",
+        "manifest_sha256": "a908914c66c653fa026f51430eda118b4f4085b7d614fb5c1f2d1bfc7b3379e8",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 48108856543,
+      "checkpointed_at": "2026-12-08T16:41:04.985Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36542,7 +36579,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 48021363991,
+  "last_discovery_run_id": 48108856543,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
