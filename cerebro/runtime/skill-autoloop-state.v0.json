@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-08T08:35:43.237Z",
+  "updated_at": "2026-12-08T08:37:57.283Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -633,7 +633,8 @@
     "github-wide-skills:6a5a77137c367a6ef08d",
     "github-wide-skills:cd66864038d1842d19f5",
     "github-wide-skills:ad40dfa5bfe5cc25392e",
-    "github-wide-skills:0fdedd5fadcce7448ecd"
+    "github-wide-skills:0fdedd5fadcce7448ecd",
+    "github-wide-skills:0bb3143cee191ae9f2da"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4321,6 +4322,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47851705546,
       "checkpointed_at": "2026-12-07T15:15:38.824Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:0bb3143cee191ae9f2da": {
+      "candidate_id": "github-wide-skills:0bb3143cee191ae9f2da",
+      "name": "rjv-advisor-fable",
+      "human_alias": "Rjv Advisor Fable",
+      "wrapper_id": "skillwrap:ff78f85fc4aad03cab6b",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 85.91,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "rjvim/ai-skills",
+        "upstream_head_commit": "515024b5f9ffed0b843df25e32d0327d6e81322d",
+        "manifest_sha256": "a567bdb83c4003d98df9ed4fa0952867525728c1be7fe0e53359bcd9ac63f1db",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 48021363991,
+      "checkpointed_at": "2026-12-08T08:37:57.283Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36494,7 +36529,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -36507,7 +36542,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47995974280,
+  "last_discovery_run_id": 48021363991,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
