@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-08T03:43:04.897Z",
+  "updated_at": "2026-12-08T04:24:54.154Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -632,7 +632,8 @@
     "github-wide-skills:170c91b20c0c4d98aafa",
     "github-wide-skills:6a5a77137c367a6ef08d",
     "github-wide-skills:cd66864038d1842d19f5",
-    "github-wide-skills:ad40dfa5bfe5cc25392e"
+    "github-wide-skills:ad40dfa5bfe5cc25392e",
+    "github-wide-skills:0fdedd5fadcce7448ecd"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4320,6 +4321,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47851705546,
       "checkpointed_at": "2026-12-07T15:15:38.824Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:0fdedd5fadcce7448ecd": {
+      "candidate_id": "github-wide-skills:0fdedd5fadcce7448ecd",
+      "name": "repo-conventions",
+      "human_alias": "Repo Conventions",
+      "wrapper_id": "skillwrap:311166ba491e50624755",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 92.22,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "itsthecsguy/ratchet",
+        "upstream_head_commit": "1cf2e243ea39318d3d7bf0916ca614913d53b8de",
+        "manifest_sha256": "3989493fe54a18789b56df52611d568f2288c067867eb7c2526666947e167e29",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 47986298339,
+      "checkpointed_at": "2026-12-08T04:24:54.154Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36442,7 +36479,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "TERMINAL_HOLD_CONTINUE_OTHER_SAFE_WORK",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -36455,7 +36492,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 47855327232,
+  "last_discovery_run_id": 47986298339,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
