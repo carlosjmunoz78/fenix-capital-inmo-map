@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-08T02:30:59.876Z",
+  "updated_at": "2026-12-08T03:43:04.897Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -4320,42 +4320,6 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 47851705546,
       "checkpointed_at": "2026-12-07T15:15:38.824Z",
-      "human_required": null,
-      "external_skill_code_execution": false,
-      "customer_data_used": false,
-      "prod_write": false,
-      "trading_access": false,
-      "paid_fallback": false,
-      "additional_cost_eur": 0
-    },
-    "github-wide-skills:ad40dfa5bfe5cc25392e": {
-      "candidate_id": "github-wide-skills:ad40dfa5bfe5cc25392e",
-      "name": "agents-md-plan-first",
-      "human_alias": "Agents Md Plan First",
-      "wrapper_id": "skillwrap:8666836675311b338092",
-      "domain": "software-engineering-devops",
-      "engine_bindings": [
-        "FACT-001",
-        "ARCH-001",
-        "API-001",
-        "DEP-001",
-        "MIG-001",
-        "QA-001",
-        "REG-001",
-        "DOCS-001"
-      ],
-      "value_score": 91.52,
-      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
-      "evidence_refs": {
-        "upstream_full_name": "skilldrop-hq/skilldrop-examples",
-        "upstream_head_commit": "273d8793a5e1c5f38008ef6f916c4050343d0f91",
-        "manifest_sha256": "954cdf834b0313b038b5d95d5ac009eba5fecca869d3874a2ad415f09f222bc1",
-        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
-      },
-      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
-      "status": "WAITING_SAFE_HANDLER",
-      "source_discovery_run_id": 47943253412,
-      "checkpointed_at": "2026-12-07T23:20:10.086Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36431,9 +36395,54 @@
       },
       "updated_at": "2026-12-07T14:01:36.189Z",
       "prod_authorized": false
+    },
+    "github-wide-skills:ad40dfa5bfe5cc25392e": {
+      "candidate_id": "github-wide-skills:ad40dfa5bfe5cc25392e",
+      "name": "agents-md-plan-first",
+      "human_alias": "Agents Md Plan First",
+      "wrapper_id": "skillwrap:8666836675311b338092",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 91.52,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "skilldrop-hq/skilldrop-examples",
+        "upstream_head_commit": "273d8793a5e1c5f38008ef6f916c4050343d0f91",
+        "manifest_sha256": "954cdf834b0313b038b5d95d5ac009eba5fecca869d3874a2ad415f09f222bc1",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "SAFE_HANDLER_TERMINAL_HOLD",
+      "status": "TERMINAL_HOLD",
+      "source_discovery_run_id": 47943253412,
+      "checkpointed_at": "2026-12-07T23:20:10.086Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0,
+      "evidence": {
+        "reason": "STATIC_LAB_HOLD",
+        "decision_id": null,
+        "decision": null,
+        "human_required": null,
+        "source": "CEREBRO Skill AutoLoop Safe Handler V0"
+      },
+      "updated_at": "2026-12-08T03:43:04.897Z",
+      "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "TERMINAL_HOLD_CONTINUE_OTHER_SAFE_WORK",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
