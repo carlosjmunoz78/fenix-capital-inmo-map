@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "company_id": "fenix",
+  "engine_id": "LRN-001",
+  "environment": "PREPROD",
+  "version": "0.6.0",
+  "batch_ref": "sha256:d6c14cf213beb9d2cfbe6e6c7d9dab7e6a9ef9a60977bb26b2d990031d33bd2a",
+  "source_file": "remote-lrn-batch_30623d9b3fadfeee975208ca.json",
+  "processed_at": "2026-12-09T01:28:58.699Z",
+  "result": {
+    "status": "GREEN",
+    "persisted_total": 0,
+    "duplicates_total": 3,
+    "held_total": 0,
+    "human_required": []
+  },
+  "source_preserved": true,
+  "prod_authorized": false
+}
