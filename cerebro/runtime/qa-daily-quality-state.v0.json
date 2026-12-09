@@ -6,7 +6,7 @@
   "environment": "CONTROL_PLANE",
   "version": "0.2.0",
   "status": "FINDINGS_OPEN",
-  "updated_at": "2026-12-08T23:34:54.246Z",
+  "updated_at": "2026-12-09T11:21:56.943Z",
   "quality_score": 60,
   "previous_quality_score": 60,
   "quality_delta": 0,
@@ -50,7 +50,7 @@
       "project": "qa-desktop-chromium",
       "owner_engine": "WEB-001",
       "evidence": [
-        "Error: Fénix Capital Web uncaught page errors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Cannot read properties of undefined (reading 'hooks')\",\u001b[39m\n\u001b[31m+   \"wp is not defined\",\u001b[39m\n\u001b[31m+   \"Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\",\u001b[39m\n\u001b[31m+   \"this.$element.sticky is not a function\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  106 |   console.log(`CEREBRO_OBS:${JSON.stringify(observation)}`);\n  107 |   expect(observation.scrollWidth,`${target.name} horizontal overflow`).toBeLessThanOrEqual(observation.clientWidth+4);\n> 108 |   expect(pageErrors,`${target.name} uncaught page errors`).toEqual([]);\n      |                                                            ^\n  109 |\n  110 |   if(target.exploreLinks){\n  111 |    const links=await page.locator('a[href]').evaluateAll((nodes,origin)=>nodes\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/human-readonly-observation.spec.ts:108:60"
+        "Error: Fénix Capital Web uncaught page errors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  106 |   console.log(`CEREBRO_OBS:${JSON.stringify(observation)}`);\n  107 |   expect(observation.scrollWidth,`${target.name} horizontal overflow`).toBeLessThanOrEqual(observation.clientWidth+4);\n> 108 |   expect(pageErrors,`${target.name} uncaught page errors`).toEqual([]);\n      |                                                            ^\n  109 |\n  110 |   if(target.exploreLinks){\n  111 |    const links=await page.locator('a[href]').evaluateAll((nodes,origin)=>nodes\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/human-readonly-observation.spec.ts:108:60"
       ],
       "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
       "auto_fix_eligible": false
