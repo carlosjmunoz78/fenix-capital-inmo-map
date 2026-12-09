@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-09T06:09:26.773Z",
+  "updated_at": "2026-12-09T06:11:35.845Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -636,7 +636,8 @@
     "github-wide-skills:0fdedd5fadcce7448ecd",
     "github-wide-skills:0bb3143cee191ae9f2da",
     "github-wide-skills:0e5c4c81cf3da36e29f0",
-    "github-wide-skills:a7d6482400c5bf7c8bff"
+    "github-wide-skills:a7d6482400c5bf7c8bff",
+    "github-wide-skills:6acd2a2e74b02bf0a0d9"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4428,6 +4429,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 48214341029,
       "checkpointed_at": "2026-12-09T02:36:18.703Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:6acd2a2e74b02bf0a0d9": {
+      "candidate_id": "github-wide-skills:6acd2a2e74b02bf0a0d9",
+      "name": "devartslab-cv-compiler",
+      "human_alias": "Devartslab Cv Compiler",
+      "wrapper_id": "skillwrap:925c67e841c0a8cd68c9",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 85.11,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "DevArtsLab/agent-skills",
+        "upstream_head_commit": "b60b35ef03c3965063c74811a075ae472e44d0b2",
+        "manifest_sha256": "9dfc3c327429494cf32dfda4b3e207e0a5640ab3d7929c1b0cccc7f0a0d8a2b0",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 48241723740,
+      "checkpointed_at": "2026-12-09T06:11:35.845Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36601,7 +36636,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -36614,7 +36649,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 48214341029,
+  "last_discovery_run_id": 48241723740,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
