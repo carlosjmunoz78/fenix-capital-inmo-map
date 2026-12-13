@@ -6,7 +6,7 @@
   "environment": "CONTROL_PLANE",
   "version": "0.2.0",
   "status": "FINDINGS_OPEN",
-  "updated_at": "2026-12-13T00:08:52.914Z",
+  "updated_at": "2026-12-13T13:30:26.375Z",
   "quality_score": 60,
   "previous_quality_score": 60,
   "quality_delta": 0,
@@ -29,60 +29,101 @@
       "passed": 6
     },
     "WEB": {
-      "status": "RED",
-      "executed": 2,
-      "failed": 2,
-      "passed": 0
-    },
-    "PRODUCT": {
       "status": "GREEN",
       "executed": 2,
       "failed": 0,
       "passed": 2
+    },
+    "PRODUCT": {
+      "status": "RED",
+      "executed": 2,
+      "failed": 2,
+      "passed": 0
     }
   },
   "issues": [
     {
-      "fingerprint": "2bde0086f90207b526542ae3",
+      "fingerprint": "57076bcd76dda8e6642db6ab",
       "severity": "HIGH",
-      "kind": "WEB",
-      "title": "human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation",
+      "kind": "PRODUCT",
+      "title": "product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation",
       "project": "qa-desktop-chromium",
-      "owner_engine": "WEB-001",
+      "owner_engine": "QAB-001",
       "evidence": [
-        "Error: Fénix Capital Web uncaught page errors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  106 |   console.log(`CEREBRO_OBS:${JSON.stringify(observation)}`);\n  107 |   expect(observation.scrollWidth,`${target.name} horizontal overflow`).toBeLessThanOrEqual(observation.clientWidth+4);\n> 108 |   expect(pageErrors,`${target.name} uncaught page errors`).toEqual([]);\n      |                                                            ^\n  109 |\n  110 |   if(target.exploreLinks){\n  111 |    const links=await page.locator('a[href]').evaluateAll((nodes,origin)=>nodes\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/human-readonly-observation.spec.ts:108:60"
+        "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://aionoperator.com/aion-prueba-cliente-0-preprod/\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n   7 |   const pageErrors:string[]=[];\n   8 |   page.on('pageerror',error=>pageErrors.push(error.message));\n>  9 |   const response=await page.goto(productUrl,{waitUntil:'domcontentloaded',timeout:45000});\n     |                             ^\n  10 |   expect(response,'AION product PREPROD response').not.toBeNull();\n  11 |   if(response) expect(response.status()).toBeLessThan(500);\n  12 |   await expect(page.locator('body')).toBeVisible();\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/product-readonly-observation.spec.ts:9:29"
       ],
       "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
       "auto_fix_eligible": false
     },
     {
-      "fingerprint": "106a1d44c42fd29681abaa93",
+      "fingerprint": "1376f912951f14516044f089",
       "severity": "HIGH",
-      "kind": "WEB",
-      "title": "human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation",
+      "kind": "PRODUCT",
+      "title": "product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation",
       "project": "qa-mobile-chromium",
-      "owner_engine": "WEB-001",
+      "owner_engine": "QAB-001",
       "evidence": [
-        "Error: Fénix Capital Web uncaught page errors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  106 |   console.log(`CEREBRO_OBS:${JSON.stringify(observation)}`);\n  107 |   expect(observation.scrollWidth,`${target.name} horizontal overflow`).toBeLessThanOrEqual(observation.clientWidth+4);\n> 108 |   expect(pageErrors,`${target.name} uncaught page errors`).toEqual([]);\n      |                                                            ^\n  109 |\n  110 |   if(target.exploreLinks){\n  111 |    const links=await page.locator('a[href]').evaluateAll((nodes,origin)=>nodes\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/human-readonly-observation.spec.ts:108:60"
+        "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://aionoperator.com/aion-prueba-cliente-0-preprod/\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n   7 |   const pageErrors:string[]=[];\n   8 |   page.on('pageerror',error=>pageErrors.push(error.message));\n>  9 |   const response=await page.goto(productUrl,{waitUntil:'domcontentloaded',timeout:45000});\n     |                             ^\n  10 |   expect(response,'AION product PREPROD response').not.toBeNull();\n  11 |   if(response) expect(response.status()).toBeLessThan(500);\n  12 |   await expect(page.locator('body')).toBeVisible();\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/product-readonly-observation.spec.ts:9:29"
       ],
       "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
       "auto_fix_eligible": false
     }
   ],
   "issue_fingerprints": [
+    "57076bcd76dda8e6642db6ab",
+    "1376f912951f14516044f089"
+  ],
+  "new_issue_fingerprints": [
+    "57076bcd76dda8e6642db6ab",
+    "1376f912951f14516044f089"
+  ],
+  "resolved_issue_fingerprints": [
     "2bde0086f90207b526542ae3",
     "106a1d44c42fd29681abaa93"
   ],
-  "new_issue_fingerprints": [],
-  "resolved_issue_fingerprints": [],
-  "recurring_issue_fingerprints": [
-    "2bde0086f90207b526542ae3",
-    "106a1d44c42fd29681abaa93"
+  "recurring_issue_fingerprints": [],
+  "new_issues": [
+    {
+      "fingerprint": "57076bcd76dda8e6642db6ab",
+      "severity": "HIGH",
+      "kind": "PRODUCT",
+      "title": "product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation",
+      "project": "qa-desktop-chromium",
+      "owner_engine": "QAB-001",
+      "evidence": [
+        "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://aionoperator.com/aion-prueba-cliente-0-preprod/\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n   7 |   const pageErrors:string[]=[];\n   8 |   page.on('pageerror',error=>pageErrors.push(error.message));\n>  9 |   const response=await page.goto(productUrl,{waitUntil:'domcontentloaded',timeout:45000});\n     |                             ^\n  10 |   expect(response,'AION product PREPROD response').not.toBeNull();\n  11 |   if(response) expect(response.status()).toBeLessThan(500);\n  12 |   await expect(page.locator('body')).toBeVisible();\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/product-readonly-observation.spec.ts:9:29"
+      ],
+      "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
+      "auto_fix_eligible": false
+    },
+    {
+      "fingerprint": "1376f912951f14516044f089",
+      "severity": "HIGH",
+      "kind": "PRODUCT",
+      "title": "product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation",
+      "project": "qa-mobile-chromium",
+      "owner_engine": "QAB-001",
+      "evidence": [
+        "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://aionoperator.com/aion-prueba-cliente-0-preprod/\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n   7 |   const pageErrors:string[]=[];\n   8 |   page.on('pageerror',error=>pageErrors.push(error.message));\n>  9 |   const response=await page.goto(productUrl,{waitUntil:'domcontentloaded',timeout:45000});\n     |                             ^\n  10 |   expect(response,'AION product PREPROD response').not.toBeNull();\n  11 |   if(response) expect(response.status()).toBeLessThan(500);\n  12 |   await expect(page.locator('body')).toBeVisible();\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/product-readonly-observation.spec.ts:9:29"
+      ],
+      "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
+      "auto_fix_eligible": false
+    }
   ],
-  "new_issues": [],
-  "dispatch_queue": [],
+  "dispatch_queue": [
+    {
+      "fingerprint": "57076bcd76dda8e6642db6ab",
+      "owner_engine": "QAB-001",
+      "action": "REPRODUCE_AND_FIX_OR_ROUTE"
+    },
+    {
+      "fingerprint": "1376f912951f14516044f089",
+      "owner_engine": "QAB-001",
+      "action": "REPRODUCE_AND_FIX_OR_ROUTE"
+    }
+  ],
   "learned_regression_tests": 0,
-  "recurring_issues": 2,
+  "recurring_issues": 0,
   "human_required": [],
   "coverage": {
     "prod": "READ_ONLY_PUBLIC_SURFACES",
@@ -99,54 +140,26 @@
   },
   "improvement_scout": {
     "status": "IMPROVEMENTS_FOUND",
-    "observations_total": 6,
-    "candidates_total": 3,
+    "observations_total": 4,
+    "candidates_total": 4,
     "top_candidates": [
       {
-        "improvement_id": "qa-imp:2c72c8984471e786fdae5674",
-        "company_id": "fenix",
-        "engine_id": "HCI-001",
-        "environment": "PREPROD",
-        "version": "0.1.0",
-        "source": "QA-001_HUMAN_READONLY_OBSERVATION",
-        "target": "WEB:qa-mobile-chromium",
-        "dimension": "accessibility_names",
-        "title": "Controles interactivos visibles sin nombre accesible",
-        "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
-        "evidence": "unnamedInteractiveCount=1",
-        "confidence": 0.96,
-        "risk_class": "LOW",
-        "expected_metric_delta": {
-          "name": "unnamed_interactive_count",
-          "direction": "LOWER",
-          "measurement": "CONTROLLED_OLD_VS_NEW"
-        },
-        "next_gate": "OWNER_PREPROD_CANDIDATE",
-        "auto_fix_eligible": false,
-        "promotion_authorized": false,
-        "prod_authorized": false,
-        "prod_write_authorized": false,
-        "customer_data": false,
-        "trading_access": false,
-        "additional_cost_eur": 0
-      },
-      {
-        "improvement_id": "qa-imp:bff844dc5851a34667aad2b5",
+        "improvement_id": "qa-imp:8d10770927b05c3c549b03ec",
         "company_id": "fenix",
         "engine_id": "HCI-001",
         "environment": "PREPROD",
         "version": "0.1.0",
         "source": "QA-001_HUMAN_READONLY_OBSERVATION",
         "target": "WEB:qa-desktop-chromium",
-        "dimension": "accessibility_names",
-        "title": "Controles interactivos visibles sin nombre accesible",
-        "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
-        "evidence": "unnamedInteractiveCount=1",
-        "confidence": 0.96,
+        "dimension": "accessibility_semantics",
+        "title": "WEB sin landmark principal detectable",
+        "hypothesis": "Añadir una estructura semántica principal puede mejorar navegación asistida sin cambiar la lógica de negocio.",
+        "evidence": "mainCount=0",
+        "confidence": 0.95,
         "risk_class": "LOW",
         "expected_metric_delta": {
-          "name": "unnamed_interactive_count",
-          "direction": "LOWER",
+          "name": "accessible_main_landmark",
+          "direction": "HIGHER",
           "measurement": "CONTROLLED_OLD_VS_NEW"
         },
         "next_gate": "OWNER_PREPROD_CANDIDATE",
@@ -159,22 +172,78 @@
         "additional_cost_eur": 0
       },
       {
-        "improvement_id": "qa-imp:77b94801e84808d097513910",
+        "improvement_id": "qa-imp:db213ba0744836beb266503c",
         "company_id": "fenix",
         "engine_id": "HCI-001",
         "environment": "PREPROD",
         "version": "0.1.0",
         "source": "QA-001_HUMAN_READONLY_OBSERVATION",
         "target": "WEB:qa-mobile-chromium",
-        "dimension": "mobile_usability",
-        "title": "Objetivos táctiles potencialmente pequeños en móvil",
-        "hypothesis": "Aumentar el área táctil de controles pequeños puede reducir pulsaciones fallidas.",
-        "evidence": "smallTouchTargets=36",
-        "confidence": 0.8,
+        "dimension": "accessibility_semantics",
+        "title": "WEB sin landmark principal detectable",
+        "hypothesis": "Añadir una estructura semántica principal puede mejorar navegación asistida sin cambiar la lógica de negocio.",
+        "evidence": "mainCount=0",
+        "confidence": 0.95,
         "risk_class": "LOW",
         "expected_metric_delta": {
-          "name": "small_touch_target_count",
-          "direction": "LOWER",
+          "name": "accessible_main_landmark",
+          "direction": "HIGHER",
+          "measurement": "CONTROLLED_OLD_VS_NEW"
+        },
+        "next_gate": "OWNER_PREPROD_CANDIDATE",
+        "auto_fix_eligible": false,
+        "promotion_authorized": false,
+        "prod_authorized": false,
+        "prod_write_authorized": false,
+        "customer_data": false,
+        "trading_access": false,
+        "additional_cost_eur": 0
+      },
+      {
+        "improvement_id": "qa-imp:6aa1f568984da8a6bbf48d22",
+        "company_id": "fenix",
+        "engine_id": "SEO-001",
+        "environment": "PREPROD",
+        "version": "0.1.0",
+        "source": "QA-001_HUMAN_READONLY_OBSERVATION",
+        "target": "WEB:qa-desktop-chromium",
+        "dimension": "information_architecture",
+        "title": "Jerarquía H1 revisable en https://fenixcapital.es/",
+        "hypothesis": "Una jerarquía H1 inequívoca puede mejorar comprensión humana y estructura SEO.",
+        "evidence": "h1Count=0",
+        "confidence": 0.9,
+        "risk_class": "LOW",
+        "expected_metric_delta": {
+          "name": "single_primary_h1",
+          "direction": "HIGHER",
+          "measurement": "CONTROLLED_OLD_VS_NEW"
+        },
+        "next_gate": "OWNER_PREPROD_CANDIDATE",
+        "auto_fix_eligible": false,
+        "promotion_authorized": false,
+        "prod_authorized": false,
+        "prod_write_authorized": false,
+        "customer_data": false,
+        "trading_access": false,
+        "additional_cost_eur": 0
+      },
+      {
+        "improvement_id": "qa-imp:88077d0de23310cd55fd47b3",
+        "company_id": "fenix",
+        "engine_id": "SEO-001",
+        "environment": "PREPROD",
+        "version": "0.1.0",
+        "source": "QA-001_HUMAN_READONLY_OBSERVATION",
+        "target": "WEB:qa-mobile-chromium",
+        "dimension": "information_architecture",
+        "title": "Jerarquía H1 revisable en https://fenixcapital.es/",
+        "hypothesis": "Una jerarquía H1 inequívoca puede mejorar comprensión humana y estructura SEO.",
+        "evidence": "h1Count=0",
+        "confidence": 0.9,
+        "risk_class": "LOW",
+        "expected_metric_delta": {
+          "name": "single_primary_h1",
+          "direction": "HIGHER",
           "measurement": "CONTROLLED_OLD_VS_NEW"
         },
         "next_gate": "OWNER_PREPROD_CANDIDATE",
@@ -197,10 +266,10 @@
   },
   "remediation": {
     "status": "ROUTED_AUTONOMOUSLY_TO_PREPROD",
-    "open_cases": 5,
+    "open_cases": 6,
     "bug_cases": 2,
-    "improvement_cases": 3,
-    "candidate_packages_total": 5,
+    "improvement_cases": 4,
+    "candidate_packages_total": 6,
     "human_required": [],
     "next_gate": "OLD_VS_NEW_EXPERIMENT",
     "authority": {
@@ -220,8 +289,8 @@
   },
   "self_healing": {
     "status": "PLANS_READY",
-    "plans_total": 5,
-    "plan_ready": 5,
+    "plans_total": 6,
+    "plan_ready": 6,
     "human_required_total": 0,
     "next_gate": "OWNER_EXECUTOR_CAPABILITY_AUDIT",
     "execution_authority": {
@@ -240,7 +309,7 @@
     }
   },
   "learning_bridge": {
-    "signals_total": 0,
+    "signals_total": 4,
     "downstream": "CEREBRO_RSI_UNIVERSAL_LEARNING_INGRESS_V0",
     "repair_semantics": "PREPROD_CANDIDATE_ONLY_UNTIL_EXISTING_PROMOTION_GATES_AUTHORIZE_MORE",
     "prod_write_authorized": false,
