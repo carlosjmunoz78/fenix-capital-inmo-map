@@ -7,19 +7,19 @@
   "version": "0.6.0",
   "last_success": {
     "DAILY": "2026-12-13T07:37:55.158Z",
-    "WEEKLY": "2026-12-06T13:37:56.896Z",
+    "WEEKLY": "2026-12-13T19:12:32.988Z",
     "MONTHLY": "2026-12-04T05:19:20.885Z"
   },
-  "plans_emitted": 69,
+  "plans_emitted": 70,
   "additional_cost_eur": 0,
   "prod_authorized": false,
   "prod_write_authorized": false,
   "trading_access": false,
-  "last_planned_at": "2026-12-13T07:37:55.158Z",
+  "last_planned_at": "2026-12-13T19:12:32.988Z",
   "last_result": {
-    "cadence": "DAILY",
+    "cadence": "WEEKLY",
     "status": "GREEN",
-    "completed_at": "2026-12-13T07:37:55.158Z"
+    "completed_at": "2026-12-13T19:12:32.988Z"
   },
   "migration_history": [
     {
