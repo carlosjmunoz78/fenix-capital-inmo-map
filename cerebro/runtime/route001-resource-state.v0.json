@@ -5,9 +5,9 @@
   "engine_id": "ROUTE-001",
   "environment": "PREPROD_CONTROL_PLANE",
   "version": "0.2.0",
-  "updated_at": "2026-12-13T04:50:39.000Z",
-  "source_run_id": 49068599408,
-  "source_head_sha": "0a84c0b75d26aeac0512ab047d23819c547f76a1",
+  "updated_at": "2026-12-13T22:08:42.000Z",
+  "source_run_id": 49170433364,
+  "source_head_sha": "cf2342a7da39da357877604c861680c4daa5e7b5",
   "repository_visibility": "public",
   "resources": [
     {
@@ -29,7 +29,7 @@
       "current_observation": true,
       "evidence_refs": [
         "runtime:node:v24.22.3",
-        "github-run:49068599408"
+        "github-run:49170433364"
       ],
       "reason": null
     },
@@ -51,7 +51,7 @@
       "current_observation": true,
       "evidence_refs": [
         "runtime:python:Python 3.12.16",
-        "github-run:49068599408"
+        "github-run:49170433364"
       ],
       "reason": null
     },
@@ -77,7 +77,7 @@
       "evidence_refs": [
         "repo:visibility:public",
         "runtime:gh:gh version 2.106.0 (2026-11-25)",
-        "github-run:49068599408"
+        "github-run:49170433364"
       ],
       "reason": null
     },
@@ -211,8 +211,8 @@
     "selected_resource_class": "DETERMINISTIC_LOCAL",
     "actual_runtime": "node",
     "execution_provenance": "NODE_IN_PROCESS_FIXED_FIXTURE",
-    "observed_at": "2026-12-13T04:50:39.000Z",
-    "duration_ms": 0.676738,
+    "observed_at": "2026-12-13T22:08:42.000Z",
+    "duration_ms": 0.651524,
     "learning_events": 3,
     "business_execution": false
   },
@@ -225,9 +225,8 @@
   "multicompany_continuation": false,
   "additional_cost_eur": 0,
   "repeatability": {
-    "consecutive_live_green_cycles": 151,
+    "consecutive_live_green_cycles": 152,
     "recent_live_green_run_ids": [
-      47700149659,
       47784063821,
       47971182989,
       48136411302,
@@ -236,10 +235,11 @@
       48672038526,
       48816067176,
       48960063109,
-      49068599408
+      49068599408,
+      49170433364
     ],
     "last_rehearsal_status": "REPEATABILITY_REHEARSAL_GREEN",
-    "last_rehearsal_observed_at": "2026-12-13T04:50:39.000Z",
+    "last_rehearsal_observed_at": "2026-12-13T22:08:42.000Z",
     "fallback_rehearsal_green": true,
     "restoration_green": true,
     "full_loss_hold_green": true,
