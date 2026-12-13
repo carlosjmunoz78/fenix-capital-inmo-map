@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-12T11:31:43.077Z",
+  "updated_at": "2026-12-13T00:05:10.800Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -643,7 +643,8 @@
     "github-wide-skills:8c0ed607a6155a2e3737",
     "github-wide-skills:621fd7e4e8d1ed3f107a",
     "github-wide-skills:f7766bb1428a1be2e296",
-    "github-wide-skills:0c618089cbc7addca24a"
+    "github-wide-skills:0c618089cbc7addca24a",
+    "github-wide-skills:bd87daadea3e8ebdbe15"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4643,6 +4644,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 48969014516,
       "checkpointed_at": "2026-12-12T11:31:43.077Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:bd87daadea3e8ebdbe15": {
+      "candidate_id": "github-wide-skills:bd87daadea3e8ebdbe15",
+      "name": "ts-service",
+      "human_alias": "Ts Service",
+      "wrapper_id": "skillwrap:6f9a2f2097bfc30d47f4",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 86.8,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "itsthecsguy/ratchet",
+        "upstream_head_commit": "8a58d7ab1f1b0136fdb2108b58eeb78fc924f3d3",
+        "manifest_sha256": "5ee934cce5a7db53ca861244bb330e605434896cf4b7910e3d42782486f4be8f",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 49043625429,
+      "checkpointed_at": "2026-12-13T00:05:10.800Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -36880,7 +36917,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 48969014516,
+  "last_discovery_run_id": 49043625429,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
