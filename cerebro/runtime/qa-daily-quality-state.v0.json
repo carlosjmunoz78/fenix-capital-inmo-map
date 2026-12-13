@@ -6,7 +6,7 @@
   "environment": "CONTROL_PLANE",
   "version": "0.2.0",
   "status": "FINDINGS_OPEN",
-  "updated_at": "2026-12-12T05:54:33.036Z",
+  "updated_at": "2026-12-13T00:08:52.914Z",
   "quality_score": 60,
   "previous_quality_score": 60,
   "quality_delta": 0,
@@ -159,7 +159,7 @@
         "additional_cost_eur": 0
       },
       {
-        "improvement_id": "qa-imp:04812c9c0f8c6e34fa6d5e4d",
+        "improvement_id": "qa-imp:77b94801e84808d097513910",
         "company_id": "fenix",
         "engine_id": "HCI-001",
         "environment": "PREPROD",
@@ -169,7 +169,7 @@
         "dimension": "mobile_usability",
         "title": "Objetivos táctiles potencialmente pequeños en móvil",
         "hypothesis": "Aumentar el área táctil de controles pequeños puede reducir pulsaciones fallidas.",
-        "evidence": "smallTouchTargets=28",
+        "evidence": "smallTouchTargets=36",
         "confidence": 0.8,
         "risk_class": "LOW",
         "expected_metric_delta": {

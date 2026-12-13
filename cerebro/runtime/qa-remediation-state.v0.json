@@ -5,7 +5,7 @@
   "engine_id": "SELF-001",
   "environment": "PREPROD_CONTROL_PLANE",
   "version": "0.1.0",
-  "updated_at": "2026-12-12T05:54:33.136Z",
+  "updated_at": "2026-12-13T00:08:53.050Z",
   "status": "ROUTED_AUTONOMOUSLY_TO_PREPROD",
   "open_cases": 5,
   "bug_cases": 2,
@@ -122,12 +122,12 @@
       "additional_cost_eur": 0
     },
     {
-      "case_id": "qa-case:87b58b01b509b6c7e465c542",
+      "case_id": "qa-case:c8cc0c435cc8926fe58d08f6",
       "company_id": "fenix",
       "owner_engine": "HCI-001",
       "environment": "PREPROD",
       "source": "IMPROVEMENT",
-      "source_learning_id": "qa-learning:04812c9c0f8c6e34fa6d5e4d",
+      "source_learning_id": "qa-learning:77b94801e84808d097513910",
       "issue_severity": null,
       "state": "ROUTED_TO_PREPROD_OWNER",
       "human_required": null,
@@ -161,7 +161,7 @@
       ],
       "source_type": "ENGINE_ERROR",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-12T05:54:33.036Z",
+      "observed_at": "2026-12-13T00:08:52.914Z",
       "hypothesis": "Reproducir y corregir human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation sin relajar contratos debe reducir su reincidencia.",
       "expected_metric_delta": {
         "name": "qa_issue_presence",
@@ -194,7 +194,7 @@
       ],
       "source_type": "ENGINE_ERROR",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-12T05:54:33.036Z",
+      "observed_at": "2026-12-13T00:08:52.914Z",
       "hypothesis": "Reproducir y corregir human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation sin relajar contratos debe reducir su reincidencia.",
       "expected_metric_delta": {
         "name": "qa_issue_presence",
@@ -227,7 +227,7 @@
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-12T05:54:33.082Z",
+      "observed_at": "2026-12-13T00:08:52.977Z",
       "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
       "expected_metric_delta": {
         "name": "unnamed_interactive_count",
@@ -260,7 +260,7 @@
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-12T05:54:33.082Z",
+      "observed_at": "2026-12-13T00:08:52.977Z",
       "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
       "expected_metric_delta": {
         "name": "unnamed_interactive_count",
@@ -283,17 +283,17 @@
       "additional_cost_eur": 0
     },
     {
-      "learning_id": "qa-learning:04812c9c0f8c6e34fa6d5e4d",
+      "learning_id": "qa-learning:77b94801e84808d097513910",
       "company_id": "fenix",
       "engine_id": "HCI-001",
       "environment": "PREPROD",
       "version": "0.1.0",
       "source_event_ids": [
-        "qa-imp:04812c9c0f8c6e34fa6d5e4d"
+        "qa-imp:77b94801e84808d097513910"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-12T05:54:33.082Z",
+      "observed_at": "2026-12-13T00:08:52.977Z",
       "hypothesis": "Aumentar el área táctil de controles pequeños puede reducir pulsaciones fallidas.",
       "expected_metric_delta": {
         "name": "small_touch_target_count",
@@ -303,7 +303,7 @@
       "confidence": 0.8,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:04812c9c0f8c6e34fa6d5e4d"
+        "qa-improvement:qa-imp:77b94801e84808d097513910"
       ],
       "promotion_state": "CANDIDATE",
       "created_by": "QA-001",
@@ -347,7 +347,7 @@
       "evidence_refs": [
         "qa:2bde0086f90207b526542ae3"
       ],
-      "created_at": "2026-12-12T05:54:33.036Z",
+      "created_at": "2026-12-13T00:08:52.914Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
@@ -410,7 +410,7 @@
       "evidence_refs": [
         "qa:106a1d44c42fd29681abaa93"
       ],
-      "created_at": "2026-12-12T05:54:33.036Z",
+      "created_at": "2026-12-13T00:08:52.914Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
@@ -473,7 +473,7 @@
       "evidence_refs": [
         "qa-improvement:qa-imp:2c72c8984471e786fdae5674"
       ],
-      "created_at": "2026-12-12T05:54:33.082Z",
+      "created_at": "2026-12-13T00:08:52.977Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
@@ -536,7 +536,7 @@
       "evidence_refs": [
         "qa-improvement:qa-imp:bff844dc5851a34667aad2b5"
       ],
-      "created_at": "2026-12-12T05:54:33.082Z",
+      "created_at": "2026-12-13T00:08:52.977Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
@@ -572,18 +572,18 @@
     {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_VERSIONED_IMPROVEMENT_CANDIDATE",
-      "candidate_id": "cand:5a96950270b7c38001b902a6",
+      "candidate_id": "cand:bc229cf00762b13d6b405a4a",
       "company_id": "fenix",
       "engine_id": "HCI-001",
       "environment": "PREPROD",
       "baseline_version": "0.1.0",
       "baseline_version_source": "LEARNING_CONTEXT_VERSION_REQUIRES_OLD_CONTRACT_RESOLUTION",
       "baseline_verification_required": true,
-      "candidate_version": "0.1.0-rsi-cand.5a969502",
+      "candidate_version": "0.1.0-rsi-cand.bc229cf0",
       "learning_runtime_version": "0.1.0",
-      "source_learning_id": "qa-learning:04812c9c0f8c6e34fa6d5e4d",
+      "source_learning_id": "qa-learning:77b94801e84808d097513910",
       "source_event_ids": [
-        "qa-imp:04812c9c0f8c6e34fa6d5e4d"
+        "qa-imp:77b94801e84808d097513910"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
@@ -597,15 +597,15 @@
       "confidence": 0.8,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:04812c9c0f8c6e34fa6d5e4d"
+        "qa-improvement:qa-imp:77b94801e84808d097513910"
       ],
-      "created_at": "2026-12-12T05:54:33.082Z",
+      "created_at": "2026-12-13T00:08:52.977Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
         "required": true,
         "old_version": "0.1.0",
-        "new_version": "0.1.0-rsi-cand.5a969502",
+        "new_version": "0.1.0-rsi-cand.bc229cf0",
         "baseline_resolution_required": true,
         "dataset_kinds": [
           "HISTORICAL",
