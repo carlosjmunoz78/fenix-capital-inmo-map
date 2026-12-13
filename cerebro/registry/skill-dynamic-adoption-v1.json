@@ -2536,6 +2536,76 @@
       "promoted_at": "2026-10-25T19:10:15.139Z"
     },
     {
+      "candidate_id": "repo:45c1c6d3bf319b6fa8abe655780b",
+      "technical_name": "blog-article-design",
+      "source_locator": "github://TerminalSkills/skills@7e76370418c652bea0e656b351cdc1644b446fee/skills/blog-article-design",
+      "pinned_sha": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "snapshot_sha256": "45c1c6d3bf319b6fa8abe655780b90f80449a8d8695c8a889f1e1dbd25b55a3e",
+      "manifest_sha256": "07c4abd84edc6824d1963f54985b1ef6504873b7d41648437db6e7f5651f5519",
+      "outcome_hash": "726b345abe0169a36396f53ef08e1985a57dbc19bd880fa9485d3bf1b1862493",
+      "target_engine_bindings": [
+        "APP-001",
+        "ARCH-001",
+        "QA-001",
+        "WAUD-001",
+        "WEB-001"
+      ],
+      "capability_contracts": [
+        {
+          "capability_id": "repo:45c1c6d3bf319b6f:cap:1",
+          "technical_name": "blog-article-design",
+          "description": ">-",
+          "domains": [
+            {
+              "domain_id": "web-wordpress-frontend",
+              "engine_bindings": [
+                "APP-001",
+                "ARCH-001",
+                "QA-001",
+                "WAUD-001",
+                "WEB-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "closure_summary": {
+        "full_safe_preprod": true,
+        "per_binding_old_vs_new_pass": true,
+        "tribunal_pass": true,
+        "learning_feedback_green": true,
+        "observability_green": true,
+        "finops_green": true,
+        "audit_green": true,
+        "backup_ready": true,
+        "rollback_green": true,
+        "rebuild_green": true,
+        "idempotency_proven": true,
+        "cost_eur": 0,
+        "binding_count": 5
+      },
+      "company_id": "fenix",
+      "environment": "PREPROD",
+      "version": "1.2.0",
+      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
+      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
+      "current_evidence": null,
+      "observed_at": "2026-12-13T16:30:47.690Z",
+      "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "prod_mutation_authorized": false,
+      "permission_expansion_authorized": false,
+      "external_skill_code_execution": false,
+      "dependency_install_authorized": false,
+      "customer_data_authorized": false,
+      "paid_fallback": false,
+      "spend_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "capability_hash": "41b9a94b0b9e251adb4dcf5a3c1eb213eba9265b330a3746a97a160a82c956b6"
+    },
+    {
       "candidate_id": "repo:81043c06ec1eb1c22f014448550b",
       "technical_name": "blog-article-design",
       "source_locator": "github://TerminalSkills/skills@42289059901710441bfa8081c08c3a9f36b93f9c/skills/blog-article-design",
@@ -18010,11 +18080,11 @@
   ],
   "adoption_skips": [],
   "summary": {
-    "total": 178,
-    "inserted": 0,
+    "total": 179,
+    "inserted": 1,
     "updated": 0,
     "skipped": 0,
-    "pending_canary": 0,
+    "pending_canary": 1,
     "prod_readonly": 178
   }
 }
