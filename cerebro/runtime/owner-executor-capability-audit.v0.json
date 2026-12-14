@@ -5,11 +5,11 @@
   "engine_id": "AUTO-001",
   "environment": "PREPROD_CONTROL_PLANE",
   "version": "0.1.0",
-  "updated_at": "2026-12-13T13:31:20.327Z",
-  "source_healing_updated_at": "2026-12-13T13:30:26.500Z",
-  "owners_total": 3,
+  "updated_at": "2026-12-14T06:28:34.847Z",
+  "source_healing_updated_at": "2026-12-14T06:27:38.582Z",
+  "owners_total": 2,
   "verified_code_executors": 0,
-  "owners_without_verified_executor": 3,
+  "owners_without_verified_executor": 2,
   "status": "SAFE_HOLD_NO_VERIFIED_CODE_EXECUTOR",
   "owners": [
     {
@@ -24,23 +24,13 @@
       "next_action": "KEEP_SELF001_PLAN_ONLY"
     },
     {
-      "owner_engine": "QAB-001",
+      "owner_engine": "WEB-001",
       "status": "NO_VERIFIED_EXECUTOR",
-      "classification": "UNKNOWN_FAIL_CLOSED",
+      "classification": "OWNER_ASSISTED_NO_VERIFIED_CODE_EXECUTOR",
       "verified_code_executor": false,
       "evidence": [
-        "not-present-in-capability-registry"
-      ],
-      "next_action": "KEEP_SELF001_PLAN_ONLY"
-    },
-    {
-      "owner_engine": "SEO-001",
-      "status": "NO_VERIFIED_EXECUTOR",
-      "classification": "OWNER_CAPABILITY_NOT_CODE_EXECUTOR_VERIFIED",
-      "verified_code_executor": false,
-      "evidence": [
-        "domain-specific SEO automation exists separately",
-        "no-general-code-executor-authority inferred"
+        "engine-registry:WEB-001=AUTOMATED_ASSISTED",
+        "no-current-main-owner-code-executor-evidence"
       ],
       "next_action": "KEEP_SELF001_PLAN_ONLY"
     }
