@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-15T05:40:51.957Z",
+  "updated_at": "2026-12-15T05:43:06.011Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -648,7 +648,8 @@
     "github-wide-skills:127fb1e5f0b089aa4c5a",
     "github-wide-skills:84ec4b9345e0bbd252c0",
     "github-wide-skills:dc7e9f719bee705eddcd",
-    "github-wide-skills:f98f664737fa385a1ed9"
+    "github-wide-skills:f98f664737fa385a1ed9",
+    "github-wide-skills:b4d4eae8b911508a89fa"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4790,6 +4791,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 49409814933,
       "checkpointed_at": "2026-12-14T22:33:33.061Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:b4d4eae8b911508a89fa": {
+      "candidate_id": "github-wide-skills:b4d4eae8b911508a89fa",
+      "name": "astra-rendered-draft-av-review",
+      "human_alias": "Astra Rendered Draft Av Review",
+      "wrapper_id": "skillwrap:d9c2630125508653f50d",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 84.91,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "rhinorescuejason-cpu/ai-video-agent-skills",
+        "upstream_head_commit": "e9313d5d717ffc6270ed87634788a52c593c3bc2",
+        "manifest_sha256": "17673db9c8cf2a83de10eba7afd492b2a141ee9e82c121fd495068b79e630285",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 49473172765,
+      "checkpointed_at": "2026-12-15T05:43:06.011Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -37065,7 +37100,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -37078,7 +37113,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 49409814933,
+  "last_discovery_run_id": 49473172765,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
