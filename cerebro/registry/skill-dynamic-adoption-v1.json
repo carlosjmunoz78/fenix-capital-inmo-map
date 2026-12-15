@@ -4291,11 +4291,11 @@
         "binding_count": 5
       },
       "company_id": "fenix",
-      "environment": "PREPROD",
+      "environment": "PROD_CAPABILITY",
       "version": "1.2.0",
-      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
-      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
-      "current_evidence": null,
+      "status": "PROD_CAPABILITY_AVAILABLE_READONLY",
+      "current_scope": "READONLY_ADVISORY_ANALYZE_REVIEW_PLAN_OBSERVE",
+      "current_evidence": "GREEN_DYNAMIC_CLASS_VARIANCE_AUTHORITY_AE72C5B4_PROD_READONLY_CANARY",
       "observed_at": "2026-12-15T22:49:32.978Z",
       "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
       "prod_authorized": false,
@@ -4309,7 +4309,37 @@
       "spend_authorized": false,
       "trading_access": false,
       "additional_cost_eur": 0,
-      "capability_hash": "133aa825498944c1e3d56723d8d331c1f1ab19e239796c883b2914ed92e73ee2"
+      "capability_hash": "133aa825498944c1e3d56723d8d331c1f1ab19e239796c883b2914ed92e73ee2",
+      "canary": {
+        "status": "GREEN_DYNAMIC_CLASS_VARIANCE_AUTHORITY_AE72C5B4_PROD_READONLY_CANARY",
+        "candidate_id": "repo:6c9dca5200a6b0c20ab060c63aa4",
+        "technical_name": "class-variance-authority",
+        "head_sha": "9c8e6e707749836245126669e40b565e7dbf3b79",
+        "run_id": 49667315511,
+        "ref": "refs/heads/main",
+        "checked_bindings": [
+          "APP-001",
+          "ARCH-001",
+          "QA-001",
+          "WAUD-001",
+          "WEB-001"
+        ],
+        "checked_modes": [
+          "ADVISE",
+          "ANALYZE",
+          "REVIEW",
+          "PLAN",
+          "READONLY_OBSERVE"
+        ],
+        "side_effects": false,
+        "external_skill_code_execution": false,
+        "prod_write_authorized": false,
+        "prod_mutation_authorized": false,
+        "trading_access": false,
+        "additional_cost_eur": 0,
+        "observed_at": "2026-12-15T22:50:01.093Z"
+      },
+      "promoted_at": "2026-12-15T22:50:01.093Z"
     },
     {
       "candidate_id": "repo:4d676a38c2c612d9080ab5ca43f0",
@@ -18181,10 +18211,9 @@
   "adoption_skips": [],
   "summary": {
     "total": 180,
-    "inserted": 1,
-    "updated": 0,
+    "promoted": 1,
     "skipped": 0,
-    "pending_canary": 1,
-    "prod_readonly": 179
+    "pending_canary": 0,
+    "prod_readonly": 180
   }
 }
