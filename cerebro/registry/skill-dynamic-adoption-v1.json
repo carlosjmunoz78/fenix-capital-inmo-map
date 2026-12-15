@@ -4242,6 +4242,76 @@
       "promoted_at": "2026-11-08T20:42:17.890Z"
     },
     {
+      "candidate_id": "repo:6c9dca5200a6b0c20ab060c63aa4",
+      "technical_name": "class-variance-authority",
+      "source_locator": "github://TerminalSkills/skills@7e76370418c652bea0e656b351cdc1644b446fee/skills/class-variance-authority",
+      "pinned_sha": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "snapshot_sha256": "6c9dca5200a6b0c20ab060c63aa40ebffb41423bd69450b9346eaf1794593196",
+      "manifest_sha256": "a59d65075eb94a6521031d7a188a6cf077ac0862dfd55f61889347b1858fa1e6",
+      "outcome_hash": "7936d41bc482473a265971ea272c3c5d81b35bc63b5b8b7d725123007f31c34f",
+      "target_engine_bindings": [
+        "APP-001",
+        "ARCH-001",
+        "QA-001",
+        "WAUD-001",
+        "WEB-001"
+      ],
+      "capability_contracts": [
+        {
+          "capability_id": "repo:6c9dca5200a6b0c2:cap:1",
+          "technical_name": "class-variance-authority",
+          "description": ">-",
+          "domains": [
+            {
+              "domain_id": "web-wordpress-frontend",
+              "engine_bindings": [
+                "APP-001",
+                "ARCH-001",
+                "QA-001",
+                "WAUD-001",
+                "WEB-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "closure_summary": {
+        "full_safe_preprod": true,
+        "per_binding_old_vs_new_pass": true,
+        "tribunal_pass": true,
+        "learning_feedback_green": true,
+        "observability_green": true,
+        "finops_green": true,
+        "audit_green": true,
+        "backup_ready": true,
+        "rollback_green": true,
+        "rebuild_green": true,
+        "idempotency_proven": true,
+        "cost_eur": 0,
+        "binding_count": 5
+      },
+      "company_id": "fenix",
+      "environment": "PREPROD",
+      "version": "1.2.0",
+      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
+      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
+      "current_evidence": null,
+      "observed_at": "2026-12-15T22:49:32.978Z",
+      "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "prod_mutation_authorized": false,
+      "permission_expansion_authorized": false,
+      "external_skill_code_execution": false,
+      "dependency_install_authorized": false,
+      "customer_data_authorized": false,
+      "paid_fallback": false,
+      "spend_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "capability_hash": "133aa825498944c1e3d56723d8d331c1f1ab19e239796c883b2914ed92e73ee2"
+    },
+    {
       "candidate_id": "repo:4d676a38c2c612d9080ab5ca43f0",
       "technical_name": "claymorphism",
       "source_locator": "github://bergside/awesome-design-skills@f631a09b4fcc0166f2e2c1a8c81906ef680c57e8/skills/claymorphism",
@@ -18110,11 +18180,11 @@
   ],
   "adoption_skips": [],
   "summary": {
-    "total": 179,
-    "inserted": 0,
+    "total": 180,
+    "inserted": 1,
     "updated": 0,
     "skipped": 0,
-    "pending_canary": 0,
+    "pending_canary": 1,
     "prod_readonly": 179
   }
 }
