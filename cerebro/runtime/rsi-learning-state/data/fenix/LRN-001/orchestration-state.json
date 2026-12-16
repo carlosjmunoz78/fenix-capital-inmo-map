@@ -15,7 +15,7 @@
   "prod_authorized": false,
   "prod_write_authorized": false,
   "trading_access": false,
-  "last_planned_at": "2026-12-16T00:28:44.451Z",
+  "last_planned_at": "2026-12-16T03:36:25.089Z",
   "last_result": {
     "cadence": "DAILY",
     "status": "GREEN",
