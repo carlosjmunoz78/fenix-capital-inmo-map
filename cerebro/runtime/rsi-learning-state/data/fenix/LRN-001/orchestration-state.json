@@ -6,20 +6,20 @@
   "environment": "PREPROD",
   "version": "0.6.0",
   "last_success": {
-    "DAILY": "2026-12-14T10:47:57.714Z",
+    "DAILY": "2026-12-16T00:28:44.451Z",
     "WEEKLY": "2026-12-13T19:12:32.988Z",
     "MONTHLY": "2026-12-04T05:19:20.885Z"
   },
-  "plans_emitted": 71,
+  "plans_emitted": 72,
   "additional_cost_eur": 0,
   "prod_authorized": false,
   "prod_write_authorized": false,
   "trading_access": false,
-  "last_planned_at": "2026-12-15T08:00:15.067Z",
+  "last_planned_at": "2026-12-16T00:28:44.451Z",
   "last_result": {
     "cadence": "DAILY",
     "status": "GREEN",
-    "completed_at": "2026-12-14T10:47:57.714Z"
+    "completed_at": "2026-12-16T00:28:44.451Z"
   },
   "migration_history": [
     {
