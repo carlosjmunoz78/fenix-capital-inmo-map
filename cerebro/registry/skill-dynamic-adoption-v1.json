@@ -4991,11 +4991,11 @@
         "binding_count": 5
       },
       "company_id": "fenix",
-      "environment": "PREPROD",
+      "environment": "PROD_CAPABILITY",
       "version": "1.2.0",
-      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
-      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
-      "current_evidence": null,
+      "status": "PROD_CAPABILITY_AVAILABLE_READONLY",
+      "current_scope": "READONLY_ADVISORY_ANALYZE_REVIEW_PLAN_OBSERVE",
+      "current_evidence": "GREEN_DYNAMIC_COMFYUI_DC1AE717_PROD_READONLY_CANARY",
       "observed_at": "2026-12-16T10:07:39.276Z",
       "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
       "prod_authorized": false,
@@ -5009,7 +5009,37 @@
       "spend_authorized": false,
       "trading_access": false,
       "additional_cost_eur": 0,
-      "capability_hash": "460c8de4d99ca1212db192bcba313ff0c5c13cd302e14f53e702c8a748d30eab"
+      "capability_hash": "460c8de4d99ca1212db192bcba313ff0c5c13cd302e14f53e702c8a748d30eab",
+      "canary": {
+        "status": "GREEN_DYNAMIC_COMFYUI_DC1AE717_PROD_READONLY_CANARY",
+        "candidate_id": "repo:213c79607753336cb439da82d3f2",
+        "technical_name": "comfyui",
+        "head_sha": "6c6ffaf0ced8b42d889226d81d1648589f7af4a0",
+        "run_id": 49771391025,
+        "ref": "refs/heads/main",
+        "checked_bindings": [
+          "APP-001",
+          "ARCH-001",
+          "QA-001",
+          "WAUD-001",
+          "WEB-001"
+        ],
+        "checked_modes": [
+          "ADVISE",
+          "ANALYZE",
+          "REVIEW",
+          "PLAN",
+          "READONLY_OBSERVE"
+        ],
+        "side_effects": false,
+        "external_skill_code_execution": false,
+        "prod_write_authorized": false,
+        "prod_mutation_authorized": false,
+        "trading_access": false,
+        "additional_cost_eur": 0,
+        "observed_at": "2026-12-16T10:08:03.093Z"
+      },
+      "promoted_at": "2026-12-16T10:08:03.093Z"
     },
     {
       "candidate_id": "repo:3a92a95d58b0f26a21406b0d19bd",
@@ -18281,10 +18311,9 @@
   "adoption_skips": [],
   "summary": {
     "total": 181,
-    "inserted": 1,
-    "updated": 0,
+    "promoted": 1,
     "skipped": 0,
-    "pending_canary": 1,
-    "prod_readonly": 180
+    "pending_canary": 0,
+    "prod_readonly": 181
   }
 }
