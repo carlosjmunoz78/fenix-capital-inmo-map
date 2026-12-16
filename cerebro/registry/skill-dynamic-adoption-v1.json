@@ -4942,6 +4942,76 @@
       "promoted_at": "2026-11-09T06:37:00.493Z"
     },
     {
+      "candidate_id": "repo:213c79607753336cb439da82d3f2",
+      "technical_name": "comfyui",
+      "source_locator": "github://TerminalSkills/skills@7e76370418c652bea0e656b351cdc1644b446fee/skills/comfyui",
+      "pinned_sha": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "snapshot_sha256": "213c79607753336cb439da82d3f2d39c5eabe6677cda458b2b4efac080d9d312",
+      "manifest_sha256": "116ec6c17ecca953c07c4c07bbad40fa25d3c6f076fe53bf1cea3b607da728a1",
+      "outcome_hash": "0dfec2de40a060114279d8e4d4707cf1796fd4824911cc9557861f40f2097237",
+      "target_engine_bindings": [
+        "APP-001",
+        "ARCH-001",
+        "QA-001",
+        "WAUD-001",
+        "WEB-001"
+      ],
+      "capability_contracts": [
+        {
+          "capability_id": "repo:213c79607753336c:cap:1",
+          "technical_name": "comfyui",
+          "description": ">-",
+          "domains": [
+            {
+              "domain_id": "web-wordpress-frontend",
+              "engine_bindings": [
+                "APP-001",
+                "ARCH-001",
+                "QA-001",
+                "WAUD-001",
+                "WEB-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "closure_summary": {
+        "full_safe_preprod": true,
+        "per_binding_old_vs_new_pass": true,
+        "tribunal_pass": true,
+        "learning_feedback_green": true,
+        "observability_green": true,
+        "finops_green": true,
+        "audit_green": true,
+        "backup_ready": true,
+        "rollback_green": true,
+        "rebuild_green": true,
+        "idempotency_proven": true,
+        "cost_eur": 0,
+        "binding_count": 5
+      },
+      "company_id": "fenix",
+      "environment": "PREPROD",
+      "version": "1.2.0",
+      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
+      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
+      "current_evidence": null,
+      "observed_at": "2026-12-16T10:07:39.276Z",
+      "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "prod_mutation_authorized": false,
+      "permission_expansion_authorized": false,
+      "external_skill_code_execution": false,
+      "dependency_install_authorized": false,
+      "customer_data_authorized": false,
+      "paid_fallback": false,
+      "spend_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "capability_hash": "460c8de4d99ca1212db192bcba313ff0c5c13cd302e14f53e702c8a748d30eab"
+    },
+    {
       "candidate_id": "repo:3a92a95d58b0f26a21406b0d19bd",
       "technical_name": "comfyui",
       "source_locator": "github://TerminalSkills/skills@0abb852010feb21984fa40f0bf52352a440ae6d4/skills/comfyui",
@@ -18210,10 +18280,11 @@
   ],
   "adoption_skips": [],
   "summary": {
-    "total": 180,
-    "promoted": 1,
+    "total": 181,
+    "inserted": 1,
+    "updated": 0,
     "skipped": 0,
-    "pending_canary": 0,
+    "pending_canary": 1,
     "prod_readonly": 180
   }
 }
