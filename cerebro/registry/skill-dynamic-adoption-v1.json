@@ -7191,11 +7191,11 @@
         "binding_count": 5
       },
       "company_id": "fenix",
-      "environment": "PREPROD",
+      "environment": "PROD_CAPABILITY",
       "version": "1.2.0",
-      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
-      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
-      "current_evidence": null,
+      "status": "PROD_CAPABILITY_AVAILABLE_READONLY",
+      "current_scope": "READONLY_ADVISORY_ANALYZE_REVIEW_PLAN_OBSERVE",
+      "current_evidence": "GREEN_DYNAMIC_FIGMA_TO_CODE_433C70CF_PROD_READONLY_CANARY",
       "observed_at": "2026-12-17T22:59:19.121Z",
       "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
       "prod_authorized": false,
@@ -7209,7 +7209,37 @@
       "spend_authorized": false,
       "trading_access": false,
       "additional_cost_eur": 0,
-      "capability_hash": "4de214c89daa0219d8c01a0410339ccb3122affb2c80c234a65ad979558e15c2"
+      "capability_hash": "4de214c89daa0219d8c01a0410339ccb3122affb2c80c234a65ad979558e15c2",
+      "canary": {
+        "status": "GREEN_DYNAMIC_FIGMA_TO_CODE_433C70CF_PROD_READONLY_CANARY",
+        "candidate_id": "repo:02d98e9bbcd55e1861578190fed7",
+        "technical_name": "figma-to-code",
+        "head_sha": "bd5f1c184b6e8ced83dadcef10634fd6c7bca084",
+        "run_id": 50178500256,
+        "ref": "refs/heads/main",
+        "checked_bindings": [
+          "APP-001",
+          "ARCH-001",
+          "QA-001",
+          "WAUD-001",
+          "WEB-001"
+        ],
+        "checked_modes": [
+          "ADVISE",
+          "ANALYZE",
+          "REVIEW",
+          "PLAN",
+          "READONLY_OBSERVE"
+        ],
+        "side_effects": false,
+        "external_skill_code_execution": false,
+        "prod_write_authorized": false,
+        "prod_mutation_authorized": false,
+        "trading_access": false,
+        "additional_cost_eur": 0,
+        "observed_at": "2026-12-17T22:59:40.643Z"
+      },
+      "promoted_at": "2026-12-17T22:59:40.643Z"
     },
     {
       "candidate_id": "repo:099492f2f46badf9ac64eca12b4d",
@@ -18381,10 +18411,9 @@
   "adoption_skips": [],
   "summary": {
     "total": 182,
-    "inserted": 1,
-    "updated": 0,
+    "promoted": 1,
     "skipped": 0,
-    "pending_canary": 1,
-    "prod_readonly": 181
+    "pending_canary": 0,
+    "prod_readonly": 182
   }
 }
