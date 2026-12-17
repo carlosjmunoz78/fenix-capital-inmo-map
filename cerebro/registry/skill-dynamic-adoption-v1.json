@@ -7142,6 +7142,76 @@
       "promoted_at": "2026-10-22T15:23:06.998Z"
     },
     {
+      "candidate_id": "repo:02d98e9bbcd55e1861578190fed7",
+      "technical_name": "figma-to-code",
+      "source_locator": "github://TerminalSkills/skills@7e76370418c652bea0e656b351cdc1644b446fee/skills/figma-to-code",
+      "pinned_sha": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "snapshot_sha256": "02d98e9bbcd55e1861578190fed7e3fefd4cde38b4af323e4ea7914731b5032d",
+      "manifest_sha256": "ac53aa4ce5bae637204228b5e8b3bbad4ade9d83a6a4b33586ad7b6bc709bc20",
+      "outcome_hash": "d15f93daecbd98f762205a2d63e620d596e8d0ea5c02b022a43fdf53d6939dbc",
+      "target_engine_bindings": [
+        "APP-001",
+        "ARCH-001",
+        "QA-001",
+        "WAUD-001",
+        "WEB-001"
+      ],
+      "capability_contracts": [
+        {
+          "capability_id": "repo:02d98e9bbcd55e18:cap:1",
+          "technical_name": "figma-to-code",
+          "description": ">-",
+          "domains": [
+            {
+              "domain_id": "web-wordpress-frontend",
+              "engine_bindings": [
+                "APP-001",
+                "ARCH-001",
+                "QA-001",
+                "WAUD-001",
+                "WEB-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "closure_summary": {
+        "full_safe_preprod": true,
+        "per_binding_old_vs_new_pass": true,
+        "tribunal_pass": true,
+        "learning_feedback_green": true,
+        "observability_green": true,
+        "finops_green": true,
+        "audit_green": true,
+        "backup_ready": true,
+        "rollback_green": true,
+        "rebuild_green": true,
+        "idempotency_proven": true,
+        "cost_eur": 0,
+        "binding_count": 5
+      },
+      "company_id": "fenix",
+      "environment": "PREPROD",
+      "version": "1.2.0",
+      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
+      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
+      "current_evidence": null,
+      "observed_at": "2026-12-17T22:59:19.121Z",
+      "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "prod_mutation_authorized": false,
+      "permission_expansion_authorized": false,
+      "external_skill_code_execution": false,
+      "dependency_install_authorized": false,
+      "customer_data_authorized": false,
+      "paid_fallback": false,
+      "spend_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "capability_hash": "4de214c89daa0219d8c01a0410339ccb3122affb2c80c234a65ad979558e15c2"
+    },
+    {
       "candidate_id": "repo:099492f2f46badf9ac64eca12b4d",
       "technical_name": "figma-to-code",
       "source_locator": "github://TerminalSkills/skills@3bfbf7f76459d89422eddc0e5f572ad0e6c393c9/skills/figma-to-code",
@@ -18310,11 +18380,11 @@
   ],
   "adoption_skips": [],
   "summary": {
-    "total": 181,
-    "inserted": 0,
+    "total": 182,
+    "inserted": 1,
     "updated": 0,
     "skipped": 0,
-    "pending_canary": 0,
+    "pending_canary": 1,
     "prod_readonly": 181
   }
 }
