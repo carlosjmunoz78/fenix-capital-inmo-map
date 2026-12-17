@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-16T23:25:12.353Z",
+  "updated_at": "2026-12-17T00:56:19.817Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -652,7 +652,8 @@
     "github-wide-skills:b4d4eae8b911508a89fa",
     "github-wide-skills:59ca04bc16fbb398d029",
     "github-wide-skills:78a3f005d8c58f01e617",
-    "github-wide-skills:36d6191ba4ff2793497f"
+    "github-wide-skills:36d6191ba4ff2793497f",
+    "github-wide-skills:960c2d40c59eb630fe1f"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4900,6 +4901,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 49877868700,
       "checkpointed_at": "2026-12-16T18:56:14.825Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:960c2d40c59eb630fe1f": {
+      "candidate_id": "github-wide-skills:960c2d40c59eb630fe1f",
+      "name": "k8s-manifest-hardening",
+      "human_alias": "K8s Manifest Hardening",
+      "wrapper_id": "skillwrap:3fdf6bbe0e7c92b53c5c",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 89.37,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "KzGian/ai-context-hub",
+        "upstream_head_commit": "65bb46276c6aa66c6ab8c15742a0ae97623c1227",
+        "manifest_sha256": "a7b3157e44476f841d255ef3e3b96282f51bf873bfc714c34df5550eea648f2b",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 49945940966,
+      "checkpointed_at": "2026-12-17T00:56:19.817Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -37223,7 +37260,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -37236,7 +37273,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 49931195494,
+  "last_discovery_run_id": 49945940966,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
