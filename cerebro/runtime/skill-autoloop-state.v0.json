@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-17T10:33:54.315Z",
+  "updated_at": "2026-12-17T10:37:10.922Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -655,7 +655,8 @@
     "github-wide-skills:36d6191ba4ff2793497f",
     "github-wide-skills:960c2d40c59eb630fe1f",
     "github-wide-skills:c6e4c2ccc0484238cba2",
-    "github-wide-skills:f7962dbb3036954cef7d"
+    "github-wide-skills:f7962dbb3036954cef7d",
+    "github-wide-skills:c961eefb2779f24cf342"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -4939,6 +4940,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 49999157993,
       "checkpointed_at": "2026-12-17T07:16:39.490Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:c961eefb2779f24cf342": {
+      "candidate_id": "github-wide-skills:c961eefb2779f24cf342",
+      "name": "rule-to-guardrail",
+      "human_alias": "Rule To Guardrail",
+      "wrapper_id": "skillwrap:7d19097104b7c0f65376",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 90.76,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "dongbai1395491616/agent-slop-guard",
+        "upstream_head_commit": "6abefb4467c15ba7019cab2e11e97e6ce49a5c2f",
+        "manifest_sha256": "f2641ca476ec981c06f90ce1295d9055ec879e379aad16e0ada65fe7a8a8c220",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50033132094,
+      "checkpointed_at": "2026-12-17T10:37:10.922Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -37364,7 +37401,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -37377,7 +37414,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 49999157993,
+  "last_discovery_run_id": 50033132094,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
