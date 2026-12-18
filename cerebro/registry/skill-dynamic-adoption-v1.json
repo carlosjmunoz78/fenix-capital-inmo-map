@@ -175,11 +175,11 @@
         "binding_count": 6
       },
       "company_id": "fenix",
-      "environment": "PREPROD",
+      "environment": "PROD_CAPABILITY",
       "version": "1.2.0",
-      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
-      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
-      "current_evidence": null,
+      "status": "PROD_CAPABILITY_AVAILABLE_READONLY",
+      "current_scope": "READONLY_ADVISORY_ANALYZE_REVIEW_PLAN_OBSERVE",
+      "current_evidence": "GREEN_DYNAMIC_3X_UI_67169464_PROD_READONLY_CANARY",
       "observed_at": "2026-12-18T08:20:02.969Z",
       "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
       "prod_authorized": false,
@@ -193,7 +193,38 @@
       "spend_authorized": false,
       "trading_access": false,
       "additional_cost_eur": 0,
-      "capability_hash": "5ad7e3369dd6980f5809cd10bc229827595a128f1d938949c79fab384bd8cbc1"
+      "capability_hash": "5ad7e3369dd6980f5809cd10bc229827595a128f1d938949c79fab384bd8cbc1",
+      "canary": {
+        "status": "GREEN_DYNAMIC_3X_UI_67169464_PROD_READONLY_CANARY",
+        "candidate_id": "repo:e15f504d9506b7a924bd873de03a",
+        "technical_name": "3x-ui",
+        "head_sha": "b4c2f151a32423c580fcb092a2284f57f57dfd20",
+        "run_id": 50255820700,
+        "ref": "refs/heads/main",
+        "checked_bindings": [
+          "CMP-002",
+          "DPO-001",
+          "IAM-001",
+          "RED-001",
+          "SEC-001",
+          "SEC-002"
+        ],
+        "checked_modes": [
+          "ADVISE",
+          "ANALYZE",
+          "REVIEW",
+          "PLAN",
+          "READONLY_OBSERVE"
+        ],
+        "side_effects": false,
+        "external_skill_code_execution": false,
+        "prod_write_authorized": false,
+        "prod_mutation_authorized": false,
+        "trading_access": false,
+        "additional_cost_eur": 0,
+        "observed_at": "2026-12-18T08:20:21.390Z"
+      },
+      "promoted_at": "2026-12-18T08:20:21.390Z"
     },
     {
       "candidate_id": "repo:20e3c88e5f9d65bf4287eaf3ac39",
@@ -18483,10 +18514,9 @@
   "adoption_skips": [],
   "summary": {
     "total": 183,
-    "inserted": 1,
-    "updated": 0,
+    "promoted": 1,
     "skipped": 0,
-    "pending_canary": 1,
-    "prod_readonly": 182
+    "pending_canary": 0,
+    "prod_readonly": 183
   }
 }
