@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-18T02:10:46.549Z",
+  "updated_at": "2026-12-18T05:17:58.582Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -661,7 +661,8 @@
     "github-wide-skills:51e2dfd8046ad565b65f",
     "github-wide-skills:fb36fc0894663704529c",
     "github-wide-skills:a8c842eeb558af349cf3",
-    "github-wide-skills:4eeb129c277df62bf70e"
+    "github-wide-skills:4eeb129c277df62bf70e",
+    "github-wide-skills:a5adbb3dd0b06cbbf902"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5085,6 +5086,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50197456052,
       "checkpointed_at": "2026-12-18T01:01:32.938Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:a5adbb3dd0b06cbbf902": {
+      "candidate_id": "github-wide-skills:a5adbb3dd0b06cbbf902",
+      "name": "harness-evolve",
+      "human_alias": "Harness Evolve",
+      "wrapper_id": "skillwrap:a9715bacf8e900bb0573",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 84.15,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "AgentGameLab/skills",
+        "upstream_head_commit": "4e13f2131d99d3f73b464414ef92b876e5f41e1e",
+        "manifest_sha256": "fa40006d4e98a9ce0fe6e21765c6c00de1da7351c514912b4a5d835c69823198",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50231030514,
+      "checkpointed_at": "2026-12-18T05:17:58.582Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -37600,7 +37635,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -37613,7 +37648,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50207164039,
+  "last_discovery_run_id": 50231030514,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
