@@ -676,11 +676,11 @@
         "binding_count": 5
       },
       "company_id": "fenix",
-      "environment": "PREPROD",
+      "environment": "PROD_CAPABILITY",
       "version": "1.2.0",
-      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
-      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
-      "current_evidence": null,
+      "status": "PROD_CAPABILITY_AVAILABLE_READONLY",
+      "current_scope": "READONLY_ADVISORY_ANALYZE_REVIEW_PLAN_OBSERVE",
+      "current_evidence": "GREEN_DYNAMIC_ACCESSIBILITY_AUDITOR_02A5AC20_PROD_READONLY_CANARY",
       "observed_at": "2026-12-18T15:14:48.176Z",
       "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
       "prod_authorized": false,
@@ -694,7 +694,37 @@
       "spend_authorized": false,
       "trading_access": false,
       "additional_cost_eur": 0,
-      "capability_hash": "c04c446e3a876240372d351ffab5947eea6652c00680d7ea0a45ece14913e789"
+      "capability_hash": "c04c446e3a876240372d351ffab5947eea6652c00680d7ea0a45ece14913e789",
+      "canary": {
+        "status": "GREEN_DYNAMIC_ACCESSIBILITY_AUDITOR_02A5AC20_PROD_READONLY_CANARY",
+        "candidate_id": "repo:a94a3f1013a40d2cbc5a747a41a5",
+        "technical_name": "accessibility-auditor",
+        "head_sha": "98c3af52a775a8d5e89969912f02c39b78f76c85",
+        "run_id": 50324244864,
+        "ref": "refs/heads/main",
+        "checked_bindings": [
+          "APP-001",
+          "ARCH-001",
+          "QA-001",
+          "WAUD-001",
+          "WEB-001"
+        ],
+        "checked_modes": [
+          "ADVISE",
+          "ANALYZE",
+          "REVIEW",
+          "PLAN",
+          "READONLY_OBSERVE"
+        ],
+        "side_effects": false,
+        "external_skill_code_execution": false,
+        "prod_write_authorized": false,
+        "prod_mutation_authorized": false,
+        "trading_access": false,
+        "additional_cost_eur": 0,
+        "observed_at": "2026-12-18T15:15:10.441Z"
+      },
+      "promoted_at": "2026-12-18T15:15:10.441Z"
     },
     {
       "candidate_id": "repo:c656eeefe7b75f2ad53f082b68b8",
@@ -18584,10 +18614,9 @@
   "adoption_skips": [],
   "summary": {
     "total": 184,
-    "inserted": 1,
-    "updated": 0,
+    "promoted": 1,
     "skipped": 0,
-    "pending_canary": 1,
-    "prod_readonly": 183
+    "pending_canary": 0,
+    "prod_readonly": 184
   }
 }
