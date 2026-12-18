@@ -627,6 +627,76 @@
       "promoted_at": "2026-11-11T22:56:06.338Z"
     },
     {
+      "candidate_id": "repo:a94a3f1013a40d2cbc5a747a41a5",
+      "technical_name": "accessibility-auditor",
+      "source_locator": "github://TerminalSkills/skills@7e76370418c652bea0e656b351cdc1644b446fee/skills/accessibility-auditor",
+      "pinned_sha": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "snapshot_sha256": "a94a3f1013a40d2cbc5a747a41a5ff8e39cef812ecf004741faf19402abc5fe2",
+      "manifest_sha256": "4bb941be86f385d3c2f7a96647f45e5e85e3718de71793d9790ca4d28501c354",
+      "outcome_hash": "fa622cd9a18b79ba3777c6375f59405897f3515fcc25a3cefba6478b175ab78b",
+      "target_engine_bindings": [
+        "APP-001",
+        "ARCH-001",
+        "QA-001",
+        "WAUD-001",
+        "WEB-001"
+      ],
+      "capability_contracts": [
+        {
+          "capability_id": "repo:a94a3f1013a40d2c:cap:1",
+          "technical_name": "accessibility-auditor",
+          "description": ">-",
+          "domains": [
+            {
+              "domain_id": "web-wordpress-frontend",
+              "engine_bindings": [
+                "APP-001",
+                "ARCH-001",
+                "QA-001",
+                "WAUD-001",
+                "WEB-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "closure_summary": {
+        "full_safe_preprod": true,
+        "per_binding_old_vs_new_pass": true,
+        "tribunal_pass": true,
+        "learning_feedback_green": true,
+        "observability_green": true,
+        "finops_green": true,
+        "audit_green": true,
+        "backup_ready": true,
+        "rollback_green": true,
+        "rebuild_green": true,
+        "idempotency_proven": true,
+        "cost_eur": 0,
+        "binding_count": 5
+      },
+      "company_id": "fenix",
+      "environment": "PREPROD",
+      "version": "1.2.0",
+      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
+      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
+      "current_evidence": null,
+      "observed_at": "2026-12-18T15:14:48.176Z",
+      "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "prod_mutation_authorized": false,
+      "permission_expansion_authorized": false,
+      "external_skill_code_execution": false,
+      "dependency_install_authorized": false,
+      "customer_data_authorized": false,
+      "paid_fallback": false,
+      "spend_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "capability_hash": "c04c446e3a876240372d351ffab5947eea6652c00680d7ea0a45ece14913e789"
+    },
+    {
       "candidate_id": "repo:c656eeefe7b75f2ad53f082b68b8",
       "technical_name": "accessibility-auditor",
       "source_locator": "github://TerminalSkills/skills@20719c32fa1cc0bf4598bd3d2c75c058f8c19ddd/skills/accessibility-auditor",
@@ -18513,10 +18583,11 @@
   ],
   "adoption_skips": [],
   "summary": {
-    "total": 183,
-    "promoted": 1,
+    "total": 184,
+    "inserted": 1,
+    "updated": 0,
     "skipped": 0,
-    "pending_canary": 0,
+    "pending_canary": 1,
     "prod_readonly": 183
   }
 }
