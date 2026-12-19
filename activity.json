@@ -1,0 +1,518 @@
+{
+  "schema": "cerebro-actions-feed-v1",
+  "repository": "carlosjmunoz78/fenix-capital-inmo-map",
+  "generated_at": "2026-12-19T17:39:29.722Z",
+  "method": "AUTHENTICATED_GITHUB_ACTIONS",
+  "in_progress": {
+    "total_count": 4,
+    "workflow_runs": [
+      {
+        "id": 50518537515,
+        "name": "CEREBRO SUSTAINED 4 · C992343 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "in_progress",
+        "conclusion": null,
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518537515",
+        "created_at": "2026-12-19T17:39:19Z",
+        "run_started_at": "2026-12-19T17:39:19Z",
+        "updated_at": "2026-12-19T17:39:22Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518534227,
+        "name": "CEREBRO SUSTAINED 2 · C992341 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "in_progress",
+        "conclusion": null,
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518534227",
+        "created_at": "2026-12-19T17:39:17Z",
+        "run_started_at": "2026-12-19T17:39:17Z",
+        "updated_at": "2026-12-19T17:39:20Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518531481,
+        "name": "CEREBRO Activity · Authenticated GitHub metadata feed",
+        "path": ".github/workflows/cerebro-activity-feed-v1.yml",
+        "status": "in_progress",
+        "conclusion": null,
+        "event": "workflow_run",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518531481",
+        "created_at": "2026-12-19T17:39:16Z",
+        "run_started_at": "2026-12-19T17:39:16Z",
+        "updated_at": "2026-12-19T17:39:23Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518501537,
+        "name": "CEREBRO GLOBAL CAPACITY · RAMP350_TOTAL · PREPROD",
+        "path": ".github/workflows/cerebro-continuous-work-factory-v0.yml",
+        "status": "in_progress",
+        "conclusion": null,
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518501537",
+        "created_at": "2026-12-19T17:38:58Z",
+        "run_started_at": "2026-12-19T17:38:58Z",
+        "updated_at": "2026-12-19T17:39:05Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      }
+    ]
+  },
+  "queued": {
+    "total_count": 2,
+    "workflow_runs": [
+      {
+        "id": 50518546372,
+        "name": "CEREBRO SUSTAINED 9 · C992348 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "queued",
+        "conclusion": null,
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518546372",
+        "created_at": "2026-12-19T17:39:25Z",
+        "run_started_at": "2026-12-19T17:39:25Z",
+        "updated_at": "2026-12-19T17:39:25Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      }
+    ]
+  },
+  "history": {
+    "workflow_runs": [
+      {
+        "id": 50518544686,
+        "name": "CEREBRO SUSTAINED 8 · C992347 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "skipped",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518544686",
+        "created_at": "2026-12-19T17:39:24Z",
+        "run_started_at": "2026-12-19T17:39:24Z",
+        "updated_at": "2026-12-19T17:39:26Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518542804,
+        "name": "CEREBRO SUSTAINED 7 · C992346 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "skipped",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518542804",
+        "created_at": "2026-12-19T17:39:23Z",
+        "run_started_at": "2026-12-19T17:39:23Z",
+        "updated_at": "2026-12-19T17:39:25Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518541038,
+        "name": "CEREBRO SUSTAINED 6 · C992345 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "skipped",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518541038",
+        "created_at": "2026-12-19T17:39:22Z",
+        "run_started_at": "2026-12-19T17:39:22Z",
+        "updated_at": "2026-12-19T17:39:26Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518539349,
+        "name": "CEREBRO SUSTAINED 5 · C992344 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "skipped",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518539349",
+        "created_at": "2026-12-19T17:39:21Z",
+        "run_started_at": "2026-12-19T17:39:21Z",
+        "updated_at": "2026-12-19T17:39:23Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518535962,
+        "name": "CEREBRO SUSTAINED 3 · C992342 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "skipped",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518535962",
+        "created_at": "2026-12-19T17:39:18Z",
+        "run_started_at": "2026-12-19T17:39:18Z",
+        "updated_at": "2026-12-19T17:39:21Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518532539,
+        "name": "CEREBRO SUSTAINED 1 · C992340 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "skipped",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518532539",
+        "created_at": "2026-12-19T17:39:16Z",
+        "run_started_at": "2026-12-19T17:39:16Z",
+        "updated_at": "2026-12-19T17:39:19Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518530906,
+        "name": "CEREBRO SUSTAINED 0 · C992339 · PAUSED",
+        "path": ".github/workflows/cerebro-cloud-useful-continuous-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "skipped",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518530906",
+        "created_at": "2026-12-19T17:39:15Z",
+        "run_started_at": "2026-12-19T17:39:15Z",
+        "updated_at": "2026-12-19T17:39:17Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518361616,
+        "name": "STATE001 · Cloudflare inventory refresh (zero provider writes)",
+        "path": ".github/workflows/cerebro-state001-provider-refresh.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518361616",
+        "created_at": "2026-12-19T17:37:35Z",
+        "run_started_at": "2026-12-19T17:37:35Z",
+        "updated_at": "2026-12-19T17:37:52Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518290554,
+        "name": "CEREBRO Skill GitHub Wide Scout",
+        "path": ".github/workflows/cerebro-skill-github-wide-scout.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518290554",
+        "created_at": "2026-12-19T17:36:53Z",
+        "run_started_at": "2026-12-19T17:36:53Z",
+        "updated_at": "2026-12-19T17:37:24Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518287301,
+        "name": "CEREBRO Skill Discovery Scout",
+        "path": ".github/workflows/cerebro-skill-discovery-scout.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "workflow_dispatch",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518287301",
+        "created_at": "2026-12-19T17:36:51Z",
+        "run_started_at": "2026-12-19T17:36:51Z",
+        "updated_at": "2026-12-19T17:37:36Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518270731,
+        "name": "CEREBRO Skill Discovery Hourly Trigger",
+        "path": ".github/workflows/cerebro-skill-discovery-hourly-trigger.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518270731",
+        "created_at": "2026-12-19T17:36:41Z",
+        "run_started_at": "2026-12-19T17:36:41Z",
+        "updated_at": "2026-12-19T17:36:56Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50518085679,
+        "name": "CEREBRO Browser 1 V2 Live Worker",
+        "path": ".github/workflows/cerebro-browser-job-runner-v2-live.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50518085679",
+        "created_at": "2026-12-19T17:34:55Z",
+        "run_started_at": "2026-12-19T17:34:55Z",
+        "updated_at": "2026-12-19T17:39:14Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50517921322,
+        "name": "CEREBRO Skill PROD Real Consumer V1",
+        "path": ".github/workflows/cerebro-skill-prod-real-consumer-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "workflow_run",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50517921322",
+        "created_at": "2026-12-19T17:33:20Z",
+        "run_started_at": "2026-12-19T17:33:20Z",
+        "updated_at": "2026-12-19T17:33:36Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50517896177,
+        "name": "CEREBRO Skill PROD Operational Fast Lane V1",
+        "path": ".github/workflows/cerebro-skill-prod-operational-fastlane-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50517896177",
+        "created_at": "2026-12-19T17:33:05Z",
+        "run_started_at": "2026-12-19T17:33:05Z",
+        "updated_at": "2026-12-19T17:33:18Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50516127889,
+        "name": "CEREBRO Activity · Authenticated GitHub metadata feed",
+        "path": ".github/workflows/cerebro-activity-feed-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50516127889",
+        "created_at": "2026-12-19T17:16:14Z",
+        "run_started_at": "2026-12-19T17:16:14Z",
+        "updated_at": "2026-12-19T17:16:31Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50507287639,
+        "name": "CEREBRO Skill Priority Ladder V0",
+        "path": ".github/workflows/cerebro-skill-priority-ladder-v0.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50507287639",
+        "created_at": "2026-12-19T15:51:02Z",
+        "run_started_at": "2026-12-19T15:51:02Z",
+        "updated_at": "2026-12-19T15:51:44Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50507142036,
+        "name": "CEREBRO Skill Autonomy Read-only V1",
+        "path": ".github/workflows/cerebro-skill-autonomy-readonly-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50507142036",
+        "created_at": "2026-12-19T15:49:37Z",
+        "run_started_at": "2026-12-19T15:49:37Z",
+        "updated_at": "2026-12-19T15:50:20Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50500318359,
+        "name": "CEREBRO Skill GitHub Wide Scout",
+        "path": ".github/workflows/cerebro-skill-github-wide-scout.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50500318359",
+        "created_at": "2026-12-19T14:41:58Z",
+        "run_started_at": "2026-12-19T14:41:58Z",
+        "updated_at": "2026-12-19T14:42:39Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50500013284,
+        "name": "CEREBRO Skill Autonomy Safe Action Worker V1",
+        "path": ".github/workflows/cerebro-skill-autonomy-safe-action-worker-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50500013284",
+        "created_at": "2026-12-19T14:38:55Z",
+        "run_started_at": "2026-12-19T14:38:55Z",
+        "updated_at": "2026-12-19T14:39:21Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50499866022,
+        "name": "CEREBRO Skill Multilane Factory V0",
+        "path": ".github/workflows/cerebro-skill-multilane-study-v0.yml",
+        "status": "completed",
+        "conclusion": "failure",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50499866022",
+        "created_at": "2026-12-19T14:37:22Z",
+        "run_started_at": "2026-12-19T14:37:22Z",
+        "updated_at": "2026-12-19T14:37:49Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50499322012,
+        "name": "CEREBRO Skill PROD Real Consumer V1",
+        "path": ".github/workflows/cerebro-skill-prod-real-consumer-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50499322012",
+        "created_at": "2026-12-19T14:31:55Z",
+        "run_started_at": "2026-12-19T14:31:55Z",
+        "updated_at": "2026-12-19T14:32:09Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50499236906,
+        "name": "CEREBRO Skill PROD Real Consumer V1",
+        "path": ".github/workflows/cerebro-skill-prod-real-consumer-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "workflow_run",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50499236906",
+        "created_at": "2026-12-19T14:31:05Z",
+        "run_started_at": "2026-12-19T14:31:05Z",
+        "updated_at": "2026-12-19T14:31:38Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50499209298,
+        "name": "CEREBRO Skill PROD Operational Fast Lane V1",
+        "path": ".github/workflows/cerebro-skill-prod-operational-fastlane-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "workflow_run",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50499209298",
+        "created_at": "2026-12-19T14:30:50Z",
+        "run_started_at": "2026-12-19T14:30:50Z",
+        "updated_at": "2026-12-19T14:31:04Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      },
+      {
+        "id": 50499209196,
+        "name": "CEREBRO UMS Governed Learning Bridge V1",
+        "path": ".github/workflows/cerebro-ums-governed-learning-bridge-v1.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "workflow_run",
+        "html_url": "https://github.com/carlosjmunoz78/fenix-capital-inmo-map/actions/runs/50499209196",
+        "created_at": "2026-12-19T14:30:50Z",
+        "run_started_at": "2026-12-19T14:30:50Z",
+        "updated_at": "2026-12-19T14:31:06Z",
+        "head_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13"
+      }
+    ]
+  },
+  "details": {
+    "50518537515": [
+      {
+        "name": "paused-for-user-priority",
+        "status": "completed",
+        "conclusion": "skipped",
+        "steps": []
+      }
+    ],
+    "50518534227": [
+      {
+        "name": "paused-for-user-priority",
+        "status": "completed",
+        "conclusion": "skipped",
+        "steps": []
+      }
+    ],
+    "50518531481": [
+      {
+        "name": "publish",
+        "status": "in_progress",
+        "conclusion": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Fetch authenticated public Actions status with ephemeral token",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "name": "Verify source, age, JSON size and documented schema",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Publish only isolated feed branch with ref lease",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "status": "pending",
+            "conclusion": null
+          }
+        ]
+      }
+    ],
+    "50518501537": [
+      {
+        "name": "Maintain governed 350 useful jobs inside Enterprise 360",
+        "status": "in_progress",
+        "conclusion": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Guard Enterprise 350+10 and zero-cost authority",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Validate worker contracts",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reconcile maximum useful capacity with NEURONAL reservation",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "name": "Controller cadence contract",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "pending",
+            "conclusion": null
+          }
+        ]
+      }
+    ]
+  }
+}
