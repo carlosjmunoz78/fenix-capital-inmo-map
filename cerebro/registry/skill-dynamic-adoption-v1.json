@@ -1376,11 +1376,11 @@
         "binding_count": 5
       },
       "company_id": "fenix",
-      "environment": "PREPROD",
+      "environment": "PROD_CAPABILITY",
       "version": "1.2.0",
-      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
-      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
-      "current_evidence": null,
+      "status": "PROD_CAPABILITY_AVAILABLE_READONLY",
+      "current_scope": "READONLY_ADVISORY_ANALYZE_REVIEW_PLAN_OBSERVE",
+      "current_evidence": "GREEN_DYNAMIC_ALPINE_0760545B_PROD_READONLY_CANARY",
       "observed_at": "2026-12-19T02:30:16.802Z",
       "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
       "prod_authorized": false,
@@ -1394,7 +1394,37 @@
       "spend_authorized": false,
       "trading_access": false,
       "additional_cost_eur": 0,
-      "capability_hash": "f18ba894c917ac1212894516f178421e97a861b90beb2bf78c9a07bcc13b47ca"
+      "capability_hash": "f18ba894c917ac1212894516f178421e97a861b90beb2bf78c9a07bcc13b47ca",
+      "canary": {
+        "status": "GREEN_DYNAMIC_ALPINE_0760545B_PROD_READONLY_CANARY",
+        "candidate_id": "repo:5b88066fa8f3b012d030826dd5ca",
+        "technical_name": "alpine",
+        "head_sha": "09d0f1cc2eab1b1b2b010437c5e6b17f4cc0eaa3",
+        "run_id": 50431999590,
+        "ref": "refs/heads/main",
+        "checked_bindings": [
+          "APP-001",
+          "ARCH-001",
+          "QA-001",
+          "WAUD-001",
+          "WEB-001"
+        ],
+        "checked_modes": [
+          "ADVISE",
+          "ANALYZE",
+          "REVIEW",
+          "PLAN",
+          "READONLY_OBSERVE"
+        ],
+        "side_effects": false,
+        "external_skill_code_execution": false,
+        "prod_write_authorized": false,
+        "prod_mutation_authorized": false,
+        "trading_access": false,
+        "additional_cost_eur": 0,
+        "observed_at": "2026-12-19T02:30:37.829Z"
+      },
+      "promoted_at": "2026-12-19T02:30:37.829Z"
     },
     {
       "candidate_id": "repo:d5ce3f78bf63e730e592b8ed8dbc",
@@ -18684,10 +18714,9 @@
   "adoption_skips": [],
   "summary": {
     "total": 185,
-    "inserted": 1,
-    "updated": 0,
+    "promoted": 1,
     "skipped": 0,
-    "pending_canary": 1,
-    "prod_readonly": 184
+    "pending_canary": 0,
+    "prod_readonly": 185
   }
 }
