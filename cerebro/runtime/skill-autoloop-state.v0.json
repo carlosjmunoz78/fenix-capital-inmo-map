@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-19T14:39:14.688Z",
+  "updated_at": "2026-12-19T14:42:32.750Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -672,7 +672,8 @@
     "github-wide-skills:678f682c780560f57001",
     "github-wide-skills:5b232ed1f9d25fc334f9",
     "github-wide-skills:90676285f36035961ac8",
-    "github-wide-skills:5187ef6d0a9d7e31a328"
+    "github-wide-skills:5187ef6d0a9d7e31a328",
+    "github-wide-skills:e26369ff1e9ffa81612e"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5412,6 +5413,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50486828233,
       "checkpointed_at": "2026-12-19T12:23:07.481Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:e26369ff1e9ffa81612e": {
+      "candidate_id": "github-wide-skills:e26369ff1e9ffa81612e",
+      "name": "minimalist-diff",
+      "human_alias": "Minimalist Diff",
+      "wrapper_id": "skillwrap:19f44829060851e5263d",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 90.98,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "nazaa-arch/minimalist-diff-agent-skill",
+        "upstream_head_commit": "44b8262b00439ef30599aff3a171bbbd1ec16951",
+        "manifest_sha256": "5f36a9abb2a88795d54f54524388212fdd402fc5b9f785548409f9741b6b5a5e",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50500318359,
+      "checkpointed_at": "2026-12-19T14:42:32.750Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -38027,7 +38064,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -38040,7 +38077,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50486825167,
+  "last_discovery_run_id": 50500318359,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
