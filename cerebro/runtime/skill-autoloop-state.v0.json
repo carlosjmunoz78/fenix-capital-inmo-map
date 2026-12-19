@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-19T02:40:09.910Z",
+  "updated_at": "2026-12-19T02:43:00.302Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -668,7 +668,8 @@
     "github-wide-skills:00023fd048f5a7159e4d",
     "github-wide-skills:86765017b1d6e050f801",
     "github-wide-skills:ed9560ce8df65eed76ed",
-    "github-wide-skills:b5ff8004ed43ffd53ffb"
+    "github-wide-skills:b5ff8004ed43ffd53ffb",
+    "github-wide-skills:678f682c780560f57001"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5338,6 +5339,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50407434761,
       "checkpointed_at": "2026-12-18T23:07:17.543Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:678f682c780560f57001": {
+      "candidate_id": "github-wide-skills:678f682c780560f57001",
+      "name": "bf-terminator-engine",
+      "human_alias": "Bf Terminator Engine",
+      "wrapper_id": "skillwrap:6d33c92d370012e62d0d",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 86.51,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "RandoBrandopocalypse/keymaker-skills",
+        "upstream_head_commit": "6c012d69c5214dfd0b45d33b27b2ad52f5048dd7",
+        "manifest_sha256": "6ee0a56a94faf34f7fb5e2b2cd5ece4f5103bc44cca148626c375eba79eb1a39",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50433207733,
+      "checkpointed_at": "2026-12-19T02:43:00.302Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -37853,7 +37888,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -37866,7 +37901,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50428763350,
+  "last_discovery_run_id": 50433207733,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
