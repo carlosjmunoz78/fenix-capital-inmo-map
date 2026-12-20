@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-20T01:51:07.904Z",
+  "updated_at": "2026-12-20T04:56:00.718Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -676,7 +676,8 @@
     "github-wide-skills:e26369ff1e9ffa81612e",
     "github-wide-skills:aa3a284f83e9d5d7e020",
     "github-wide-skills:8eb881256335abc90b6b",
-    "github-wide-skills:ef52a75f4f51d6fe0e34"
+    "github-wide-skills:ef52a75f4f51d6fe0e34",
+    "github-wide-skills:da3c280792620f109517"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5524,6 +5525,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50565003289,
       "checkpointed_at": "2026-12-20T01:28:30.660Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:da3c280792620f109517": {
+      "candidate_id": "github-wide-skills:da3c280792620f109517",
+      "name": "handoff-prompt",
+      "human_alias": "Handoff Prompt",
+      "wrapper_id": "skillwrap:d107f8e3c6dd77d57454",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 85.2,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "petra1218/handoff-prompt",
+        "upstream_head_commit": "09cc25d054c4e2ecd0ce16ddfcb4e3eeff035e24",
+        "manifest_sha256": "b9fe6e6a8821131edb3cc3357ef5c3237d9c89b7c4112a0d280d0dc2b003cfbf",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50583214339,
+      "checkpointed_at": "2026-12-20T04:56:00.718Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -38190,7 +38225,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -38203,7 +38238,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50567064640,
+  "last_discovery_run_id": 50583214339,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
