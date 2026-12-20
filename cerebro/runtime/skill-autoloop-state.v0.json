@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-20T10:45:16.645Z",
+  "updated_at": "2026-12-20T10:48:18.375Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -677,7 +677,8 @@
     "github-wide-skills:aa3a284f83e9d5d7e020",
     "github-wide-skills:8eb881256335abc90b6b",
     "github-wide-skills:ef52a75f4f51d6fe0e34",
-    "github-wide-skills:da3c280792620f109517"
+    "github-wide-skills:da3c280792620f109517",
+    "github-wide-skills:562197cdecaf03875e32"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5523,6 +5524,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50583214339,
       "checkpointed_at": "2026-12-20T04:56:00.718Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:562197cdecaf03875e32": {
+      "candidate_id": "github-wide-skills:562197cdecaf03875e32",
+      "name": "babysit",
+      "human_alias": "Babysit",
+      "wrapper_id": "skillwrap:f0868210c4ef3f615ef2",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 90.52,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "ahmadalasiri/agent-skills",
+        "upstream_head_commit": "20bd0925b87aabcaaa9dc5c59b5e2578ed96d003",
+        "manifest_sha256": "d554618793ddde6dbdca35d42b210e6583267e810815d5310138f7fa5b8eb9cc",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50615274173,
+      "checkpointed_at": "2026-12-20T10:48:18.375Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -38240,7 +38277,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -38253,7 +38290,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50614986303,
+  "last_discovery_run_id": 50615274173,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
