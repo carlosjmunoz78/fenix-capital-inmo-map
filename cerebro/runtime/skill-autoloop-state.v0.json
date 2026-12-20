@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-20T01:26:19.528Z",
+  "updated_at": "2026-12-20T01:28:30.660Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -675,7 +675,8 @@
     "github-wide-skills:5187ef6d0a9d7e31a328",
     "github-wide-skills:e26369ff1e9ffa81612e",
     "github-wide-skills:aa3a284f83e9d5d7e020",
-    "github-wide-skills:8eb881256335abc90b6b"
+    "github-wide-skills:8eb881256335abc90b6b",
+    "github-wide-skills:ef52a75f4f51d6fe0e34"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5487,6 +5488,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50556159420,
       "checkpointed_at": "2026-12-19T23:53:46.200Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:ef52a75f4f51d6fe0e34": {
+      "candidate_id": "github-wide-skills:ef52a75f4f51d6fe0e34",
+      "name": "dsh-install",
+      "human_alias": "Dsh Install",
+      "wrapper_id": "skillwrap:127d0f95d2c01bfd58db",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 88.78,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "adsorgcn/WorkBuddy",
+        "upstream_head_commit": "9d21168d69ff8ed17d792225a3192122a6ef0cee",
+        "manifest_sha256": "b763c2644d117fa3e7e1e0601ca76f6a584e4569b98f08fff7d640a68a94ab25",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50565003289,
+      "checkpointed_at": "2026-12-20T01:28:30.660Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -38153,7 +38190,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -38166,7 +38203,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50556159420,
+  "last_discovery_run_id": 50565003289,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
