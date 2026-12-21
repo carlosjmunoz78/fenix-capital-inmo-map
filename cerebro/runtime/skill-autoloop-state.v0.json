@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-21T09:44:16.324Z",
+  "updated_at": "2026-12-21T11:13:19.646Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -5562,40 +5562,6 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50633387133,
       "checkpointed_at": "2026-12-20T13:49:23.294Z",
-      "human_required": null,
-      "external_skill_code_execution": false,
-      "customer_data_used": false,
-      "prod_write": false,
-      "trading_access": false,
-      "paid_fallback": false,
-      "additional_cost_eur": 0
-    },
-    "github-wide-skills:131554eed09d46bc5b91": {
-      "candidate_id": "github-wide-skills:131554eed09d46bc5b91",
-      "name": "code-as-policy",
-      "human_alias": "Code As Policy",
-      "wrapper_id": "skillwrap:8f9de1666b9f8d8acd39",
-      "domain": "agent-ai-orchestration",
-      "engine_bindings": [
-        "ORCH-001",
-        "ROUTE-001",
-        "FACT-001",
-        "RAG-001",
-        "LRN-001",
-        "ACTGW-001"
-      ],
-      "value_score": 88.85,
-      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
-      "evidence_refs": {
-        "upstream_full_name": "arpitg1304/robotics-agent-skills",
-        "upstream_head_commit": "59c0bdd51e1f304b2f9ba6ce6a6da601ac7ba697",
-        "manifest_sha256": "69b0f237dd84a236a2ab228f4d269f47b323e8839c8260c5da58207a8f486417",
-        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
-      },
-      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
-      "status": "WAITING_SAFE_HANDLER",
-      "source_discovery_run_id": 50736277754,
-      "checkpointed_at": "2026-12-21T05:35:18.935Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -34491,6 +34457,55 @@
       "action_type": "REJECT_CAPABILITY",
       "action_status": "APPLIED_METADATA_ONLY",
       "next_gate": "CONTINUE_DISCOVERY"
+    },
+    "github-wide-skills:131554eed09d46bc5b91": {
+      "candidate_id": "github-wide-skills:131554eed09d46bc5b91",
+      "name": "code-as-policy",
+      "human_alias": "Code As Policy",
+      "wrapper_id": "skillwrap:8f9de1666b9f8d8acd39",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 88.85,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "arpitg1304/robotics-agent-skills",
+        "upstream_head_commit": "59c0bdd51e1f304b2f9ba6ce6a6da601ac7ba697",
+        "manifest_sha256": "69b0f237dd84a236a2ab228f4d269f47b323e8839c8260c5da58207a8f486417",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "SKILL_AUTONOMY_DECISION_RECORDED",
+      "status": "COMPLETED",
+      "source_discovery_run_id": 50736277754,
+      "checkpointed_at": "2026-12-21T05:35:18.935Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0,
+      "disposition": "DESCARTAR",
+      "evidence": {
+        "reason": "UNTRUSTED_SOURCE_OR_SUPPLY_CHAIN",
+        "decision_id": "skill-autonomy:4dab7d4a8838be7833f924bc",
+        "decision": "DESCARTAR",
+        "human_required": null,
+        "source": "CEREBRO Skill AutoLoop Safe Handler V0"
+      },
+      "updated_at": "2026-12-21T11:13:19.646Z",
+      "prod_authorized": false,
+      "autonomous_promotion_authorized": false,
+      "action_id": "skill-action:73d5c941135bfb28c63412f1",
+      "action_type": "REJECT_CAPABILITY",
+      "action_status": "APPLIED_METADATA_ONLY",
+      "next_gate": "CONTINUE_DISCOVERY"
     }
   },
   "terminal_hold": {
@@ -38460,7 +38475,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "APPLY_REJECT_CAPABILITY_CONTINUE_DISCOVERY",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -56935,6 +56950,45 @@
       "external_skill_code_execution_authorized": false,
       "additional_cost_eur": 0,
       "recorded_at": "2026-12-20T18:29:44.090Z"
+    },
+    "github-wide-skills:131554eed09d46bc5b91": {
+      "schema_version": "1.0.0",
+      "state_type": "CEREBRO_SKILL_AUTONOMY_ACTION_RECEIPT",
+      "action_id": "skill-action:73d5c941135bfb28c63412f1",
+      "decision_id": "skill-autonomy:4dab7d4a8838be7833f924bc",
+      "company_id": "GLOBAL",
+      "engine_id": "SKILL-AUTONOMY-ACTION",
+      "environment": "PREPROD",
+      "version": "1.0.0",
+      "skill_id": "github-wide-skills:131554eed09d46bc5b91",
+      "skill_version": "skillwrap:8f9de1666b9f8d8acd39",
+      "decision": "DESCARTAR",
+      "action_type": "REJECT_CAPABILITY",
+      "status": "APPLIED_METADATA_ONLY",
+      "next_gate": "CONTINUE_DISCOVERY",
+      "target_engine_ids": [
+        "ACTGW-001",
+        "FACT-001",
+        "LRN-001",
+        "ORCH-001",
+        "RAG-001",
+        "ROUTE-001"
+      ],
+      "observed_at": null,
+      "human_required": null,
+      "queueable_safe_work": false,
+      "terminal_metadata_only": true,
+      "mutation_authorized": false,
+      "internal_wrapper_shadow_authorized": false,
+      "fact001_gap_candidate_authorized": false,
+      "fact001_create_authorized": false,
+      "paid_activation_authorized": false,
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "external_skill_code_execution_authorized": false,
+      "additional_cost_eur": 0,
+      "recorded_at": "2026-12-21T11:13:19.646Z"
     }
   },
   "autonomy_action_queue": {},
