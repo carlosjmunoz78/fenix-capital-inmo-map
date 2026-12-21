@@ -3,7 +3,7 @@
   "company_id": "fenix",
   "environment": "PROD_READONLY",
   "version": "1.0.0",
-  "generated_at": "2026-12-21T15:11:39.610Z",
+  "generated_at": "2026-12-21T22:38:07.609Z",
   "read_only": true,
   "no_runtime_execution_claim": true,
   "providers": {
@@ -11,7 +11,7 @@
       "metadata_observed": true,
       "worker_scripts_total": 86,
       "lab_named": 74,
-      "observed_at": "2026-12-21T15:11:39.610Z",
+      "observed_at": "2026-12-21T22:38:07.609Z",
       "source": "CLOUDFLARE_WORKERS_LIST_API"
     },
     "supabase": {
