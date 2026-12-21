@@ -6345,6 +6345,76 @@
       "promoted_at": "2026-11-10T00:36:39.362Z"
     },
     {
+      "candidate_id": "repo:a46d266c25b42e5a3e5ce3bfee93",
+      "technical_name": "design-md",
+      "source_locator": "github://TerminalSkills/skills@7e76370418c652bea0e656b351cdc1644b446fee/skills/design-md",
+      "pinned_sha": "7e76370418c652bea0e656b351cdc1644b446fee",
+      "snapshot_sha256": "a46d266c25b42e5a3e5ce3bfee935cfb7d51b4fe632aec2d14cc40ce881f09a8",
+      "manifest_sha256": "3f7717ac41a8b1cc1d39775f96143828a56f17a0d7014f839522bdcbbdacb287",
+      "outcome_hash": "05f87bf442a44eda195ad7854a6ae85d736bc41f2679ee76ea888b4110128794",
+      "target_engine_bindings": [
+        "APP-001",
+        "ARCH-001",
+        "QA-001",
+        "WAUD-001",
+        "WEB-001"
+      ],
+      "capability_contracts": [
+        {
+          "capability_id": "repo:a46d266c25b42e5a:cap:1",
+          "technical_name": "design-md",
+          "description": ">-",
+          "domains": [
+            {
+              "domain_id": "web-wordpress-frontend",
+              "engine_bindings": [
+                "APP-001",
+                "ARCH-001",
+                "QA-001",
+                "WAUD-001",
+                "WEB-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "closure_summary": {
+        "full_safe_preprod": true,
+        "per_binding_old_vs_new_pass": true,
+        "tribunal_pass": true,
+        "learning_feedback_green": true,
+        "observability_green": true,
+        "finops_green": true,
+        "audit_green": true,
+        "backup_ready": true,
+        "rollback_green": true,
+        "rebuild_green": true,
+        "idempotency_proven": true,
+        "cost_eur": 0,
+        "binding_count": 5
+      },
+      "company_id": "fenix",
+      "environment": "PREPROD",
+      "version": "1.2.0",
+      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
+      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
+      "current_evidence": null,
+      "observed_at": "2026-12-21T02:09:30.562Z",
+      "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "prod_mutation_authorized": false,
+      "permission_expansion_authorized": false,
+      "external_skill_code_execution": false,
+      "dependency_install_authorized": false,
+      "customer_data_authorized": false,
+      "paid_fallback": false,
+      "spend_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "capability_hash": "9cc4f2adfa366b23991fcff65e74404ae61f721193a178551d9c7061ce3f4f5a"
+    },
+    {
       "candidate_id": "repo:d5f07ac47ece1a4573d3094e45d3",
       "technical_name": "design-md",
       "source_locator": "github://TerminalSkills/skills@33b765f0904561257112a98d21df5383a6e77113/skills/design-md",
@@ -18713,11 +18783,11 @@
   ],
   "adoption_skips": [],
   "summary": {
-    "total": 185,
-    "inserted": 0,
+    "total": 186,
+    "inserted": 1,
     "updated": 0,
     "skipped": 0,
-    "pending_canary": 0,
+    "pending_canary": 1,
     "prod_readonly": 185
   }
 }
