@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-21T02:43:00.718Z",
+  "updated_at": "2026-12-21T05:35:18.935Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -681,7 +681,8 @@
     "github-wide-skills:562197cdecaf03875e32",
     "github-wide-skills:20650ef06e95241d5c3e",
     "github-wide-skills:3e4b46d164749b8265e9",
-    "github-wide-skills:978f0d091df3c73fbfbd"
+    "github-wide-skills:978f0d091df3c73fbfbd",
+    "github-wide-skills:131554eed09d46bc5b91"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5597,6 +5598,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50716090493,
       "checkpointed_at": "2026-12-21T02:43:00.718Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:131554eed09d46bc5b91": {
+      "candidate_id": "github-wide-skills:131554eed09d46bc5b91",
+      "name": "code-as-policy",
+      "human_alias": "Code As Policy",
+      "wrapper_id": "skillwrap:8f9de1666b9f8d8acd39",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 88.85,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "arpitg1304/robotics-agent-skills",
+        "upstream_head_commit": "59c0bdd51e1f304b2f9ba6ce6a6da601ac7ba697",
+        "manifest_sha256": "69b0f237dd84a236a2ab228f4d269f47b323e8839c8260c5da58207a8f486417",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50736277754,
+      "checkpointed_at": "2026-12-21T05:35:18.935Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -38429,7 +38464,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50716090493,
+  "last_discovery_run_id": 50736277754,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
