@@ -1,7 +1,7 @@
 {
   "additional_cost_eur": 0,
   "audit_points": 179,
-  "audited_at": "2026-12-20T08:11:09.000Z",
+  "audited_at": "2026-12-21T08:55:07.000Z",
   "auditor": "Jarvis (P23)",
   "company_id": "fenix",
   "engine_id": "FACT-001",
@@ -26,7 +26,7 @@
   "score_max": 87,
   "score_min": 62,
   "secret_values": false,
-  "source_sha": "eaccd777f6e4a4e0d31c7e2eb93da3ff5163ce13",
+  "source_sha": "02381791c156d7fb8fb55e1aa4031e5cc0bb688c",
   "state_type": "P23_LIVE_AUDIT_SNAPSHOT_V1",
   "status": "GREEN",
   "trading_access": false,
