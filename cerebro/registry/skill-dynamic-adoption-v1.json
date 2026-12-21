@@ -6394,11 +6394,11 @@
         "binding_count": 5
       },
       "company_id": "fenix",
-      "environment": "PREPROD",
+      "environment": "PROD_CAPABILITY",
       "version": "1.2.0",
-      "status": "FULL_SAFE_PREPROD_PENDING_PROD_READONLY_CANARY",
-      "current_scope": "INTERNAL_NORMALIZED_WRAPPER_READONLY_PENDING_CANARY",
-      "current_evidence": null,
+      "status": "PROD_CAPABILITY_AVAILABLE_READONLY",
+      "current_scope": "READONLY_ADVISORY_ANALYZE_REVIEW_PLAN_OBSERVE",
+      "current_evidence": "GREEN_DYNAMIC_DESIGN_MD_03C91513_PROD_READONLY_CANARY",
       "observed_at": "2026-12-21T02:09:30.562Z",
       "learning_impact_status": "LRN_IMPACT_GREEN_PREPROD",
       "prod_authorized": false,
@@ -6412,7 +6412,37 @@
       "spend_authorized": false,
       "trading_access": false,
       "additional_cost_eur": 0,
-      "capability_hash": "9cc4f2adfa366b23991fcff65e74404ae61f721193a178551d9c7061ce3f4f5a"
+      "capability_hash": "9cc4f2adfa366b23991fcff65e74404ae61f721193a178551d9c7061ce3f4f5a",
+      "canary": {
+        "status": "GREEN_DYNAMIC_DESIGN_MD_03C91513_PROD_READONLY_CANARY",
+        "candidate_id": "repo:a46d266c25b42e5a3e5ce3bfee93",
+        "technical_name": "design-md",
+        "head_sha": "92dd3762beb7d0963ba7173693390de7417e9157",
+        "run_id": 50712282163,
+        "ref": "refs/heads/main",
+        "checked_bindings": [
+          "APP-001",
+          "ARCH-001",
+          "QA-001",
+          "WAUD-001",
+          "WEB-001"
+        ],
+        "checked_modes": [
+          "ADVISE",
+          "ANALYZE",
+          "REVIEW",
+          "PLAN",
+          "READONLY_OBSERVE"
+        ],
+        "side_effects": false,
+        "external_skill_code_execution": false,
+        "prod_write_authorized": false,
+        "prod_mutation_authorized": false,
+        "trading_access": false,
+        "additional_cost_eur": 0,
+        "observed_at": "2026-12-21T02:09:48.988Z"
+      },
+      "promoted_at": "2026-12-21T02:09:48.988Z"
     },
     {
       "candidate_id": "repo:d5f07ac47ece1a4573d3094e45d3",
@@ -18784,10 +18814,9 @@
   "adoption_skips": [],
   "summary": {
     "total": 186,
-    "inserted": 1,
-    "updated": 0,
+    "promoted": 1,
     "skipped": 0,
-    "pending_canary": 1,
-    "prod_readonly": 185
+    "pending_canary": 0,
+    "prod_readonly": 186
   }
 }
