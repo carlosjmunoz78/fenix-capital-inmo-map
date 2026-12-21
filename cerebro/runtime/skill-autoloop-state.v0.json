@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-21T01:59:08.055Z",
+  "updated_at": "2026-12-21T02:43:00.718Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -680,7 +680,8 @@
     "github-wide-skills:da3c280792620f109517",
     "github-wide-skills:562197cdecaf03875e32",
     "github-wide-skills:20650ef06e95241d5c3e",
-    "github-wide-skills:3e4b46d164749b8265e9"
+    "github-wide-skills:3e4b46d164749b8265e9",
+    "github-wide-skills:978f0d091df3c73fbfbd"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -5560,6 +5561,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 50633387133,
       "checkpointed_at": "2026-12-20T13:49:23.294Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:978f0d091df3c73fbfbd": {
+      "candidate_id": "github-wide-skills:978f0d091df3c73fbfbd",
+      "name": "code-review",
+      "human_alias": "Code Review",
+      "wrapper_id": "skillwrap:7d6012c58904461d17d5",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 91.3,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "fonecc/skill-trigger",
+        "upstream_head_commit": "e786ab127ade2bac41fede98e3b582a7c8750cbd",
+        "manifest_sha256": "56f31d90f701aa3d2dea7945b5c6da7943b99a71bc69a9f8082fbb8b76ce37fa",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 50716090493,
+      "checkpointed_at": "2026-12-21T02:43:00.718Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -38379,7 +38416,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -38392,7 +38429,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 50711014290,
+  "last_discovery_run_id": 50716090493,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
