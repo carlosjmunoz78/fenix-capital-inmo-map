@@ -6,14 +6,14 @@
   "environment": "CONTROL_PLANE",
   "version": "0.2.0",
   "status": "FINDINGS_OPEN",
-  "updated_at": "2026-12-22T02:10:13.789Z",
-  "quality_score": 60,
+  "updated_at": "2026-12-22T11:38:39.878Z",
+  "quality_score": 40,
   "previous_quality_score": 60,
-  "quality_delta": 0,
+  "quality_delta": -20,
   "tests": {
     "executed": 12,
-    "passed": 10,
-    "failed": 2
+    "passed": 9,
+    "failed": 3
   },
   "targets": {
     "APP": {
@@ -35,10 +35,10 @@
       "passed": 0
     },
     "PRODUCT": {
-      "status": "GREEN",
+      "status": "RED",
       "executed": 2,
-      "failed": 0,
-      "passed": 2
+      "failed": 1,
+      "passed": 1
     }
   },
   "issues": [
@@ -67,20 +67,56 @@
       ],
       "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
       "auto_fix_eligible": false
+    },
+    {
+      "fingerprint": "1376f912951f14516044f089",
+      "severity": "HIGH",
+      "kind": "PRODUCT",
+      "title": "product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation",
+      "project": "qa-mobile-chromium",
+      "owner_engine": "QAB-001",
+      "evidence": [
+        "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://aionoperator.com/aion-prueba-cliente-0-preprod/\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n   7 |   const pageErrors:string[]=[];\n   8 |   page.on('pageerror',error=>pageErrors.push(error.message));\n>  9 |   const response=await page.goto(productUrl,{waitUntil:'domcontentloaded',timeout:45000});\n     |                             ^\n  10 |   expect(response,'AION product PREPROD response').not.toBeNull();\n  11 |   if(response) expect(response.status()).toBeLessThan(500);\n  12 |   await expect(page.locator('body')).toBeVisible();\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/product-readonly-observation.spec.ts:9:29"
+      ],
+      "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
+      "auto_fix_eligible": false
     }
   ],
   "issue_fingerprints": [
     "2bde0086f90207b526542ae3",
-    "106a1d44c42fd29681abaa93"
+    "106a1d44c42fd29681abaa93",
+    "1376f912951f14516044f089"
   ],
-  "new_issue_fingerprints": [],
+  "new_issue_fingerprints": [
+    "1376f912951f14516044f089"
+  ],
   "resolved_issue_fingerprints": [],
   "recurring_issue_fingerprints": [
     "2bde0086f90207b526542ae3",
     "106a1d44c42fd29681abaa93"
   ],
-  "new_issues": [],
-  "dispatch_queue": [],
+  "new_issues": [
+    {
+      "fingerprint": "1376f912951f14516044f089",
+      "severity": "HIGH",
+      "kind": "PRODUCT",
+      "title": "product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation",
+      "project": "qa-mobile-chromium",
+      "owner_engine": "QAB-001",
+      "evidence": [
+        "TimeoutError: page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://aionoperator.com/aion-prueba-cliente-0-preprod/\", waiting until \"domcontentloaded\"\u001b[22m\n\n\n   7 |   const pageErrors:string[]=[];\n   8 |   page.on('pageerror',error=>pageErrors.push(error.message));\n>  9 |   const response=await page.goto(productUrl,{waitUntil:'domcontentloaded',timeout:45000});\n     |                             ^\n  10 |   expect(response,'AION product PREPROD response').not.toBeNull();\n  11 |   if(response) expect(response.status()).toBeLessThan(500);\n  12 |   await expect(page.locator('body')).toBeVisible();\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/product-readonly-observation.spec.ts:9:29"
+      ],
+      "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
+      "auto_fix_eligible": false
+    }
+  ],
+  "dispatch_queue": [
+    {
+      "fingerprint": "1376f912951f14516044f089",
+      "owner_engine": "QAB-001",
+      "action": "REPRODUCE_AND_FIX_OR_ROUTE"
+    }
+  ],
   "learned_regression_tests": 0,
   "recurring_issues": 2,
   "human_required": [],
@@ -99,7 +135,7 @@
   },
   "improvement_scout": {
     "status": "IMPROVEMENTS_FOUND",
-    "observations_total": 6,
+    "observations_total": 5,
     "candidates_total": 3,
     "top_candidates": [
       {
@@ -197,10 +233,10 @@
   },
   "remediation": {
     "status": "ROUTED_AUTONOMOUSLY_TO_PREPROD",
-    "open_cases": 5,
-    "bug_cases": 2,
+    "open_cases": 6,
+    "bug_cases": 3,
     "improvement_cases": 3,
-    "candidate_packages_total": 5,
+    "candidate_packages_total": 6,
     "human_required": [],
     "next_gate": "OLD_VS_NEW_EXPERIMENT",
     "authority": {
@@ -220,8 +256,8 @@
   },
   "self_healing": {
     "status": "PLANS_READY",
-    "plans_total": 5,
-    "plan_ready": 5,
+    "plans_total": 6,
+    "plan_ready": 6,
     "human_required_total": 0,
     "next_gate": "OWNER_EXECUTOR_CAPABILITY_AUDIT",
     "execution_authority": {
@@ -240,7 +276,7 @@
     }
   },
   "learning_bridge": {
-    "signals_total": 0,
+    "signals_total": 2,
     "downstream": "CEREBRO_RSI_UNIVERSAL_LEARNING_INGRESS_V0",
     "repair_semantics": "PREPROD_CANDIDATE_ONLY_UNTIL_EXISTING_PROMOTION_GATES_AUTHORIZE_MORE",
     "prod_write_authorized": false,
