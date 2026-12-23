@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-23T07:53:00.604Z",
+  "updated_at": "2026-12-23T10:03:15.235Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -5703,40 +5703,6 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 51146872290,
       "checkpointed_at": "2026-12-22T19:18:08.831Z",
-      "human_required": null,
-      "external_skill_code_execution": false,
-      "customer_data_used": false,
-      "prod_write": false,
-      "trading_access": false,
-      "paid_fallback": false,
-      "additional_cost_eur": 0
-    },
-    "github-wide-skills:698346c2b892e3803f4f": {
-      "candidate_id": "github-wide-skills:698346c2b892e3803f4f",
-      "name": "devartslab-browser-ctl",
-      "human_alias": "Devartslab Browser Ctl",
-      "wrapper_id": "skillwrap:946638d37aa3c63d8a8d",
-      "domain": "agent-ai-orchestration",
-      "engine_bindings": [
-        "ORCH-001",
-        "ROUTE-001",
-        "FACT-001",
-        "RAG-001",
-        "LRN-001",
-        "ACTGW-001"
-      ],
-      "value_score": 89.31,
-      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
-      "evidence_refs": {
-        "upstream_full_name": "DevArtsLab/agent-skills",
-        "upstream_head_commit": "8391fdd3a3dc7c99ab042e580fa246ba7e0ca0ab",
-        "manifest_sha256": "b5ec2fe7a0a1520b9de825aacf49be67a8bc9b33b389ab22ad93a56c428c79ec",
-        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
-      },
-      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
-      "status": "WAITING_SAFE_HANDLER",
-      "source_discovery_run_id": 51260991944,
-      "checkpointed_at": "2026-12-23T05:57:57.678Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -38648,9 +38614,52 @@
       },
       "updated_at": "2026-12-21T08:56:23.394Z",
       "prod_authorized": false
+    },
+    "github-wide-skills:698346c2b892e3803f4f": {
+      "candidate_id": "github-wide-skills:698346c2b892e3803f4f",
+      "name": "devartslab-browser-ctl",
+      "human_alias": "Devartslab Browser Ctl",
+      "wrapper_id": "skillwrap:946638d37aa3c63d8a8d",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 89.31,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "DevArtsLab/agent-skills",
+        "upstream_head_commit": "8391fdd3a3dc7c99ab042e580fa246ba7e0ca0ab",
+        "manifest_sha256": "b5ec2fe7a0a1520b9de825aacf49be67a8bc9b33b389ab22ad93a56c428c79ec",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "SAFE_HANDLER_TERMINAL_HOLD",
+      "status": "TERMINAL_HOLD",
+      "source_discovery_run_id": 51260991944,
+      "checkpointed_at": "2026-12-23T05:57:57.678Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0,
+      "evidence": {
+        "reason": "STATIC_LAB_REJECT_LOW_COVERAGE",
+        "decision_id": null,
+        "decision": null,
+        "human_required": null,
+        "source": "CEREBRO Skill AutoLoop Safe Handler V0"
+      },
+      "updated_at": "2026-12-23T10:03:15.235Z",
+      "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "TERMINAL_HOLD_CONTINUE_OTHER_SAFE_WORK",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
