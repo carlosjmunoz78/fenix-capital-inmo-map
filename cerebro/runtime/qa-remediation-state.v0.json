@@ -5,7 +5,7 @@
   "engine_id": "SELF-001",
   "environment": "PREPROD_CONTROL_PLANE",
   "version": "0.1.0",
-  "updated_at": "2026-12-22T19:21:47.878Z",
+  "updated_at": "2026-12-23T00:30:29.304Z",
   "status": "ROUTED_AUTONOMOUSLY_TO_PREPROD",
   "open_cases": 6,
   "bug_cases": 2,
@@ -14,12 +14,12 @@
   "candidate_packages_total": 6,
   "cases": [
     {
-      "case_id": "qa-case:bfa80ebc2ec0426198814486",
+      "case_id": "qa-case:7c605788e8bb32b5147aca4b",
       "company_id": "fenix",
-      "owner_engine": "QAB-001",
+      "owner_engine": "WEB-001",
       "environment": "PREPROD",
       "source": "BUG",
-      "source_learning_id": "qa-learning:57076bcd76dda8e6642db6ab",
+      "source_learning_id": "qa-learning:2bde0086f90207b526542ae3",
       "issue_severity": "HIGH",
       "state": "ROUTED_TO_PREPROD_OWNER",
       "human_required": null,
@@ -41,12 +41,12 @@
       "additional_cost_eur": 0
     },
     {
-      "case_id": "qa-case:dd3f2abced8cfc146c398734",
+      "case_id": "qa-case:7d3591638807795c4c1005e0",
       "company_id": "fenix",
-      "owner_engine": "QAB-001",
+      "owner_engine": "WEB-001",
       "environment": "PREPROD",
       "source": "BUG",
-      "source_learning_id": "qa-learning:1376f912951f14516044f089",
+      "source_learning_id": "qa-learning:106a1d44c42fd29681abaa93",
       "issue_severity": "HIGH",
       "state": "ROUTED_TO_PREPROD_OWNER",
       "human_required": null,
@@ -68,12 +68,12 @@
       "additional_cost_eur": 0
     },
     {
-      "case_id": "qa-case:212743012dd45f072694cec8",
+      "case_id": "qa-case:5238209f0279541d270f4a95",
       "company_id": "fenix",
       "owner_engine": "HCI-001",
       "environment": "PREPROD",
       "source": "IMPROVEMENT",
-      "source_learning_id": "qa-learning:8d10770927b05c3c549b03ec",
+      "source_learning_id": "qa-learning:2c72c8984471e786fdae5674",
       "issue_severity": null,
       "state": "ROUTED_TO_PREPROD_OWNER",
       "human_required": null,
@@ -95,12 +95,12 @@
       "additional_cost_eur": 0
     },
     {
-      "case_id": "qa-case:7ead8972bab46c38b5de2398",
+      "case_id": "qa-case:367921d5199d96bc513adfbd",
       "company_id": "fenix",
       "owner_engine": "HCI-001",
       "environment": "PREPROD",
       "source": "IMPROVEMENT",
-      "source_learning_id": "qa-learning:db213ba0744836beb266503c",
+      "source_learning_id": "qa-learning:bff844dc5851a34667aad2b5",
       "issue_severity": null,
       "state": "ROUTED_TO_PREPROD_OWNER",
       "human_required": null,
@@ -122,12 +122,12 @@
       "additional_cost_eur": 0
     },
     {
-      "case_id": "qa-case:11a41bc05a1ec0564819336f",
+      "case_id": "qa-case:7e54b513d342fb21dee67d18",
       "company_id": "fenix",
-      "owner_engine": "SEO-001",
+      "owner_engine": "HCI-001",
       "environment": "PREPROD",
       "source": "IMPROVEMENT",
-      "source_learning_id": "qa-learning:6aa1f568984da8a6bbf48d22",
+      "source_learning_id": "qa-learning:636ade52a91a9467bab70005",
       "issue_severity": null,
       "state": "ROUTED_TO_PREPROD_OWNER",
       "human_required": null,
@@ -149,12 +149,12 @@
       "additional_cost_eur": 0
     },
     {
-      "case_id": "qa-case:42eed27f306175abaf0c8b10",
+      "case_id": "qa-case:dc85a1a97dc12648154b4c7e",
       "company_id": "fenix",
-      "owner_engine": "SEO-001",
+      "owner_engine": "WEB-001",
       "environment": "PREPROD",
       "source": "IMPROVEMENT",
-      "source_learning_id": "qa-learning:88077d0de23310cd55fd47b3",
+      "source_learning_id": "qa-learning:09966709bc7656c31d3d1ce8",
       "issue_severity": null,
       "state": "ROUTED_TO_PREPROD_OWNER",
       "human_required": null,
@@ -178,18 +178,18 @@
   ],
   "learning_records": [
     {
-      "learning_id": "qa-learning:57076bcd76dda8e6642db6ab",
+      "learning_id": "qa-learning:2bde0086f90207b526542ae3",
       "company_id": "fenix",
-      "engine_id": "QAB-001",
+      "engine_id": "WEB-001",
       "environment": "PREPROD",
       "version": "0.1.0",
       "source_event_ids": [
-        "57076bcd76dda8e6642db6ab"
+        "2bde0086f90207b526542ae3"
       ],
       "source_type": "ENGINE_ERROR",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-22T19:21:47.788Z",
-      "hypothesis": "Reproducir y corregir product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation sin relajar contratos debe reducir su reincidencia.",
+      "observed_at": "2026-12-23T00:30:29.192Z",
+      "hypothesis": "Reproducir y corregir human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation sin relajar contratos debe reducir su reincidencia.",
       "expected_metric_delta": {
         "name": "qa_issue_presence",
         "direction": "LOWER",
@@ -198,7 +198,7 @@
       "confidence": 0.9,
       "risk_class": "MEDIUM",
       "evidence_refs": [
-        "qa:57076bcd76dda8e6642db6ab"
+        "qa:2bde0086f90207b526542ae3"
       ],
       "promotion_state": "CANDIDATE",
       "created_by": "QA-001",
@@ -211,18 +211,18 @@
       "additional_cost_eur": 0
     },
     {
-      "learning_id": "qa-learning:1376f912951f14516044f089",
+      "learning_id": "qa-learning:106a1d44c42fd29681abaa93",
       "company_id": "fenix",
-      "engine_id": "QAB-001",
+      "engine_id": "WEB-001",
       "environment": "PREPROD",
       "version": "0.1.0",
       "source_event_ids": [
-        "1376f912951f14516044f089"
+        "106a1d44c42fd29681abaa93"
       ],
       "source_type": "ENGINE_ERROR",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-22T19:21:47.788Z",
-      "hypothesis": "Reproducir y corregir product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation sin relajar contratos debe reducir su reincidencia.",
+      "observed_at": "2026-12-23T00:30:29.192Z",
+      "hypothesis": "Reproducir y corregir human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation sin relajar contratos debe reducir su reincidencia.",
       "expected_metric_delta": {
         "name": "qa_issue_presence",
         "direction": "LOWER",
@@ -231,7 +231,7 @@
       "confidence": 0.9,
       "risk_class": "MEDIUM",
       "evidence_refs": [
-        "qa:1376f912951f14516044f089"
+        "qa:106a1d44c42fd29681abaa93"
       ],
       "promotion_state": "CANDIDATE",
       "created_by": "QA-001",
@@ -244,27 +244,27 @@
       "additional_cost_eur": 0
     },
     {
-      "learning_id": "qa-learning:8d10770927b05c3c549b03ec",
+      "learning_id": "qa-learning:2c72c8984471e786fdae5674",
       "company_id": "fenix",
       "engine_id": "HCI-001",
       "environment": "PREPROD",
       "version": "0.1.0",
       "source_event_ids": [
-        "qa-imp:8d10770927b05c3c549b03ec"
+        "qa-imp:2c72c8984471e786fdae5674"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-22T19:21:47.833Z",
-      "hypothesis": "Añadir una estructura semántica principal puede mejorar navegación asistida sin cambiar la lógica de negocio.",
+      "observed_at": "2026-12-23T00:30:29.245Z",
+      "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
       "expected_metric_delta": {
-        "name": "accessible_main_landmark",
-        "direction": "HIGHER",
+        "name": "unnamed_interactive_count",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.95,
+      "confidence": 0.96,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:8d10770927b05c3c549b03ec"
+        "qa-improvement:qa-imp:2c72c8984471e786fdae5674"
       ],
       "promotion_state": "CANDIDATE",
       "created_by": "QA-001",
@@ -277,27 +277,27 @@
       "additional_cost_eur": 0
     },
     {
-      "learning_id": "qa-learning:db213ba0744836beb266503c",
+      "learning_id": "qa-learning:bff844dc5851a34667aad2b5",
       "company_id": "fenix",
       "engine_id": "HCI-001",
       "environment": "PREPROD",
       "version": "0.1.0",
       "source_event_ids": [
-        "qa-imp:db213ba0744836beb266503c"
+        "qa-imp:bff844dc5851a34667aad2b5"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-22T19:21:47.833Z",
-      "hypothesis": "Añadir una estructura semántica principal puede mejorar navegación asistida sin cambiar la lógica de negocio.",
+      "observed_at": "2026-12-23T00:30:29.245Z",
+      "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
       "expected_metric_delta": {
-        "name": "accessible_main_landmark",
-        "direction": "HIGHER",
+        "name": "unnamed_interactive_count",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.95,
+      "confidence": 0.96,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:db213ba0744836beb266503c"
+        "qa-improvement:qa-imp:bff844dc5851a34667aad2b5"
       ],
       "promotion_state": "CANDIDATE",
       "created_by": "QA-001",
@@ -310,27 +310,27 @@
       "additional_cost_eur": 0
     },
     {
-      "learning_id": "qa-learning:6aa1f568984da8a6bbf48d22",
+      "learning_id": "qa-learning:636ade52a91a9467bab70005",
       "company_id": "fenix",
-      "engine_id": "SEO-001",
+      "engine_id": "HCI-001",
       "environment": "PREPROD",
       "version": "0.1.0",
       "source_event_ids": [
-        "qa-imp:6aa1f568984da8a6bbf48d22"
+        "qa-imp:636ade52a91a9467bab70005"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-22T19:21:47.833Z",
-      "hypothesis": "Una jerarquía H1 inequívoca puede mejorar comprensión humana y estructura SEO.",
+      "observed_at": "2026-12-23T00:30:29.245Z",
+      "hypothesis": "Aumentar el área táctil de controles pequeños puede reducir pulsaciones fallidas.",
       "expected_metric_delta": {
-        "name": "single_primary_h1",
-        "direction": "HIGHER",
+        "name": "small_touch_target_count",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.9,
+      "confidence": 0.8,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:6aa1f568984da8a6bbf48d22"
+        "qa-improvement:qa-imp:636ade52a91a9467bab70005"
       ],
       "promotion_state": "CANDIDATE",
       "created_by": "QA-001",
@@ -343,27 +343,27 @@
       "additional_cost_eur": 0
     },
     {
-      "learning_id": "qa-learning:88077d0de23310cd55fd47b3",
+      "learning_id": "qa-learning:09966709bc7656c31d3d1ce8",
       "company_id": "fenix",
-      "engine_id": "SEO-001",
+      "engine_id": "WEB-001",
       "environment": "PREPROD",
       "version": "0.1.0",
       "source_event_ids": [
-        "qa-imp:88077d0de23310cd55fd47b3"
+        "qa-imp:09966709bc7656c31d3d1ce8"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "observed_at": "2026-12-22T19:21:47.833Z",
-      "hypothesis": "Una jerarquía H1 inequívoca puede mejorar comprensión humana y estructura SEO.",
+      "observed_at": "2026-12-23T00:30:29.245Z",
+      "hypothesis": "Investigar el recorrido lento puede descubrir una mejora de rendimiento perceptible.",
       "expected_metric_delta": {
-        "name": "single_primary_h1",
-        "direction": "HIGHER",
+        "name": "human_journey_duration_ms",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.9,
+      "confidence": 0.7,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:88077d0de23310cd55fd47b3"
+        "qa-improvement:qa-imp:09966709bc7656c31d3d1ce8"
       ],
       "promotion_state": "CANDIDATE",
       "created_by": "QA-001",
@@ -380,22 +380,22 @@
     {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_VERSIONED_IMPROVEMENT_CANDIDATE",
-      "candidate_id": "cand:12781de037dcfaae7d3d5ac1",
+      "candidate_id": "cand:7cd65b3c298adc7a5a756c7c",
       "company_id": "fenix",
-      "engine_id": "QAB-001",
+      "engine_id": "WEB-001",
       "environment": "PREPROD",
       "baseline_version": "0.1.0",
       "baseline_version_source": "LEARNING_CONTEXT_VERSION_REQUIRES_OLD_CONTRACT_RESOLUTION",
       "baseline_verification_required": true,
-      "candidate_version": "0.1.0-rsi-cand.12781de0",
+      "candidate_version": "0.1.0-rsi-cand.7cd65b3c",
       "learning_runtime_version": "0.1.0",
-      "source_learning_id": "qa-learning:57076bcd76dda8e6642db6ab",
+      "source_learning_id": "qa-learning:2bde0086f90207b526542ae3",
       "source_event_ids": [
-        "57076bcd76dda8e6642db6ab"
+        "2bde0086f90207b526542ae3"
       ],
       "source_type": "ENGINE_ERROR",
       "source_environment": "PROD_READ_ONLY",
-      "hypothesis": "Reproducir y corregir product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation sin relajar contratos debe reducir su reincidencia.",
+      "hypothesis": "Reproducir y corregir human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation sin relajar contratos debe reducir su reincidencia.",
       "change_intent": "REDUCE_REPEAT_FAILURE_WITHOUT_WEAKENING_CONTRACTS",
       "target_metric": {
         "name": "qa_issue_presence",
@@ -405,15 +405,15 @@
       "confidence": 0.9,
       "risk_class": "MEDIUM",
       "evidence_refs": [
-        "qa:57076bcd76dda8e6642db6ab"
+        "qa:2bde0086f90207b526542ae3"
       ],
-      "created_at": "2026-12-22T19:21:47.788Z",
+      "created_at": "2026-12-23T00:30:29.192Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
         "required": true,
         "old_version": "0.1.0",
-        "new_version": "0.1.0-rsi-cand.12781de0",
+        "new_version": "0.1.0-rsi-cand.7cd65b3c",
         "baseline_resolution_required": true,
         "dataset_kinds": [
           "HISTORICAL",
@@ -443,22 +443,22 @@
     {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_VERSIONED_IMPROVEMENT_CANDIDATE",
-      "candidate_id": "cand:f170b40ec91db86215a8673f",
+      "candidate_id": "cand:d77cf48ce48943acedb67a0d",
       "company_id": "fenix",
-      "engine_id": "QAB-001",
+      "engine_id": "WEB-001",
       "environment": "PREPROD",
       "baseline_version": "0.1.0",
       "baseline_version_source": "LEARNING_CONTEXT_VERSION_REQUIRES_OLD_CONTRACT_RESOLUTION",
       "baseline_verification_required": true,
-      "candidate_version": "0.1.0-rsi-cand.f170b40e",
+      "candidate_version": "0.1.0-rsi-cand.d77cf48c",
       "learning_runtime_version": "0.1.0",
-      "source_learning_id": "qa-learning:1376f912951f14516044f089",
+      "source_learning_id": "qa-learning:106a1d44c42fd29681abaa93",
       "source_event_ids": [
-        "1376f912951f14516044f089"
+        "106a1d44c42fd29681abaa93"
       ],
       "source_type": "ENGINE_ERROR",
       "source_environment": "PROD_READ_ONLY",
-      "hypothesis": "Reproducir y corregir product-readonly-observation.spec.ts › [PRODUCT] AION Product Factory PREPROD · human read-only observation sin relajar contratos debe reducir su reincidencia.",
+      "hypothesis": "Reproducir y corregir human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation sin relajar contratos debe reducir su reincidencia.",
       "change_intent": "REDUCE_REPEAT_FAILURE_WITHOUT_WEAKENING_CONTRACTS",
       "target_metric": {
         "name": "qa_issue_presence",
@@ -468,15 +468,15 @@
       "confidence": 0.9,
       "risk_class": "MEDIUM",
       "evidence_refs": [
-        "qa:1376f912951f14516044f089"
+        "qa:106a1d44c42fd29681abaa93"
       ],
-      "created_at": "2026-12-22T19:21:47.788Z",
+      "created_at": "2026-12-23T00:30:29.192Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
         "required": true,
         "old_version": "0.1.0",
-        "new_version": "0.1.0-rsi-cand.f170b40e",
+        "new_version": "0.1.0-rsi-cand.d77cf48c",
         "baseline_resolution_required": true,
         "dataset_kinds": [
           "HISTORICAL",
@@ -506,40 +506,40 @@
     {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_VERSIONED_IMPROVEMENT_CANDIDATE",
-      "candidate_id": "cand:eaab67e880b65a8c046bf570",
+      "candidate_id": "cand:082082936c29406f81e983db",
       "company_id": "fenix",
       "engine_id": "HCI-001",
       "environment": "PREPROD",
       "baseline_version": "0.1.0",
       "baseline_version_source": "LEARNING_CONTEXT_VERSION_REQUIRES_OLD_CONTRACT_RESOLUTION",
       "baseline_verification_required": true,
-      "candidate_version": "0.1.0-rsi-cand.eaab67e8",
+      "candidate_version": "0.1.0-rsi-cand.08208293",
       "learning_runtime_version": "0.1.0",
-      "source_learning_id": "qa-learning:8d10770927b05c3c549b03ec",
+      "source_learning_id": "qa-learning:2c72c8984471e786fdae5674",
       "source_event_ids": [
-        "qa-imp:8d10770927b05c3c549b03ec"
+        "qa-imp:2c72c8984471e786fdae5674"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "hypothesis": "Añadir una estructura semántica principal puede mejorar navegación asistida sin cambiar la lógica de negocio.",
+      "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
       "change_intent": "IMPROVE_MEASURED_ENGINE_OUTCOME",
       "target_metric": {
-        "name": "accessible_main_landmark",
-        "direction": "HIGHER",
+        "name": "unnamed_interactive_count",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.95,
+      "confidence": 0.96,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:8d10770927b05c3c549b03ec"
+        "qa-improvement:qa-imp:2c72c8984471e786fdae5674"
       ],
-      "created_at": "2026-12-22T19:21:47.833Z",
+      "created_at": "2026-12-23T00:30:29.245Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
         "required": true,
         "old_version": "0.1.0",
-        "new_version": "0.1.0-rsi-cand.eaab67e8",
+        "new_version": "0.1.0-rsi-cand.08208293",
         "baseline_resolution_required": true,
         "dataset_kinds": [
           "HISTORICAL",
@@ -569,40 +569,40 @@
     {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_VERSIONED_IMPROVEMENT_CANDIDATE",
-      "candidate_id": "cand:88aed469f3e0be1d4611cf7b",
+      "candidate_id": "cand:8d3cbf33d0c61f4da2ad014d",
       "company_id": "fenix",
       "engine_id": "HCI-001",
       "environment": "PREPROD",
       "baseline_version": "0.1.0",
       "baseline_version_source": "LEARNING_CONTEXT_VERSION_REQUIRES_OLD_CONTRACT_RESOLUTION",
       "baseline_verification_required": true,
-      "candidate_version": "0.1.0-rsi-cand.88aed469",
+      "candidate_version": "0.1.0-rsi-cand.8d3cbf33",
       "learning_runtime_version": "0.1.0",
-      "source_learning_id": "qa-learning:db213ba0744836beb266503c",
+      "source_learning_id": "qa-learning:bff844dc5851a34667aad2b5",
       "source_event_ids": [
-        "qa-imp:db213ba0744836beb266503c"
+        "qa-imp:bff844dc5851a34667aad2b5"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "hypothesis": "Añadir una estructura semántica principal puede mejorar navegación asistida sin cambiar la lógica de negocio.",
+      "hypothesis": "Nombrar controles visibles reduce fricción para tecnologías de asistencia.",
       "change_intent": "IMPROVE_MEASURED_ENGINE_OUTCOME",
       "target_metric": {
-        "name": "accessible_main_landmark",
-        "direction": "HIGHER",
+        "name": "unnamed_interactive_count",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.95,
+      "confidence": 0.96,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:db213ba0744836beb266503c"
+        "qa-improvement:qa-imp:bff844dc5851a34667aad2b5"
       ],
-      "created_at": "2026-12-22T19:21:47.833Z",
+      "created_at": "2026-12-23T00:30:29.245Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
         "required": true,
         "old_version": "0.1.0",
-        "new_version": "0.1.0-rsi-cand.88aed469",
+        "new_version": "0.1.0-rsi-cand.8d3cbf33",
         "baseline_resolution_required": true,
         "dataset_kinds": [
           "HISTORICAL",
@@ -632,40 +632,40 @@
     {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_VERSIONED_IMPROVEMENT_CANDIDATE",
-      "candidate_id": "cand:dca35ffe73a98c26d3469a19",
+      "candidate_id": "cand:cb98fba2276f1ca6d9d0883d",
       "company_id": "fenix",
-      "engine_id": "SEO-001",
+      "engine_id": "HCI-001",
       "environment": "PREPROD",
       "baseline_version": "0.1.0",
       "baseline_version_source": "LEARNING_CONTEXT_VERSION_REQUIRES_OLD_CONTRACT_RESOLUTION",
       "baseline_verification_required": true,
-      "candidate_version": "0.1.0-rsi-cand.dca35ffe",
+      "candidate_version": "0.1.0-rsi-cand.cb98fba2",
       "learning_runtime_version": "0.1.0",
-      "source_learning_id": "qa-learning:6aa1f568984da8a6bbf48d22",
+      "source_learning_id": "qa-learning:636ade52a91a9467bab70005",
       "source_event_ids": [
-        "qa-imp:6aa1f568984da8a6bbf48d22"
+        "qa-imp:636ade52a91a9467bab70005"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "hypothesis": "Una jerarquía H1 inequívoca puede mejorar comprensión humana y estructura SEO.",
+      "hypothesis": "Aumentar el área táctil de controles pequeños puede reducir pulsaciones fallidas.",
       "change_intent": "IMPROVE_MEASURED_ENGINE_OUTCOME",
       "target_metric": {
-        "name": "single_primary_h1",
-        "direction": "HIGHER",
+        "name": "small_touch_target_count",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.9,
+      "confidence": 0.8,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:6aa1f568984da8a6bbf48d22"
+        "qa-improvement:qa-imp:636ade52a91a9467bab70005"
       ],
-      "created_at": "2026-12-22T19:21:47.833Z",
+      "created_at": "2026-12-23T00:30:29.245Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
         "required": true,
         "old_version": "0.1.0",
-        "new_version": "0.1.0-rsi-cand.dca35ffe",
+        "new_version": "0.1.0-rsi-cand.cb98fba2",
         "baseline_resolution_required": true,
         "dataset_kinds": [
           "HISTORICAL",
@@ -695,40 +695,40 @@
     {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_VERSIONED_IMPROVEMENT_CANDIDATE",
-      "candidate_id": "cand:908d5b8ce9a8d5a07f3cce71",
+      "candidate_id": "cand:4bcacfc9c26db7294a11499c",
       "company_id": "fenix",
-      "engine_id": "SEO-001",
+      "engine_id": "WEB-001",
       "environment": "PREPROD",
       "baseline_version": "0.1.0",
       "baseline_version_source": "LEARNING_CONTEXT_VERSION_REQUIRES_OLD_CONTRACT_RESOLUTION",
       "baseline_verification_required": true,
-      "candidate_version": "0.1.0-rsi-cand.908d5b8c",
+      "candidate_version": "0.1.0-rsi-cand.4bcacfc9",
       "learning_runtime_version": "0.1.0",
-      "source_learning_id": "qa-learning:88077d0de23310cd55fd47b3",
+      "source_learning_id": "qa-learning:09966709bc7656c31d3d1ce8",
       "source_event_ids": [
-        "qa-imp:88077d0de23310cd55fd47b3"
+        "qa-imp:09966709bc7656c31d3d1ce8"
       ],
       "source_type": "METRIC_OBSERVATION",
       "source_environment": "PROD_READ_ONLY",
-      "hypothesis": "Una jerarquía H1 inequívoca puede mejorar comprensión humana y estructura SEO.",
+      "hypothesis": "Investigar el recorrido lento puede descubrir una mejora de rendimiento perceptible.",
       "change_intent": "IMPROVE_MEASURED_ENGINE_OUTCOME",
       "target_metric": {
-        "name": "single_primary_h1",
-        "direction": "HIGHER",
+        "name": "human_journey_duration_ms",
+        "direction": "LOWER",
         "measurement": "CONTROLLED_OLD_VS_NEW"
       },
-      "confidence": 0.9,
+      "confidence": 0.7,
       "risk_class": "LOW",
       "evidence_refs": [
-        "qa-improvement:qa-imp:88077d0de23310cd55fd47b3"
+        "qa-improvement:qa-imp:09966709bc7656c31d3d1ce8"
       ],
-      "created_at": "2026-12-22T19:21:47.833Z",
+      "created_at": "2026-12-23T00:30:29.245Z",
       "state": "CANDIDATE",
       "next_gate": "OLD_VS_NEW_EXPERIMENT",
       "experiment_contract": {
         "required": true,
         "old_version": "0.1.0",
-        "new_version": "0.1.0-rsi-cand.908d5b8c",
+        "new_version": "0.1.0-rsi-cand.4bcacfc9",
         "baseline_resolution_required": true,
         "dataset_kinds": [
           "HISTORICAL",
