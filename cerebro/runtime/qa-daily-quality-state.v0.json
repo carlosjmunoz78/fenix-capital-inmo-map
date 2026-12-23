@@ -6,7 +6,7 @@
   "environment": "CONTROL_PLANE",
   "version": "0.2.0",
   "status": "FINDINGS_OPEN",
-  "updated_at": "2026-12-23T00:30:29.192Z",
+  "updated_at": "2026-12-23T11:29:24.198Z",
   "quality_score": 60,
   "previous_quality_score": 60,
   "quality_delta": 0,
@@ -73,57 +73,16 @@
     "2bde0086f90207b526542ae3",
     "106a1d44c42fd29681abaa93"
   ],
-  "new_issue_fingerprints": [
+  "new_issue_fingerprints": [],
+  "resolved_issue_fingerprints": [],
+  "recurring_issue_fingerprints": [
     "2bde0086f90207b526542ae3",
     "106a1d44c42fd29681abaa93"
   ],
-  "resolved_issue_fingerprints": [
-    "57076bcd76dda8e6642db6ab",
-    "1376f912951f14516044f089"
-  ],
-  "recurring_issue_fingerprints": [],
-  "new_issues": [
-    {
-      "fingerprint": "2bde0086f90207b526542ae3",
-      "severity": "HIGH",
-      "kind": "WEB",
-      "title": "human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation",
-      "project": "qa-desktop-chromium",
-      "owner_engine": "WEB-001",
-      "evidence": [
-        "Error: Fénix Capital Web uncaught page errors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"elementorFrontendConfig is not defined\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  106 |   console.log(`CEREBRO_OBS:${JSON.stringify(observation)}`);\n  107 |   expect(observation.scrollWidth,`${target.name} horizontal overflow`).toBeLessThanOrEqual(observation.clientWidth+4);\n> 108 |   expect(pageErrors,`${target.name} uncaught page errors`).toEqual([]);\n      |                                                            ^\n  109 |\n  110 |   if(target.exploreLinks){\n  111 |    const links=await page.locator('a[href]').evaluateAll((nodes,origin)=>nodes\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/human-readonly-observation.spec.ts:108:60"
-      ],
-      "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
-      "auto_fix_eligible": false
-    },
-    {
-      "fingerprint": "106a1d44c42fd29681abaa93",
-      "severity": "HIGH",
-      "kind": "WEB",
-      "title": "human-readonly-observation.spec.ts › [WEB] Fénix Capital Web · human read-only observation",
-      "project": "qa-mobile-chromium",
-      "owner_engine": "WEB-001",
-      "evidence": [
-        "Error: Fénix Capital Web uncaught page errors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"elementorFrontendConfig is not defined\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  106 |   console.log(`CEREBRO_OBS:${JSON.stringify(observation)}`);\n  107 |   expect(observation.scrollWidth,`${target.name} horizontal overflow`).toBeLessThanOrEqual(observation.clientWidth+4);\n> 108 |   expect(pageErrors,`${target.name} uncaught page errors`).toEqual([]);\n      |                                                            ^\n  109 |\n  110 |   if(target.exploreLinks){\n  111 |    const links=await page.locator('a[href]').evaluateAll((nodes,origin)=>nodes\n    at /home/runner/work/fenix-capital-inmo-map/fenix-capital-inmo-map/cerebro/qa/human-readonly-observation.spec.ts:108:60"
-      ],
-      "next_action": "REPRODUCE_AND_FIX_OR_ROUTE",
-      "auto_fix_eligible": false
-    }
-  ],
-  "dispatch_queue": [
-    {
-      "fingerprint": "2bde0086f90207b526542ae3",
-      "owner_engine": "WEB-001",
-      "action": "REPRODUCE_AND_FIX_OR_ROUTE"
-    },
-    {
-      "fingerprint": "106a1d44c42fd29681abaa93",
-      "owner_engine": "WEB-001",
-      "action": "REPRODUCE_AND_FIX_OR_ROUTE"
-    }
-  ],
+  "new_issues": [],
+  "dispatch_queue": [],
   "learned_regression_tests": 0,
-  "recurring_issues": 0,
+  "recurring_issues": 2,
   "human_required": [],
   "coverage": {
     "prod": "READ_ONLY_PUBLIC_SURFACES",
@@ -141,7 +100,7 @@
   "improvement_scout": {
     "status": "IMPROVEMENTS_FOUND",
     "observations_total": 6,
-    "candidates_total": 4,
+    "candidates_total": 3,
     "top_candidates": [
       {
         "improvement_id": "qa-imp:2c72c8984471e786fdae5674",
@@ -226,34 +185,6 @@
         "customer_data": false,
         "trading_access": false,
         "additional_cost_eur": 0
-      },
-      {
-        "improvement_id": "qa-imp:09966709bc7656c31d3d1ce8",
-        "company_id": "fenix",
-        "engine_id": "WEB-001",
-        "environment": "PREPROD",
-        "version": "0.1.0",
-        "source": "QA-001_HUMAN_READONLY_OBSERVATION",
-        "target": "PRODUCT:qa-desktop-chromium",
-        "dimension": "perceived_performance",
-        "title": "Recorrido humano read-only con duración elevada",
-        "hypothesis": "Investigar el recorrido lento puede descubrir una mejora de rendimiento perceptible.",
-        "evidence": "duration_ms=8643",
-        "confidence": 0.7,
-        "risk_class": "LOW",
-        "expected_metric_delta": {
-          "name": "human_journey_duration_ms",
-          "direction": "LOWER",
-          "measurement": "CONTROLLED_OLD_VS_NEW"
-        },
-        "next_gate": "OWNER_PREPROD_CANDIDATE",
-        "auto_fix_eligible": false,
-        "promotion_authorized": false,
-        "prod_authorized": false,
-        "prod_write_authorized": false,
-        "customer_data": false,
-        "trading_access": false,
-        "additional_cost_eur": 0
       }
     ],
     "safety": {
@@ -266,10 +197,10 @@
   },
   "remediation": {
     "status": "ROUTED_AUTONOMOUSLY_TO_PREPROD",
-    "open_cases": 6,
+    "open_cases": 5,
     "bug_cases": 2,
-    "improvement_cases": 4,
-    "candidate_packages_total": 6,
+    "improvement_cases": 3,
+    "candidate_packages_total": 5,
     "human_required": [],
     "next_gate": "OLD_VS_NEW_EXPERIMENT",
     "authority": {
@@ -289,8 +220,8 @@
   },
   "self_healing": {
     "status": "PLANS_READY",
-    "plans_total": 6,
-    "plan_ready": 6,
+    "plans_total": 5,
+    "plan_ready": 5,
     "human_required_total": 0,
     "next_gate": "OWNER_EXECUTOR_CAPABILITY_AUDIT",
     "execution_authority": {
@@ -309,7 +240,7 @@
     }
   },
   "learning_bridge": {
-    "signals_total": 4,
+    "signals_total": 0,
     "downstream": "CEREBRO_RSI_UNIVERSAL_LEARNING_INGRESS_V0",
     "repair_semantics": "PREPROD_CANDIDATE_ONLY_UNTIL_EXISTING_PROMOTION_GATES_AUTHORIZE_MORE",
     "prod_write_authorized": false,
