@@ -5,9 +5,9 @@
   "engine_id": "QA-001",
   "environment": "CONTROL_PLANE",
   "version": "0.1.0",
-  "updated_at": "2026-12-24T11:29:43.401Z",
+  "updated_at": "2026-12-24T18:46:07.423Z",
   "status": "IMPROVEMENTS_FOUND",
-  "observations_total": 6,
+  "observations_total": 4,
   "candidates_total": 3,
   "candidates": [
     {
