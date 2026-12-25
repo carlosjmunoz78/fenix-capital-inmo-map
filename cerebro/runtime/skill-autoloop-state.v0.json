@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-25T22:51:30.414Z",
+  "updated_at": "2026-12-25T23:13:46.612Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -700,7 +700,8 @@
     "github-wide-skills:bed7257ae961ba269067",
     "github-wide-skills:3072f0eb93ae242c9a37",
     "github-wide-skills:382df2367e5af953a017",
-    "github-wide-skills:e49c8350242b9ed6bb3f"
+    "github-wide-skills:e49c8350242b9ed6bb3f",
+    "github-wide-skills:ce13200ee898af7e0aae"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6125,6 +6126,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 51860068978,
       "checkpointed_at": "2026-12-25T22:51:30.414Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:ce13200ee898af7e0aae": {
+      "candidate_id": "github-wide-skills:ce13200ee898af7e0aae",
+      "name": "rabbit-hole",
+      "human_alias": "Rabbit Hole",
+      "wrapper_id": "skillwrap:e658bb13e9b51d64279d",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 84.95,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "ashkanRmk/rabbit-hole",
+        "upstream_head_commit": "42ad755bbb7009e775bb0de23be7c55bf4924d61",
+        "manifest_sha256": "9e191a996d9eb0ab5f2a244ad2a75e53ebeee4b340a2cdef25a7b65c06ecb327",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 51862569990,
+      "checkpointed_at": "2026-12-25T23:13:46.612Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39137,7 +39172,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 51860068978,
+  "last_discovery_run_id": 51862569990,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
