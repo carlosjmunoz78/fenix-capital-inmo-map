@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "state_type": "CEREBRO_RSI_LRN_EVENT_BATCH",
+  "batch_id": "lrn-batch:72bd4bc1d386aae4c432de2a",
+  "company_id": "fenix",
+  "engine_id": "LRN-001",
+  "environment": "PREPROD",
+  "version": "0.6.0",
+  "source": {
+    "workflow": "CEREBRO RSI Universal Learning Ingress V0",
+    "run_id": 51692508588,
+    "head_sha": "18d77b77c35c78850c7df20dffceee1b75d11281"
+  },
+  "source_event_count": 2,
+  "events_total": 2,
+  "events": [
+    {
+      "schema_version": "1.0.0",
+      "event_id": "evt:lrn:397bdbd8fb24b3e0891655c4",
+      "event_type": "CEREBRO_ENGINE_RESULT",
+      "signal_id": "qa:1376f912951f14516044f089:resolved:2026-12-25T00:16:03.401Z",
+      "source_type": "ENGINE_RESULT",
+      "company_id": "fenix",
+      "engine_id": "QA-001",
+      "environment": "PREPROD_CANDIDATE",
+      "source_environment": "PROD",
+      "version": "0.2.0",
+      "observed_at": "2026-12-25T00:16:03.401Z",
+      "severity": "INFO",
+      "confidence": 0.9,
+      "risk_class": "LOW",
+      "reason": "QA-001 no longer reproduces finding 1376f912951f14516044f089 in the current read-only verification cycle.",
+      "learning_hypothesis": "Resolved QA evidence should reinforce regression coverage so finding 1376f912951f14516044f089 remains absent.",
+      "expected_metric_delta": {
+        "name": "regression_escape_rate",
+        "direction": "LOWER",
+        "measurement": "FUTURE_QA_RETESTS"
+      },
+      "evidence_refs": [
+        "qa-resolved:1376f912951f14516044f089",
+        "qa-state:2026-12-25T00:16:03.401Z"
+      ],
+      "payload": {
+        "outcome": "NOT_REPRODUCED_CURRENT_CYCLE",
+        "qa_fingerprint": "1376f912951f14516044f089",
+        "required_path": [
+          "BIND_OR_CREATE_REGRESSION_TEST",
+          "RETEST"
+        ]
+      },
+      "local_validation_required": true,
+      "publish_authorized": false,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "contains_customer_data": false,
+      "contains_secrets": false,
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "origin_event_id": "evt:universal:4a0cb1d9fed66630db352bc4",
+      "origin_company_id": "fenix"
+    },
+    {
+      "schema_version": "1.0.0",
+      "event_id": "evt:lrn:68ac25a5d41392b98826cf89",
+      "event_type": "CEREBRO_ENGINE_RESULT",
+      "signal_id": "qa:57076bcd76dda8e6642db6ab:resolved:2026-12-25T00:16:03.401Z",
+      "source_type": "ENGINE_RESULT",
+      "company_id": "fenix",
+      "engine_id": "QA-001",
+      "environment": "PREPROD_CANDIDATE",
+      "source_environment": "PROD",
+      "version": "0.2.0",
+      "observed_at": "2026-12-25T00:16:03.401Z",
+      "severity": "INFO",
+      "confidence": 0.9,
+      "risk_class": "LOW",
+      "reason": "QA-001 no longer reproduces finding 57076bcd76dda8e6642db6ab in the current read-only verification cycle.",
+      "learning_hypothesis": "Resolved QA evidence should reinforce regression coverage so finding 57076bcd76dda8e6642db6ab remains absent.",
+      "expected_metric_delta": {
+        "name": "regression_escape_rate",
+        "direction": "LOWER",
+        "measurement": "FUTURE_QA_RETESTS"
+      },
+      "evidence_refs": [
+        "qa-resolved:57076bcd76dda8e6642db6ab",
+        "qa-state:2026-12-25T00:16:03.401Z"
+      ],
+      "payload": {
+        "outcome": "NOT_REPRODUCED_CURRENT_CYCLE",
+        "qa_fingerprint": "57076bcd76dda8e6642db6ab",
+        "required_path": [
+          "BIND_OR_CREATE_REGRESSION_TEST",
+          "RETEST"
+        ]
+      },
+      "local_validation_required": true,
+      "publish_authorized": false,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "contains_customer_data": false,
+      "contains_secrets": false,
+      "prod_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0,
+      "origin_event_id": "evt:universal:7d534ead8ca15c13fd170a8d",
+      "origin_company_id": "fenix"
+    }
+  ],
+  "local_validation_required": true,
+  "persistent_publish_authorized": false,
+  "rsi_publish_authorized": false,
+  "prod_authorized": false,
+  "prod_write_authorized": false,
+  "trading_access": false,
+  "additional_cost_eur": 0
+}
