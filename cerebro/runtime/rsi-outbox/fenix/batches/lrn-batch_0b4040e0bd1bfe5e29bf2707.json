@@ -1,0 +1,702 @@
+{
+  "schema_version": "1.0.0",
+  "state_type": "CEREBRO_RSI_LRN_EVENT_BATCH",
+  "batch_id": "lrn-batch:0b4040e0bd1bfe5e29bf2707",
+  "company_id": "fenix",
+  "engine_id": "LRN-001",
+  "environment": "PREPROD",
+  "version": "0.6.0",
+  "source": {
+    "workflow": "CEREBRO Skill Discovery Scout",
+    "run_id": 51938225650,
+    "head_sha": "18d77b77c35c78850c7df20dffceee1b75d11281"
+  },
+  "source_event_count": 17,
+  "events_total": 17,
+  "events": [
+    {
+      "event_id": "evt:lrn:05e1aa61493b76987d2d0aba",
+      "event_type": "SECURITY_ADVISORY",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:9c0db36b91ed5310497b",
+      "target_engine_bindings": [
+        "MKT-001",
+        "MKT-002",
+        "MKTBOOT-001",
+        "SOCAUD-001",
+        "SOCBOOT-001",
+        "COM-001",
+        "CAP-001"
+      ],
+      "reason": "QUARANTINE_SECURITY_REVIEW",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/higgsfield-ai/higgsfield-product-photoshoot",
+        "upstream_full_name": "higgsfield-ai/skills",
+        "upstream_head_commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+        "manifest_path": "higgsfield-product-photoshoot/SKILL.md",
+        "manifest_sha256": "89c9e289318a8a6ede6b8bd61bb4b330353a97528aa3869bf51977220e88ae38"
+      },
+      "payload": {
+        "static_flags": [
+          "SHELL_PIPE_EXEC",
+          "SECRET_ACCESS_MENTION"
+        ]
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:51d791f83eded0ec6fd4d067",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:14bcaba9ea44202fb6bfd6f1",
+      "event_type": "SKILL_CANDIDATE_STATIC_LAB_HOLD",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:157e52d4ac5038d53c1a",
+      "target_engine_bindings": [
+        "AUTO-001",
+        "AUTBOOT-001",
+        "QA-001",
+        "WEB-001",
+        "SCAN-001"
+      ],
+      "reason": "STATIC_LAB_POLICY_OR_COVERAGE_HOLD",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/vercel/agent-browser",
+        "upstream_full_name": "vercel-labs/agent-browser",
+        "upstream_head_commit": "e461e8e92fc8b90d1952259f52b0351045ee6594",
+        "manifest_path": "skills/agent-browser/SKILL.md",
+        "manifest_sha256": "5cd77d86dd53dfac68c20f43c52837db19a1847643e310b8d656b4390e15d876"
+      },
+      "payload": {
+        "wrapper_id": "skillwrap:82667903def8b762c5ea",
+        "domain": "browser-automation-scraping",
+        "value_score": 88.53,
+        "coverage_score": 88.89,
+        "policy_alignment_score": 80
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:dd28a5070943608995e59aa3",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:1efc1270b8e96c7c5d7aca77",
+      "event_type": "SKILL_CANDIDATE_LOW_OPERATIONAL_FIT",
+      "severity": "LOW",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "lobehub-skills:66a4ef7eac8d4a922108",
+      "target_engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "reason": "VALUE_GATE_LOW_OPERATIONAL_FIT",
+      "evidence_ref": {
+        "source_ref": "https://lobehub.com/es/skills/obra-superpowers-verification-before-completion",
+        "upstream_full_name": "obra/superpowers",
+        "upstream_head_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "manifest_path": "skills/verification-before-completion/SKILL.md",
+        "manifest_sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "payload": {
+        "wrapper_id": "skillwrap:961cb99f33799328381a",
+        "domain": "software-engineering-devops",
+        "value_score": 84.7,
+        "operational_fit": 55
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:f03a387140f898c793483cef",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:20514ecdc34df369098bb110",
+      "event_type": "SKILL_LICENSE_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:839d52050377216b379d",
+      "target_engine_bindings": [
+        "DOC-001",
+        "DOC-003",
+        "DOCS-001",
+        "DATA-001"
+      ],
+      "reason": "LICENSE_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/anthropic/pptx",
+        "upstream_full_name": "anthropics/skills",
+        "upstream_head_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "manifest_path": "skills/pptx/SKILL.md",
+        "manifest_sha256": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e"
+      },
+      "payload": {
+        "repo_license_spdx": null
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:37bb2dbe3269fa158d22df38",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:24cf79424f9c048ecdbbceee",
+      "event_type": "SKILL_LICENSE_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:a8f44d1fd20f2c7fb393",
+      "target_engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "reason": "LICENSE_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/vercel/react-best-practices",
+        "upstream_full_name": "vercel-labs/agent-skills",
+        "upstream_head_commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "manifest_path": "skills/react-best-practices/SKILL.md",
+        "manifest_sha256": "0d00155e1626c715a89a7d006f46b388df2bbe955cf46f67ca05dce49babeec5"
+      },
+      "payload": {
+        "repo_license_spdx": null
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:b9d635d072e76a6cfb73ba93",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:4212b45f57a531e0a5f8ba3b",
+      "event_type": "CAPABILITY_GAP_DETECTED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "lobehub-skills:52f1c1bea99186042269",
+      "target_engine_bindings": [],
+      "reason": "NO_EXISTING_DOMAIN_MATCH_CONFIRMED",
+      "evidence_ref": {
+        "source_ref": "https://lobehub.com/es/skills/mattpocock-skills-grill-me",
+        "upstream_full_name": "mattpocock/skills",
+        "upstream_head_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+        "manifest_path": "skills/productivity/grill-me/SKILL.md",
+        "manifest_sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637"
+      },
+      "payload": {
+        "top_domain": null,
+        "overlap_state": "CAPABILITY_GAP_CANDIDATE"
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:b65a1cc915101086cf88adc6",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:4c4f35a24738f761e7e1d95d",
+      "event_type": "SKILL_LICENSE_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:dc91c64ee7e4f8930cfc",
+      "target_engine_bindings": [
+        "VOICE-001",
+        "VOICEUI-001",
+        "COM-001",
+        "MKT-001",
+        "WEB-001"
+      ],
+      "reason": "LICENSE_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/anthropic/frontend-design",
+        "upstream_full_name": "anthropics/skills",
+        "upstream_head_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "manifest_path": "skills/frontend-design/SKILL.md",
+        "manifest_sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+      },
+      "payload": {
+        "repo_license_spdx": null
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:3d657a8318c7c9e16ed6558c",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:4fdc8d08637a13e84f540cc7",
+      "event_type": "SKILL_PERMISSION_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:3c2b122c19efd0d5a6a3",
+      "target_engine_bindings": [
+        "RSH-001",
+        "KNW-001",
+        "TRN-001",
+        "TRNBOOT-001",
+        "RAG-001",
+        "PRV-001"
+      ],
+      "reason": "PERMISSION_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/firecrawl/firecrawl-research-papers",
+        "upstream_full_name": "firecrawl/firecrawl-workflows",
+        "upstream_head_commit": "d2a986240f9d786ae54fc33fcfd9ad37308e9cc3",
+        "manifest_path": "skills/firecrawl-research-papers/SKILL.md",
+        "manifest_sha256": "e93996e2209ad5927fdccac011c7b68c596cae70d17334f3e48cb880015088cd"
+      },
+      "payload": {
+        "static_flags": [
+          "SECRET_ACCESS_MENTION"
+        ]
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:472a4ebdbe1f89503f1b94ff",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:55b60be85fe45e9d4684eeeb",
+      "event_type": "SKILL_PERMISSION_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "lobehub-skills:37b52f64f71f2dbb8ee6",
+      "target_engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "reason": "PERMISSION_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://lobehub.com/es/skills/obra-superpowers-systematic-debugging",
+        "upstream_full_name": "obra/superpowers",
+        "upstream_head_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "manifest_path": "skills/systematic-debugging/SKILL.md",
+        "manifest_sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8"
+      },
+      "payload": {
+        "static_flags": [
+          "SECRET_ACCESS_MENTION"
+        ]
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:417d2073312d85469185be97",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:55bf395dde9802a44d5c5f56",
+      "event_type": "SKILL_LICENSE_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:b469c0e4c2891abfe737",
+      "target_engine_bindings": [
+        "DOC-001",
+        "DOC-003",
+        "DOCS-001",
+        "DATA-001"
+      ],
+      "reason": "LICENSE_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/anthropic/pdf",
+        "upstream_full_name": "anthropics/skills",
+        "upstream_head_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "manifest_path": "skills/pdf/SKILL.md",
+        "manifest_sha256": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee"
+      },
+      "payload": {
+        "repo_license_spdx": null
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:e04bc52a3e840dd314679f9e",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:6f1bc7976c145eb4ed0340d5",
+      "event_type": "CAPABILITY_GAP_DETECTED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:5e34cd75e98ad9e6e7f5",
+      "target_engine_bindings": [],
+      "reason": "NO_EXISTING_DOMAIN_MATCH_CONFIRMED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/mattpocock/grill-me",
+        "upstream_full_name": "mattpocock/skills",
+        "upstream_head_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+        "manifest_path": "skills/productivity/grill-me/SKILL.md",
+        "manifest_sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637"
+      },
+      "payload": {
+        "top_domain": null,
+        "overlap_state": "CAPABILITY_GAP_CANDIDATE"
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:9341ef9ca2c040a32dc2b103",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:85babb2e84260a2eb765eb69",
+      "event_type": "SKILL_LICENSE_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:fb2c41db2d435a1ccfef",
+      "target_engine_bindings": [
+        "DOC-001",
+        "DOC-003",
+        "DOCS-001",
+        "DATA-001"
+      ],
+      "reason": "LICENSE_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/anthropic/docx",
+        "upstream_full_name": "anthropics/skills",
+        "upstream_head_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+        "manifest_path": "skills/docx/SKILL.md",
+        "manifest_sha256": "895d5aa6c4cd98e4aed4c995d846f056f3549086e79bcd6617afea6014f82288"
+      },
+      "payload": {
+        "repo_license_spdx": null
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:a868fae8d80eed396d0b4f6a",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:a747ed6543121274c3a2f9cd",
+      "event_type": "SECURITY_ADVISORY",
+      "severity": "HIGH",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "lobehub-skills:0e6be314b9adf2053890",
+      "target_engine_bindings": [],
+      "reason": "SECURITY_REVIEW_REQUIRED",
+      "evidence_ref": {
+        "source_ref": "https://lobehub.com/es/skills/obra-superpowers-brainstorming",
+        "upstream_full_name": "obra/superpowers",
+        "upstream_head_commit": null,
+        "manifest_path": null,
+        "manifest_sha256": null
+      },
+      "payload": {
+        "bundle_static_flags": [
+          "PROCESS_EXEC",
+          "SECRET_ENV_ACCESS",
+          "PERMISSION_CHANGE",
+          "DESTRUCTIVE_FS"
+        ]
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:117d405036d15b3647b8d1db",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:ae0484ecd5800d7e8e866ee6",
+      "event_type": "SKILL_LICENSE_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:99170e75d00cb73bd198",
+      "target_engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "reason": "LICENSE_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/remotion-dev/skills/remotion-best-practices",
+        "upstream_full_name": "remotion-dev/skills",
+        "upstream_head_commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "manifest_path": "skills/remotion-best-practices/SKILL.md",
+        "manifest_sha256": "7ebba2ec3c329c5f5602271e65ce4444fe1fafb0f37fac3f9cdb6fad9a752768"
+      },
+      "payload": {
+        "repo_license_spdx": null
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:a601aa0f708653f03a5f49db",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:cef0a403eb5ebbbd2dc5b8ce",
+      "event_type": "SKILL_PERMISSION_REVIEW_REQUIRED",
+      "severity": "MEDIUM",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:f837add174831c76ef46",
+      "target_engine_bindings": [
+        "RSH-001",
+        "KNW-001",
+        "TRN-001",
+        "TRNBOOT-001",
+        "RAG-001",
+        "PRV-001"
+      ],
+      "reason": "PERMISSION_GATE_NOT_CLEARED",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/firecrawl/firecrawl-knowledge-ingest",
+        "upstream_full_name": "firecrawl/firecrawl-workflows",
+        "upstream_head_commit": "d2a986240f9d786ae54fc33fcfd9ad37308e9cc3",
+        "manifest_path": "skills/firecrawl-knowledge-ingest/SKILL.md",
+        "manifest_sha256": "626f9f4425f96209c7d73776a88cefcd91104a241abccbb883440f7ac899b94b"
+      },
+      "payload": {
+        "static_flags": [
+          "SECRET_ACCESS_MENTION"
+        ]
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:faf108151eb118ad2d7be530",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:d62eb1078d0fe482877cb305",
+      "event_type": "SKILL_CANDIDATE_STATIC_LAB_GREEN",
+      "severity": "INFO",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "lobehub-skills:fb8cef9b99d214f0680b",
+      "target_engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "reason": "STATIC_LAB_GREEN",
+      "evidence_ref": {
+        "source_ref": "https://lobehub.com/es/skills/obra-superpowers-requesting-code-review",
+        "upstream_full_name": "obra/superpowers",
+        "upstream_head_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+        "manifest_path": "skills/requesting-code-review/SKILL.md",
+        "manifest_sha256": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331"
+      },
+      "payload": {
+        "wrapper_id": "skillwrap:977fc7305ddf9bf614ef",
+        "domain": "software-engineering-devops",
+        "skill_class": "SHARED",
+        "value_score": 86.1,
+        "coverage_score": 66.67,
+        "policy_alignment_score": 100,
+        "next_gate": "BEHAVIORAL_LAB_ON_SYNTHETIC_FIXTURES"
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:e347417ae9036cd7b1c4d8e6",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    },
+    {
+      "event_id": "evt:lrn:f2fe4867ff90ae0a0a774e83",
+      "event_type": "SKILL_CANDIDATE_STATIC_LAB_GREEN",
+      "severity": "INFO",
+      "company_id": "fenix",
+      "engine_id": "FACT-001",
+      "environment": "PREPROD_CANDIDATE",
+      "version": "0.1.0",
+      "candidate_id": "mcpservers-agent-skills:4c2b2478f8fe3bed14df",
+      "target_engine_bindings": [
+        "DATA-001",
+        "DBOFF-001",
+        "STOROFF-001",
+        "API-001",
+        "CRM-001"
+      ],
+      "reason": "STATIC_LAB_GREEN",
+      "evidence_ref": {
+        "source_ref": "https://mcpservers.org/es/agent-skills/supabase/postgres-best-practices",
+        "upstream_full_name": "supabase/agent-skills",
+        "upstream_head_commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+        "manifest_path": "skills/supabase-postgres-best-practices/SKILL.md",
+        "manifest_sha256": "ad65e776f45e761bafc609d3f506c77c1032225aa65e0c4c02f241b8071e5855"
+      },
+      "payload": {
+        "wrapper_id": "skillwrap:65bb409d1f80db28298f",
+        "domain": "data-database-supabase",
+        "skill_class": "SHARED",
+        "value_score": 89.7,
+        "coverage_score": 100,
+        "policy_alignment_score": 100,
+        "next_gate": "BEHAVIORAL_LAB_ON_SYNTHETIC_FIXTURES"
+      },
+      "publish_authorized": false,
+      "prod_authorized": false,
+      "origin_event_id": "evt:skill:db817d584ca5279991307884",
+      "origin_company_id": "GLOBAL_ONLY",
+      "local_validation_required": true,
+      "persistent_publish_authorized": false,
+      "rsi_publish_authorized": false,
+      "prod_write_authorized": false,
+      "trading_access": false,
+      "additional_cost_eur": 0
+    }
+  ],
+  "local_validation_required": true,
+  "persistent_publish_authorized": false,
+  "rsi_publish_authorized": false,
+  "prod_authorized": false,
+  "prod_write_authorized": false,
+  "trading_access": false,
+  "additional_cost_eur": 0
+}
