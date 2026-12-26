@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-26T02:55:55.009Z",
+  "updated_at": "2026-12-26T02:58:31.924Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -701,7 +701,8 @@
     "github-wide-skills:3072f0eb93ae242c9a37",
     "github-wide-skills:382df2367e5af953a017",
     "github-wide-skills:e49c8350242b9ed6bb3f",
-    "github-wide-skills:ce13200ee898af7e0aae"
+    "github-wide-skills:ce13200ee898af7e0aae",
+    "github-wide-skills:aea33f9fe4775dd5c4e5"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6160,6 +6161,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 51862569990,
       "checkpointed_at": "2026-12-25T23:13:46.612Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:aea33f9fe4775dd5c4e5": {
+      "candidate_id": "github-wide-skills:aea33f9fe4775dd5c4e5",
+      "name": "mcp-skill-gate",
+      "human_alias": "Mcp Skill Gate",
+      "wrapper_id": "skillwrap:ab605871f9dd2cad7a78",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 87.72,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "xiaoyuCR7/mcp-skill-gate",
+        "upstream_head_commit": "ee76de843aaa28cef5105a8034f1af123b4bcd66",
+        "manifest_sha256": "1aab5df480fb86aa824dcdb11a922a4af02daea18c82e8f5e87ed7a7752412b6",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 51887140224,
+      "checkpointed_at": "2026-12-26T02:58:31.924Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39159,7 +39194,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -39172,7 +39207,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 51886907893,
+  "last_discovery_run_id": 51887140224,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
