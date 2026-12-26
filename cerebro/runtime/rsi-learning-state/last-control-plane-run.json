@@ -1,11 +1,11 @@
 {
-  "status": "PARTIAL_HELD",
+  "status": "GREEN",
   "remote_outbox": {
     "status": "REMOTE_OUTBOX_GREEN",
-    "downloaded_total": 3,
-    "skipped_total": 1589,
+    "downloaded_total": 2,
+    "skipped_total": 1592,
     "legacy_checksum_total": 0,
-    "index_batches_total": 1592,
+    "index_batches_total": 1594,
     "credentials_required": false,
     "additional_cost_eur": 0,
     "prod_authorized": false,
@@ -17,20 +17,18 @@
     "engine_id": "LRN-001",
     "environment": "PREPROD",
     "version": "0.6.0",
-    "status": "PARTIAL_HELD",
-    "cycle_started_at": "2026-12-26T11:03:08.198Z",
-    "cycle_finished_at": "2026-12-26T11:03:08.198Z",
-    "last_success_at": "2026-12-26T11:03:08.198Z",
-    "last_batch_ref": "sha256:515582700b92866a4f236f2f578e9957d15893360989b182fa667ec2c43d6e5b",
+    "status": "GREEN",
+    "cycle_started_at": "2026-12-26T15:20:15.596Z",
+    "cycle_finished_at": "2026-12-26T15:20:15.596Z",
+    "last_success_at": "2026-12-26T15:20:15.596Z",
+    "last_batch_ref": "sha256:ba6a544b5049ad459883f7ec49db172d49a972cff7f7aab2b60feb7479a76e68",
     "last_result": {
-      "processed_batches": 3,
-      "skipped_receipts": 1589,
+      "processed_batches": 2,
+      "skipped_receipts": 1592,
       "persisted_total": 4,
-      "duplicates_total": 18,
-      "held_total": 1,
-      "human_required": [
-        "HIGH_RISK"
-      ],
+      "duplicates_total": 0,
+      "held_total": 0,
+      "human_required": [],
       "ledger_exists": true
     },
     "error": null,
@@ -45,15 +43,15 @@
   },
   "candidates": {
     "status": "CANDIDATES_GREEN",
-    "source_learning_total": 4773,
+    "source_learning_total": 4777,
     "persisted_total": 4,
-    "duplicates_total": 4769,
+    "duplicates_total": 4773,
     "held_total": 0,
     "human_required": [],
     "held": [],
     "skipped_cross_company": 0,
     "candidate_ledger_file": "/tmp/cerebro-rsi-learning-state/cerebro/runtime/rsi-learning-state/data/fenix/LRN-001/improvement-candidates.v8",
-    "candidate_total": 4773,
+    "candidate_total": 4777,
     "next_gate": "OLD_VS_NEW_EXPERIMENT",
     "prod_authorized": false,
     "prod_write_authorized": false,
@@ -82,7 +80,7 @@
       "prod_authorized": false,
       "prod_write_authorized": false,
       "trading_access": false,
-      "last_planned_at": "2026-12-26T11:03:08.198Z",
+      "last_planned_at": "2026-12-26T15:20:15.596Z",
       "last_result": {
         "cadence": "DAILY",
         "status": "GREEN",
@@ -132,20 +130,20 @@
     "samples_total": 168,
     "stage_metrics": {
       "collect": {
-        "mean_ms": 773.3245900119049,
+        "mean_ms": 774.4367584226192,
         "p95_ms": 1409.7490500000001,
         "max_ms": 1839.343497,
         "samples": 168
       },
       "learn": {
-        "mean_ms": 832.4126410476192,
-        "p95_ms": 1459.505694,
+        "mean_ms": 827.1103001130954,
+        "p95_ms": 1442.9982670000002,
         "max_ms": 2028.7428919999998,
         "samples": 168
       },
       "evaluate": {
-        "mean_ms": 876.1277549880949,
-        "p95_ms": 1223.4015949999998,
+        "mean_ms": 874.3350979880951,
+        "p95_ms": 1221.6497709999999,
         "max_ms": 1575.8232710000002,
         "samples": 168
       }
@@ -162,7 +160,7 @@
     "engine_id": "LRN-001",
     "environment": "PREPROD",
     "version": "0.6.0",
-    "github_run_id": "51938384445",
+    "github_run_id": "51967207305",
     "source_head_sha": "18d77b77c35c78850c7df20dffceee1b75d11281",
     "execution_model": "HOSTLESS_BOUNDED_ITERATION",
     "schedule_semantics": "BEST_EFFORT_15_MINUTE_PLUS_EVENT",
