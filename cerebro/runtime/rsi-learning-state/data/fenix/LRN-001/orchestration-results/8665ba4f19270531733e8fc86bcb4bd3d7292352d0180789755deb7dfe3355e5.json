@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "state_type": "CEREBRO_LRN_HORIZON_RESULT",
+  "company_id": "fenix",
+  "engine_id": "LRN-001",
+  "environment": "PREPROD",
+  "version": "0.6.0",
+  "lock_key": "8665ba4f19270531733e8fc86bcb4bd3d7292352d0180789755deb7dfe3355e5",
+  "horizon_bucket": "2026-12-26",
+  "cadence": "DAILY",
+  "task": "LEARNING_METRICS_AND_FAILURE_SCAN",
+  "status": "GREEN",
+  "completed_at": "2026-12-26T02:22:21.209Z",
+  "evidence": {
+    "schema_version": "1.0.0",
+    "state_type": "CEREBRO_LRN_DAILY_EVIDENCE",
+    "company_id": "fenix",
+    "engine_id": "LRN-001",
+    "environment": "PREPROD",
+    "version": "0.6.0",
+    "observed_at": "2026-12-26T02:22:21.209Z",
+    "learning_records_total": 4762,
+    "receipts_total": 1586,
+    "persisted_total": 4762,
+    "duplicates_total": 1737,
+    "held_total": 2,
+    "human_required": [
+      "HIGH_RISK"
+    ],
+    "risk_counts": {
+      "LOW": 4055,
+      "MEDIUM": 707,
+      "HIGH": 0,
+      "CRITICAL": 0
+    },
+    "source_type_counts": {
+      "SKILL_SUPPLY_CHAIN": 706,
+      "ENGINE_ERROR": 169,
+      "METRIC_OBSERVATION": 196,
+      "COST_OBSERVATION": 182,
+      "TRIBUNAL_DECISION": 2,
+      "ENGINE_EVENT": 2,
+      "ENGINE_RESULT": 3499,
+      "HUMAN_CORRECTION": 2,
+      "OBSERVABILITY_ALERT": 4
+    },
+    "average_confidence": 0.8673666526669359,
+    "heartbeat_status": "GREEN",
+    "heartbeat_last_success_at": "2026-12-26T02:22:21.209Z",
+    "raw_customer_data_included": false,
+    "additional_cost_eur": 0,
+    "prod_authorized": false,
+    "prod_write_authorized": false,
+    "trading_access": false
+  },
+  "meta_candidate_generated": false,
+  "factory_candidate_generated": false,
+  "additional_cost_eur": 0,
+  "prod_authorized": false,
+  "prod_write_authorized": false,
+  "trading_access": false
+}
