@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-26T09:54:06.992Z",
+  "updated_at": "2026-12-26T10:39:24.019Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -704,7 +704,8 @@
     "github-wide-skills:ce13200ee898af7e0aae",
     "github-wide-skills:aea33f9fe4775dd5c4e5",
     "github-wide-skills:72e65023805f757c7b72",
-    "github-wide-skills:a4ea95f28efee15a2f7f"
+    "github-wide-skills:a4ea95f28efee15a2f7f",
+    "github-wide-skills:38d484e9dfa619ebb603"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6265,6 +6266,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 51930924594,
       "checkpointed_at": "2026-12-26T09:54:06.992Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:38d484e9dfa619ebb603": {
+      "candidate_id": "github-wide-skills:38d484e9dfa619ebb603",
+      "name": "animated-infographic",
+      "human_alias": "Animated Infographic",
+      "wrapper_id": "skillwrap:be12b681063cb0d3ea7b",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 78.31,
+      "recommendation": "LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "MegaProfGPN/viral-clipper-skills",
+        "upstream_head_commit": "b2174d541cd0a7481b4bcbe2eb5baeda07870856",
+        "manifest_sha256": "154afc178c2ecdcb7f4359cea2a06b8f48615347328b909ed117bbe4c1f0e17b",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 51935820204,
+      "checkpointed_at": "2026-12-26T10:39:24.019Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39277,7 +39312,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 51930924594,
+  "last_discovery_run_id": 51935820204,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
