@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-26T02:58:31.924Z",
+  "updated_at": "2026-12-26T03:24:54.485Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -702,7 +702,8 @@
     "github-wide-skills:382df2367e5af953a017",
     "github-wide-skills:e49c8350242b9ed6bb3f",
     "github-wide-skills:ce13200ee898af7e0aae",
-    "github-wide-skills:aea33f9fe4775dd5c4e5"
+    "github-wide-skills:aea33f9fe4775dd5c4e5",
+    "github-wide-skills:72e65023805f757c7b72"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6195,6 +6196,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 51887140224,
       "checkpointed_at": "2026-12-26T02:58:31.924Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:72e65023805f757c7b72": {
+      "candidate_id": "github-wide-skills:72e65023805f757c7b72",
+      "name": "comment-mining",
+      "human_alias": "Comment Mining",
+      "wrapper_id": "skillwrap:658c4201c854f11991e4",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 85.41,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "debbyyuan0715/agent-skills",
+        "upstream_head_commit": "f702d0f4f769a08caeb567db3feb25a3a10d2e80",
+        "manifest_sha256": "2c74adc4e76f343b2f899968ac1083a08d2f49be7ac760c86d6020a48b6d4af7",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 51890008694,
+      "checkpointed_at": "2026-12-26T03:24:54.485Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39207,7 +39242,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 51887140224,
+  "last_discovery_run_id": 51890008694,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
