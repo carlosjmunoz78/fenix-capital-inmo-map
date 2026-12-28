@@ -3,9 +3,9 @@
   "remote_outbox": {
     "status": "REMOTE_OUTBOX_GREEN",
     "downloaded_total": 3,
-    "skipped_total": 1611,
+    "skipped_total": 1614,
     "legacy_checksum_total": 0,
-    "index_batches_total": 1614,
+    "index_batches_total": 1617,
     "credentials_required": false,
     "additional_cost_eur": 0,
     "prod_authorized": false,
@@ -18,14 +18,14 @@
     "environment": "PREPROD",
     "version": "0.6.0",
     "status": "GREEN",
-    "cycle_started_at": "2026-12-27T20:41:53.633Z",
-    "cycle_finished_at": "2026-12-27T20:41:53.633Z",
-    "last_success_at": "2026-12-27T20:41:53.633Z",
-    "last_batch_ref": "sha256:320ccaf51f91ee4dfe7419b593b6567782399e075e51fec6c16ccf421a60915b",
+    "cycle_started_at": "2026-12-28T00:19:13.757Z",
+    "cycle_finished_at": "2026-12-28T00:19:13.757Z",
+    "last_success_at": "2026-12-28T00:19:13.757Z",
+    "last_batch_ref": "sha256:0dcaac1de480a21a392d4fcca23d1517501f38e6c966740fcf00d89a05a434ff",
     "last_result": {
       "processed_batches": 3,
-      "skipped_receipts": 1611,
-      "persisted_total": 5,
+      "skipped_receipts": 1614,
+      "persisted_total": 7,
       "duplicates_total": 3,
       "held_total": 0,
       "human_required": [],
@@ -43,15 +43,15 @@
   },
   "candidates": {
     "status": "CANDIDATES_GREEN",
-    "source_learning_total": 4817,
-    "persisted_total": 5,
-    "duplicates_total": 4812,
+    "source_learning_total": 4824,
+    "persisted_total": 7,
+    "duplicates_total": 4817,
     "held_total": 0,
     "human_required": [],
     "held": [],
     "skipped_cross_company": 0,
     "candidate_ledger_file": "/tmp/cerebro-rsi-learning-state/cerebro/runtime/rsi-learning-state/data/fenix/LRN-001/improvement-candidates.v8",
-    "candidate_total": 4817,
+    "candidate_total": 4824,
     "next_gate": "OLD_VS_NEW_EXPERIMENT",
     "prod_authorized": false,
     "prod_write_authorized": false,
@@ -60,40 +60,9 @@
   },
   "orchestration": {
     "status": "ORCHESTRATOR_GREEN",
-    "planned_total": 1,
-    "created_total": 1,
-    "plans": [
-      {
-        "company_id": "fenix",
-        "engine_id": "LRN-001",
-        "environment": "PREPROD",
-        "version": "0.6.0",
-        "cadence": "WEEKLY",
-        "event_type": null,
-        "scheduled_at": "2026-12-27T20:41:53.633Z",
-        "checkpoint": {
-          "task": "METALEARN_BOTTLENECK_AND_SUPERVISOR_SCAN",
-          "horizon_bucket": "2026-12-21"
-        },
-        "lock_key": "f2de1bfc9482ed33eabad33e94ab847be23a85aba1cda1fcb960cf24fc679049",
-        "max_attempts": 3,
-        "backoff_seconds": [
-          30,
-          120,
-          600
-        ],
-        "budget_eur": 0,
-        "execution_mode": "INCREMENTAL_PLAN_ONLY",
-        "allow_prod_writes": false,
-        "prod_authorized": false,
-        "paid_fallback": false,
-        "trading_access": false,
-        "customer_data_access": false,
-        "horizon_bucket": "2026-12-21",
-        "task": "METALEARN_BOTTLENECK_AND_SUPERVISOR_SCAN",
-        "execution_authority": "PREPROD_PLAN_ONLY"
-      }
-    ],
+    "planned_total": 0,
+    "created_total": 0,
+    "plans": [],
     "state": {
       "schema_version": "1.0.0",
       "state_type": "CEREBRO_LRN_ORCHESTRATOR_STATE",
@@ -103,7 +72,7 @@
       "version": "0.6.0",
       "last_success": {
         "DAILY": "2026-12-27T02:22:36.777Z",
-        "WEEKLY": "2026-12-20T19:37:37.876Z",
+        "WEEKLY": "2026-12-27T20:41:53.633Z",
         "MONTHLY": "2026-12-04T05:19:20.885Z"
       },
       "plans_emitted": 84,
@@ -111,11 +80,11 @@
       "prod_authorized": false,
       "prod_write_authorized": false,
       "trading_access": false,
-      "last_planned_at": "2026-12-27T20:41:53.633Z",
+      "last_planned_at": "2026-12-28T00:19:13.757Z",
       "last_result": {
-        "cadence": "DAILY",
+        "cadence": "WEEKLY",
         "status": "GREEN",
-        "completed_at": "2026-12-27T02:22:36.777Z"
+        "completed_at": "2026-12-27T20:41:53.633Z"
       },
       "migration_history": [
         {
@@ -139,112 +108,9 @@
   },
   "horizons": {
     "status": "HORIZON_EXECUTORS_GREEN",
-    "completed_total": 1,
-    "skipped_total": 83,
-    "completed": [
-      {
-        "schema_version": "1.0.0",
-        "state_type": "CEREBRO_LRN_HORIZON_RESULT",
-        "company_id": "fenix",
-        "engine_id": "LRN-001",
-        "environment": "PREPROD",
-        "version": "0.6.0",
-        "lock_key": "f2de1bfc9482ed33eabad33e94ab847be23a85aba1cda1fcb960cf24fc679049",
-        "horizon_bucket": "2026-12-21",
-        "cadence": "WEEKLY",
-        "task": "METALEARN_BOTTLENECK_AND_SUPERVISOR_SCAN",
-        "status": "GREEN",
-        "completed_at": "2026-12-27T20:41:53.633Z",
-        "evidence": {
-          "reports_considered": 7,
-          "learning_records_latest": 4119,
-          "held_total": 0,
-          "human_required": [],
-          "meta_metrics_ready": true,
-          "meta_review_status": "META_CANDIDATE_CREATED_HELD"
-        },
-        "meta_candidate_generated": true,
-        "meta_review": {
-          "schema_version": "1.0.0",
-          "company_id": "fenix",
-          "engine_id": "METALEARN-001",
-          "environment": "PREPROD",
-          "version": "0.6.0",
-          "reviewed_at": "2026-12-27T20:41:53.633Z",
-          "status": "META_CANDIDATE_CREATED_HELD",
-          "minimum_samples": 3,
-          "samples_total": 168,
-          "bottleneck": {
-            "stage": "evaluate",
-            "cost_or_latency": 877.371284952381
-          },
-          "candidate": {
-            "meta_learning_id": "30a922f862bfa029b2c0717c0d482135ea50d553a023618c00b97eec6a63aa23",
-            "company_id": "fenix",
-            "engine_id": "METALEARN-001",
-            "environment": "PREPROD",
-            "version": "0.6.0",
-            "target_stage": "evaluate",
-            "prior_strategy_version": "lrn-orchestration-0.6.0",
-            "candidate_strategy_version": "lrn-orchestration-0.6.0-opt-evaluate",
-            "dataset_scope": "LOCAL_PREPROD_STAGE_TIMINGS_LAST_168",
-            "metric_definition": {
-              "name": "mean_stage_duration_ms",
-              "direction": "MINIMIZE",
-              "current_value_ms": 877.371284952381,
-              "p95_ms": 1221.6497709999999
-            },
-            "leakage_checks": {
-              "raw_customer_data": false,
-              "tenant_scope": "fenix",
-              "holdout_required_before_claim": true
-            },
-            "anti_gaming_checks": {
-              "quality_gates_must_not_degrade": true,
-              "cost_budget_eur": 0,
-              "authority_must_not_expand": true
-            },
-            "proposed_change": {
-              "type": "PROFILE_AND_OPTIMIZE_STAGE",
-              "target_stage": "evaluate",
-              "claim_status": "HYPOTHESIS_ONLY",
-              "requires_old_vs_new": true
-            },
-            "decision": null,
-            "state": "META_CANDIDATE",
-            "reduces_requirements": false,
-            "may_edit_judge": false,
-            "may_elevate_permissions": false,
-            "may_elevate_budget": false,
-            "prod_authorized": false,
-            "additional_cost_budget_eur": 0
-          },
-          "gate": {
-            "ok": false,
-            "reasons": [
-              "independent_evaluation_required",
-              "independent_judge_required",
-              "rollback_required",
-              "rebuild_required"
-            ],
-            "next_gate": "HOLD",
-            "prod_authorized": false,
-            "prod_write_authorized": false
-          },
-          "automatic_promotion": false,
-          "additional_cost_eur": 0,
-          "prod_authorized": false,
-          "prod_write_authorized": false,
-          "trading_access": false
-        },
-        "factory_candidate_generated": false,
-        "supervisor_reason": "NO_CROSS_ENGINE_REPEATED_FAILURE_EVIDENCE",
-        "additional_cost_eur": 0,
-        "prod_authorized": false,
-        "prod_write_authorized": false,
-        "trading_access": false
-      }
-    ],
+    "completed_total": 0,
+    "skipped_total": 84,
+    "completed": [],
     "prod_authorized": false,
     "prod_write_authorized": false,
     "trading_access": false,
@@ -264,19 +130,19 @@
     "samples_total": 168,
     "stage_metrics": {
       "collect": {
-        "mean_ms": 766.7516800654763,
+        "mean_ms": 766.4774263035715,
         "p95_ms": 1409.7490500000001,
         "max_ms": 1839.343497,
         "samples": 168
       },
       "learn": {
-        "mean_ms": 822.8586602023805,
+        "mean_ms": 823.1182969761901,
         "p95_ms": 1356.2198210000001,
         "max_ms": 2028.7428919999998,
         "samples": 168
       },
       "evaluate": {
-        "mean_ms": 879.1976246190477,
+        "mean_ms": 879.0861911011903,
         "p95_ms": 1221.6497709999999,
         "max_ms": 1575.8232710000002,
         "samples": 168
@@ -294,7 +160,7 @@
     "engine_id": "LRN-001",
     "environment": "PREPROD",
     "version": "0.6.0",
-    "github_run_id": "52168534195",
+    "github_run_id": "52193966590",
     "source_head_sha": "18d77b77c35c78850c7df20dffceee1b75d11281",
     "execution_model": "HOSTLESS_BOUNDED_ITERATION",
     "schedule_semantics": "BEST_EFFORT_15_MINUTE_PLUS_EVENT",
