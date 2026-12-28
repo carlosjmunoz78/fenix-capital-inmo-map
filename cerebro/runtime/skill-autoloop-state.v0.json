@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-28T12:28:14.435Z",
+  "updated_at": "2026-12-28T12:31:40.893Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -711,7 +711,8 @@
     "github-wide-skills:0156b68030971eec3427",
     "github-wide-skills:7d0214b1bbb9dfc010fd",
     "github-wide-skills:31235d25b7f4e9d36433",
-    "github-wide-skills:56768ffad58864e2fc98"
+    "github-wide-skills:56768ffad58864e2fc98",
+    "github-wide-skills:a7b06adf26f9a4b0a9ea"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6512,6 +6513,39 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 52238752384,
       "checkpointed_at": "2026-12-28T06:22:24.449Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:a7b06adf26f9a4b0a9ea": {
+      "candidate_id": "github-wide-skills:a7b06adf26f9a4b0a9ea",
+      "name": "database-migrations",
+      "human_alias": "Database Migrations",
+      "wrapper_id": "skillwrap:1bc584a653566a07f908",
+      "domain": "data-database-supabase",
+      "engine_bindings": [
+        "DATA-001",
+        "DBOFF-001",
+        "STOROFF-001",
+        "API-001",
+        "CRM-001"
+      ],
+      "value_score": 89.15,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "OsamehCode/ai-agent-skills",
+        "upstream_head_commit": "6a67c01d8c213243227fab16c332f9af9a6a3b52",
+        "manifest_sha256": "238e7fc2e0c48532c63d317cf37d62fdf9370b95359cee5b11c1f7d1b9059cc7",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 52295447321,
+      "checkpointed_at": "2026-12-28T12:31:40.893Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39511,7 +39545,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -39524,7 +39558,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 52238748313,
+  "last_discovery_run_id": 52295447321,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
