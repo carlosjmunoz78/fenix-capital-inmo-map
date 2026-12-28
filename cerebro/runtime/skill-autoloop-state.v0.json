@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-28T03:22:49.454Z",
+  "updated_at": "2026-12-28T06:22:24.449Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -710,7 +710,8 @@
     "github-wide-skills:0636f7adceed2656d610",
     "github-wide-skills:0156b68030971eec3427",
     "github-wide-skills:7d0214b1bbb9dfc010fd",
-    "github-wide-skills:31235d25b7f4e9d36433"
+    "github-wide-skills:31235d25b7f4e9d36433",
+    "github-wide-skills:56768ffad58864e2fc98"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6477,6 +6478,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 52216333713,
       "checkpointed_at": "2026-12-28T03:22:49.454Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:56768ffad58864e2fc98": {
+      "candidate_id": "github-wide-skills:56768ffad58864e2fc98",
+      "name": "photo-sort-and-edit",
+      "human_alias": "Photo Sort And Edit",
+      "wrapper_id": "skillwrap:b0d5fe8fa85300034ee8",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 78.8,
+      "recommendation": "LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "willshen8/ai-skills",
+        "upstream_head_commit": "ed2e8a110cdf0e346eeed6216cdd10e0b583155f",
+        "manifest_sha256": "e33b39104270c323a99bf9bd06ea74d26e85a098aa081f1f249c2659e348a373",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 52238752384,
+      "checkpointed_at": "2026-12-28T06:22:24.449Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39489,7 +39524,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 52216333713,
+  "last_discovery_run_id": 52238752384,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
