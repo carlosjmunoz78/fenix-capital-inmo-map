@@ -1647,6 +1647,14 @@
       "source_head_sha": "0a84c0b75d26aeac0512ab047d23819c547f76a1"
     },
     {
+      "batch_id": "lrn-batch:1c9800840f6f139a13d49761",
+      "path": "batches/lrn-batch_1c9800840f6f139a13d49761.json",
+      "sha256": "d7c2033d1eabce0fafccbe7c3d5066c557590bf40a94cc02ae6332f7abf56365",
+      "events_total": 3,
+      "source_run_id": 52491924701,
+      "source_head_sha": "18d77b77c35c78850c7df20dffceee1b75d11281"
+    },
+    {
       "batch_id": "lrn-batch:1cc3cf79a278bc64e09f0fc0",
       "path": "batches/lrn-batch_1cc3cf79a278bc64e09f0fc0.json",
       "sha256": "12e9c91bb885f596b6e4d67a09f850b6723632026214e0b98d0bdb4b24819c56",
@@ -13066,5 +13074,5 @@
   "prod_authorized": false,
   "trading_access": false,
   "additional_cost_eur": 0,
-  "batches_total": 1632
+  "batches_total": 1633
 }
