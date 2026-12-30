@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-30T18:03:02.565Z",
+  "updated_at": "2026-12-30T18:06:38.994Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -717,7 +717,8 @@
     "github-wide-skills:c9bf000af67634ce1361",
     "github-wide-skills:b38211414a841396d4dd",
     "github-wide-skills:bf798ae0a83af9dd55e5",
-    "github-wide-skills:5e25b1051162ee620842"
+    "github-wide-skills:5e25b1051162ee620842",
+    "github-wide-skills:679b84d681ed7736e78b"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6655,6 +6656,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 52693417772,
       "checkpointed_at": "2026-12-30T06:18:10.661Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:679b84d681ed7736e78b": {
+      "candidate_id": "github-wide-skills:679b84d681ed7736e78b",
+      "name": "gtd-todoist-system",
+      "human_alias": "Gtd Todoist System",
+      "wrapper_id": "skillwrap:1cee9571e2f3ab359265",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 86.81,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "yehancha/personal-agent-skills",
+        "upstream_head_commit": "7870b174372fc8bdaeda970bf9b9fa4aeff88a9c",
+        "manifest_sha256": "78ef5c997474e07b94f2729610fbeaad57c18901cd4907d97a2995564c4ed68d",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 52809187862,
+      "checkpointed_at": "2026-12-30T18:06:38.994Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39747,7 +39782,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -39760,7 +39795,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 52776532450,
+  "last_discovery_run_id": 52809187862,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
