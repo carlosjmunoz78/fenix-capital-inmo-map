@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-31T07:22:43.681Z",
+  "updated_at": "2026-12-31T07:26:52.675Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -720,7 +720,8 @@
     "github-wide-skills:5e25b1051162ee620842",
     "github-wide-skills:679b84d681ed7736e78b",
     "github-wide-skills:ed422f8c4d20efcc574d",
-    "mcpservers-agent-skills:9cc05cf2d4f52b8d22d0"
+    "mcpservers-agent-skills:9cc05cf2d4f52b8d22d0",
+    "github-wide-skills:e2de8b7e5d2608ff9dcb"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6760,6 +6761,42 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 52887925186,
       "checkpointed_at": "2026-12-31T07:13:39.284Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:e2de8b7e5d2608ff9dcb": {
+      "candidate_id": "github-wide-skills:e2de8b7e5d2608ff9dcb",
+      "name": "react-18-to-19",
+      "human_alias": "React 18 To 19",
+      "wrapper_id": "skillwrap:fc512c8b876928a66ff2",
+      "domain": "software-engineering-devops",
+      "engine_bindings": [
+        "FACT-001",
+        "ARCH-001",
+        "API-001",
+        "DEP-001",
+        "MIG-001",
+        "QA-001",
+        "REG-001",
+        "DOCS-001"
+      ],
+      "value_score": 78.52,
+      "recommendation": "LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "AJambla/agent-migrations",
+        "upstream_head_commit": "500e63efb1bc7539da3019535fe09665053d7498",
+        "manifest_sha256": "b04cc515fedbe440dc7fd246bf2eafe1fd5e3303fe92c2aa6898cb303d76246c",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 52923372646,
+      "checkpointed_at": "2026-12-31T07:26:52.675Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39852,7 +39889,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -39865,7 +39902,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 52887925186,
+  "last_discovery_run_id": 52923372646,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
