@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2026-12-31T18:43:08.452Z",
+  "updated_at": "2026-12-31T20:09:45.537Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -722,7 +722,8 @@
     "github-wide-skills:ed422f8c4d20efcc574d",
     "mcpservers-agent-skills:9cc05cf2d4f52b8d22d0",
     "github-wide-skills:e2de8b7e5d2608ff9dcb",
-    "github-wide-skills:551ac001a6639b28109c"
+    "github-wide-skills:551ac001a6639b28109c",
+    "mcpservers-agent-skills:76a979f06f9205c52fbe"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6832,6 +6833,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 52993463323,
       "checkpointed_at": "2026-12-31T15:47:25.871Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "mcpservers-agent-skills:76a979f06f9205c52fbe": {
+      "candidate_id": "mcpservers-agent-skills:76a979f06f9205c52fbe",
+      "name": "viral-youtube-shorts",
+      "human_alias": "Viral Youtube Shorts",
+      "wrapper_id": "skillwrap:4f9043ea5b6c9031a0c7",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 83.21,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "vyralcontent/content-skills",
+        "upstream_head_commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+        "manifest_sha256": "871db69fc7fb871630749ad9039daef61e24e411bed022235649a848de96a048",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 53019069959,
+      "checkpointed_at": "2026-12-31T20:09:45.537Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -39924,7 +39959,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "IDLE_NO_NEW_ELIGIBLE_CANDIDATE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -39937,7 +39972,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 53019075971,
+  "last_discovery_run_id": 53019069959,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
