@@ -1,11 +1,11 @@
 {
-  "status": "GREEN",
+  "status": "PARTIAL_HELD",
   "remote_outbox": {
     "status": "REMOTE_OUTBOX_GREEN",
-    "downloaded_total": 2,
-    "skipped_total": 1667,
+    "downloaded_total": 4,
+    "skipped_total": 1669,
     "legacy_checksum_total": 0,
-    "index_batches_total": 1669,
+    "index_batches_total": 1673,
     "credentials_required": false,
     "additional_cost_eur": 0,
     "prod_authorized": false,
@@ -17,18 +17,20 @@
     "engine_id": "LRN-001",
     "environment": "PREPROD",
     "version": "0.6.0",
-    "status": "GREEN",
-    "cycle_started_at": "2027-01-01T06:59:59.029Z",
-    "cycle_finished_at": "2027-01-01T06:59:59.029Z",
-    "last_success_at": "2027-01-01T06:59:59.029Z",
-    "last_batch_ref": "sha256:6df2cc0af4281263cc09de413b4148a282743d4733a9481bf45b79f11dbd8162",
+    "status": "PARTIAL_HELD",
+    "cycle_started_at": "2027-01-01T12:55:19.103Z",
+    "cycle_finished_at": "2027-01-01T12:55:19.103Z",
+    "last_success_at": "2027-01-01T12:55:19.103Z",
+    "last_batch_ref": "sha256:f87681db75236943814328f8dd5c4c8a7f9dfd41afc0a8dc0d2733079f83e083",
     "last_result": {
-      "processed_batches": 2,
-      "skipped_receipts": 1667,
-      "persisted_total": 3,
-      "duplicates_total": 3,
-      "held_total": 0,
-      "human_required": [],
+      "processed_batches": 4,
+      "skipped_receipts": 1669,
+      "persisted_total": 7,
+      "duplicates_total": 17,
+      "held_total": 1,
+      "human_required": [
+        "HIGH_RISK"
+      ],
       "ledger_exists": true
     },
     "error": null,
@@ -43,15 +45,15 @@
   },
   "candidates": {
     "status": "CANDIDATES_GREEN",
-    "source_learning_total": 4933,
-    "persisted_total": 3,
-    "duplicates_total": 4930,
+    "source_learning_total": 4940,
+    "persisted_total": 7,
+    "duplicates_total": 4933,
     "held_total": 0,
     "human_required": [],
     "held": [],
     "skipped_cross_company": 0,
     "candidate_ledger_file": "/tmp/cerebro-rsi-learning-state/cerebro/runtime/rsi-learning-state/data/fenix/LRN-001/improvement-candidates.v8",
-    "candidate_total": 4933,
+    "candidate_total": 4940,
     "next_gate": "OLD_VS_NEW_EXPERIMENT",
     "prod_authorized": false,
     "prod_write_authorized": false,
@@ -68,14 +70,14 @@
         "engine_id": "LRN-001",
         "environment": "PREPROD",
         "version": "0.6.0",
-        "cadence": "MONTHLY",
+        "cadence": "DAILY",
         "event_type": null,
-        "scheduled_at": "2027-01-01T06:59:59.029Z",
+        "scheduled_at": "2027-01-01T12:55:19.103Z",
         "checkpoint": {
-          "task": "KNOWLEDGE_OBSOLESCENCE_AND_POLICY_REVIEW",
-          "horizon_bucket": "2027-01"
+          "task": "LEARNING_METRICS_AND_FAILURE_SCAN",
+          "horizon_bucket": "2027-01-01"
         },
-        "lock_key": "f48b8e3d97b2918738e7a48efaf54fdd1739b8f7b86be56b00690b7cb7f8a2d7",
+        "lock_key": "111789139ec49ade57cc0c0e274da1e0586c11e23e7cfb6d7eb92c717e000538",
         "max_attempts": 3,
         "backoff_seconds": [
           30,
@@ -89,8 +91,8 @@
         "paid_fallback": false,
         "trading_access": false,
         "customer_data_access": false,
-        "horizon_bucket": "2027-01",
-        "task": "KNOWLEDGE_OBSOLESCENCE_AND_POLICY_REVIEW",
+        "horizon_bucket": "2027-01-01",
+        "task": "LEARNING_METRICS_AND_FAILURE_SCAN",
         "execution_authority": "PREPROD_PLAN_ONLY"
       }
     ],
@@ -104,18 +106,18 @@
       "last_success": {
         "DAILY": "2026-12-31T11:39:29.383Z",
         "WEEKLY": "2026-12-27T20:41:53.633Z",
-        "MONTHLY": "2026-12-04T05:19:20.885Z"
+        "MONTHLY": "2027-01-01T06:59:59.029Z"
       },
-      "plans_emitted": 89,
+      "plans_emitted": 90,
       "additional_cost_eur": 0,
       "prod_authorized": false,
       "prod_write_authorized": false,
       "trading_access": false,
-      "last_planned_at": "2027-01-01T06:59:59.029Z",
+      "last_planned_at": "2027-01-01T12:55:19.103Z",
       "last_result": {
-        "cadence": "DAILY",
+        "cadence": "MONTHLY",
         "status": "GREEN",
-        "completed_at": "2026-12-31T11:39:29.383Z"
+        "completed_at": "2027-01-01T06:59:59.029Z"
       },
       "migration_history": [
         {
@@ -140,7 +142,7 @@
   "horizons": {
     "status": "HORIZON_EXECUTORS_GREEN",
     "completed_total": 1,
-    "skipped_total": 88,
+    "skipped_total": 89,
     "completed": [
       {
         "schema_version": "1.0.0",
@@ -149,19 +151,56 @@
         "engine_id": "LRN-001",
         "environment": "PREPROD",
         "version": "0.6.0",
-        "lock_key": "f48b8e3d97b2918738e7a48efaf54fdd1739b8f7b86be56b00690b7cb7f8a2d7",
-        "horizon_bucket": "2027-01",
-        "cadence": "MONTHLY",
-        "task": "KNOWLEDGE_OBSOLESCENCE_AND_POLICY_REVIEW",
+        "lock_key": "111789139ec49ade57cc0c0e274da1e0586c11e23e7cfb6d7eb92c717e000538",
+        "horizon_bucket": "2027-01-01",
+        "cadence": "DAILY",
+        "task": "LEARNING_METRICS_AND_FAILURE_SCAN",
         "status": "GREEN",
-        "completed_at": "2027-01-01T06:59:59.029Z",
+        "completed_at": "2027-01-01T12:55:19.103Z",
         "evidence": {
-          "weekly_reports_total": 12,
-          "knowledge_index_bound": false,
-          "policy_mutation_authorized": false
+          "schema_version": "1.0.0",
+          "state_type": "CEREBRO_LRN_DAILY_EVIDENCE",
+          "company_id": "fenix",
+          "engine_id": "LRN-001",
+          "environment": "PREPROD",
+          "version": "0.6.0",
+          "observed_at": "2027-01-01T12:55:19.103Z",
+          "learning_records_total": 4940,
+          "receipts_total": 1673,
+          "persisted_total": 4940,
+          "duplicates_total": 1909,
+          "held_total": 9,
+          "human_required": [
+            "HIGH_RISK"
+          ],
+          "risk_counts": {
+            "LOW": 4204,
+            "MEDIUM": 736,
+            "HIGH": 0,
+            "CRITICAL": 0
+          },
+          "source_type_counts": {
+            "SKILL_SUPPLY_CHAIN": 716,
+            "ENGINE_ERROR": 190,
+            "METRIC_OBSERVATION": 213,
+            "COST_OBSERVATION": 197,
+            "TRIBUNAL_DECISION": 2,
+            "ENGINE_EVENT": 2,
+            "ENGINE_RESULT": 3614,
+            "HUMAN_CORRECTION": 2,
+            "OBSERVABILITY_ALERT": 4
+          },
+          "average_confidence": 0.8693117408906751,
+          "heartbeat_status": "PARTIAL_HELD",
+          "heartbeat_last_success_at": "2027-01-01T12:55:19.103Z",
+          "raw_customer_data_included": false,
+          "additional_cost_eur": 0,
+          "prod_authorized": false,
+          "prod_write_authorized": false,
+          "trading_access": false
         },
-        "knowledge_mutations": 0,
-        "reason": "KNOWLEDGE_INDEX_NOT_BOUND_NO_DESTRUCTIVE_ACTION",
+        "meta_candidate_generated": false,
+        "factory_candidate_generated": false,
         "additional_cost_eur": 0,
         "prod_authorized": false,
         "prod_write_authorized": false,
@@ -187,20 +226,20 @@
     "samples_total": 168,
     "stage_metrics": {
       "collect": {
-        "mean_ms": 754.540550232143,
+        "mean_ms": 753.8018292797622,
         "p95_ms": 1237.358309,
         "max_ms": 1839.343497,
         "samples": 168
       },
       "learn": {
-        "mean_ms": 827.3843275535711,
-        "p95_ms": 1356.2198210000001,
-        "max_ms": 1800.435923,
+        "mean_ms": 832.4401040238091,
+        "p95_ms": 1357.0658809999998,
+        "max_ms": 2205.590268,
         "samples": 168
       },
       "evaluate": {
-        "mean_ms": 895.9114710357142,
-        "p95_ms": 1223.4015949999998,
+        "mean_ms": 897.0195281428571,
+        "p95_ms": 1242.2578870000002,
         "max_ms": 1583.271385,
         "samples": 168
       }
@@ -217,7 +256,7 @@
     "engine_id": "LRN-001",
     "environment": "PREPROD",
     "version": "0.6.0",
-    "github_run_id": "53103917508",
+    "github_run_id": "53141386379",
     "source_head_sha": "18d77b77c35c78850c7df20dffceee1b75d11281",
     "execution_model": "HOSTLESS_BOUNDED_ITERATION",
     "schedule_semantics": "BEST_EFFORT_15_MINUTE_PLUS_EVENT",
