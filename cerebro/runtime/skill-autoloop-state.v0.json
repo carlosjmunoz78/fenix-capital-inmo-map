@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2027-01-01T02:12:14.576Z",
+  "updated_at": "2027-01-01T03:45:00.678Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -725,7 +725,8 @@
     "github-wide-skills:551ac001a6639b28109c",
     "mcpservers-agent-skills:76a979f06f9205c52fbe",
     "mcpservers-agent-skills:148019495e6acfde6701",
-    "github-wide-skills:1735a0a2f2d5b71fdfb3"
+    "github-wide-skills:1735a0a2f2d5b71fdfb3",
+    "mcpservers-agent-skills:e4ce9d190acd2d203f57"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -6936,6 +6937,41 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 53074080999,
       "checkpointed_at": "2027-01-01T02:12:14.576Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "mcpservers-agent-skills:e4ce9d190acd2d203f57": {
+      "candidate_id": "mcpservers-agent-skills:e4ce9d190acd2d203f57",
+      "name": "viral-instagram-reels",
+      "human_alias": "Viral Instagram Reels",
+      "wrapper_id": "skillwrap:057bd5e47f5abea876c4",
+      "domain": "marketing-growth-social",
+      "engine_bindings": [
+        "MKT-001",
+        "MKT-002",
+        "MKTBOOT-001",
+        "SOCAUD-001",
+        "SOCBOOT-001",
+        "COM-001",
+        "CAP-001"
+      ],
+      "value_score": 80.45,
+      "recommendation": "HIGH_VALUE_LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "vyralcontent/content-skills",
+        "upstream_head_commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+        "manifest_sha256": "bef61d6b5ccf348fb10f251d51016f4609a1d188a27c0fd84c280570e60a4972",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 53083979178,
+      "checkpointed_at": "2027-01-01T03:45:00.678Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -40041,7 +40077,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 53074080999,
+  "last_discovery_run_id": 53083979178,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
