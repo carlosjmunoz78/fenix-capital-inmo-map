@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "state_type": "CEREBRO_LRN_HORIZON_RESULT",
+  "company_id": "fenix",
+  "engine_id": "LRN-001",
+  "environment": "PREPROD",
+  "version": "0.6.0",
+  "lock_key": "f48b8e3d97b2918738e7a48efaf54fdd1739b8f7b86be56b00690b7cb7f8a2d7",
+  "horizon_bucket": "2027-01",
+  "cadence": "MONTHLY",
+  "task": "KNOWLEDGE_OBSOLESCENCE_AND_POLICY_REVIEW",
+  "status": "GREEN",
+  "completed_at": "2027-01-01T06:59:59.029Z",
+  "evidence": {
+    "weekly_reports_total": 12,
+    "knowledge_index_bound": false,
+    "policy_mutation_authorized": false
+  },
+  "knowledge_mutations": 0,
+  "reason": "KNOWLEDGE_INDEX_NOT_BOUND_NO_DESTRUCTIVE_ACTION",
+  "additional_cost_eur": 0,
+  "prod_authorized": false,
+  "prod_write_authorized": false,
+  "trading_access": false
+}
