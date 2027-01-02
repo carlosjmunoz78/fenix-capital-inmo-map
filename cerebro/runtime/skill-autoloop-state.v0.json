@@ -7,7 +7,7 @@
   "version": "0.1.0",
   "enabled": true,
   "mode": "SAFE_AUTONOMY_V0",
-  "updated_at": "2027-01-02T14:49:09.188Z",
+  "updated_at": "2027-01-02T14:51:07.428Z",
   "baseline_main_sha": "30d6a43170c9eccd30690093c858cdca539f00ad",
   "safe_autonomy": {
     "discovery": true,
@@ -732,7 +732,8 @@
     "github-wide-skills:f9fd8a5ae519e646f7dc",
     "github-wide-skills:5aef561c2f13802c7acc",
     "github-wide-skills:07da2ff4e70f5fe552c1",
-    "github-wide-skills:bf364e1ce843045f2792"
+    "github-wide-skills:bf364e1ce843045f2792",
+    "github-wide-skills:b1f6f713f703a3df57a0"
   ],
   "in_flight": {},
   "waiting_human": {},
@@ -7148,6 +7149,40 @@
       "status": "WAITING_SAFE_HANDLER",
       "source_discovery_run_id": 53242000290,
       "checkpointed_at": "2027-01-02T03:27:59.212Z",
+      "human_required": null,
+      "external_skill_code_execution": false,
+      "customer_data_used": false,
+      "prod_write": false,
+      "trading_access": false,
+      "paid_fallback": false,
+      "additional_cost_eur": 0
+    },
+    "github-wide-skills:b1f6f713f703a3df57a0": {
+      "candidate_id": "github-wide-skills:b1f6f713f703a3df57a0",
+      "name": "axum",
+      "human_alias": "Axum",
+      "wrapper_id": "skillwrap:d143bf37b84282d4c899",
+      "domain": "agent-ai-orchestration",
+      "engine_bindings": [
+        "ORCH-001",
+        "ROUTE-001",
+        "FACT-001",
+        "RAG-001",
+        "LRN-001",
+        "ACTGW-001"
+      ],
+      "value_score": 79.71,
+      "recommendation": "LAB_BENCHMARK",
+      "evidence_refs": {
+        "upstream_full_name": "victormonitorriddle/rust-tokio-systems-core",
+        "upstream_head_commit": "7320da589e57a1728d7847dc87fdc623395d23fd",
+        "manifest_sha256": "4f131f3bddee2ee7efdc19c16cdb3d8282ef1d0429655455925976758dd89b4c",
+        "license_status": "EXACT_LICENSE_FILE_EVIDENCE"
+      },
+      "stage": "DISCOVERY_VALUE_SCREENED_NEEDS_CANDIDATE_SPECIFIC_SAFE_HANDLER",
+      "status": "WAITING_SAFE_HANDLER",
+      "source_discovery_run_id": 53313152300,
+      "checkpointed_at": "2027-01-02T14:51:07.428Z",
       "human_required": null,
       "external_skill_code_execution": false,
       "customer_data_used": false,
@@ -40285,7 +40320,7 @@
       "prod_authorized": false
     }
   },
-  "last_action": "SKILL_AUTONOMY_ACTION_WORKER_IDLE",
+  "last_action": "CHECKPOINT_NEXT_CANDIDATE_AND_CONTINUE_QUEUE",
   "human_exception_policy": [
     "LEGAL_REQUIRED",
     "SIGNATURE_REQUIRED",
@@ -40298,7 +40333,7 @@
   ],
   "prod_authorized": false,
   "autonomous_prod_promotion_authorized": false,
-  "last_discovery_run_id": 53294983383,
+  "last_discovery_run_id": 53313152300,
   "autonomy_action_ledger": {
     "github-wide-skills:28b33318e96c4dcfb74a": {
       "schema_version": "1.0.0",
